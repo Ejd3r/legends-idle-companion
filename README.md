@@ -17,22 +17,24 @@ Sürüm: **v1.8** · Windows 10/11 x64 · Ücretsiz · Oyunun geliştiricileriyl
 
 Bütün build ve yetenek sonuçları **öneridir**, oyunda ölçülmedi. Uygulama hasar yüzdesi söylemez.
 
-## Nasıl açılır?
+## İndir
 
-1. Yeşil **Code** düğmesine, sonra **Download ZIP**'e bas.
-2. Zip'i bir klasöre çıkar. Zip'in içinden çalıştırma.
-3. `Legends Idle Companion v1.8.exe` dosyasını aç. `Site` klasörü yanında kalsın.
+**[Arkadaş sürümünü indir (v1.8, tek dosya)](https://github.com/Ejd3r/legends-idle-companion/raw/main/Arkadas-Surumu/Legends%20Idle%20Companion%20v1.8.exe)**
 
-Program imzasız olduğu için Windows uyarı gösterebilir. Ayrıntılı kılavuz: [Başlarken.txt](Başlarken.txt)
+Tek dosya yeter, kurulum yok. Yalnız **Siteyi aç** düğmesi için yanında `Site` klasörü de gerekir. Onu da istiyorsan yeşil **Code** düğmesinden **Download ZIP**'i seç ve zip'i bir klasöre çıkar.
 
-## İki sürüm var
+**Windows uyarısı:** Program imzasızdır, bu yüzden Windows ilk açılışta "bilgisayarınızı korudu" uyarısı gösterebilir. Yalnız bu sayfadan indirdiğin dosyayı aç. Kaynak kodu burada, istersen kendin de derleyebilirsin.
 
-| Sürüm | İlk 15 nasıl okunur? |
-|---|---|
-| `Legends Idle Companion v1.8.exe` | **Elle takip** ya da **otomatik tarama** |
-| `Arkadas-Surumu\Legends Idle Companion v1.8.exe` | Yalnız elle. Tarama kodu içinde yoktur |
+Ayrıntılı kılavuz: [Başlarken.txt](Başlarken.txt)
 
-> **Dikkat:** Otomatik tarama oyunda kendisi tıklar ve oyunun geliştiricileri buna henüz onay vermedi. Onay gelene kadar **Elle takip**'i kullan.
+## Hangi sürüm ne yapar?
+
+| | Arkadaş sürümü | Ana sürüm |
+|---|---|---|
+| Dosya | `Arkadas-Surumu\Legends Idle Companion v1.8.exe` | `Legends Idle Companion v1.8.exe` |
+| Danışman, yetenek ağacı, setler, build paylaşma | Var | Var |
+| İlk 15'i okuma | Profilleri sen açarsın, uygulama okur | Aynısı ya da **otomatik tarama** |
+| Oyunda tıklar mı? | Yalnız isteğe bağlı kod girişinde | Otomatik taramada ve isteğe bağlı kod girişinde |
 
 ## Oyunda ne zaman tıklar?
 
@@ -84,6 +86,8 @@ Tarama kodu olmayan sürüm için `-Arkadas` ekle. Testlerin nasıl çalıştır
 
 `WikiVeri.py` önceden indirilmiş wiki sayfalarını okur. O sayfalar depoda yoktur, sonuçları `Veri` klasöründedir.
 
-## Haklar
+## Lisans ve haklar
 
-Oyunun adı, eşya simgeleri ve wiki metinleri kendi sahiplerine aittir.
+- **Bizim kodumuz MIT lisanslıdır:** [LICENSE](LICENSE). Kullanabilir, değiştirebilir ve paylaşabilirsin.
+- **MIT yalnız kodu kapsar.** Oyunun ikonları, eşya ve şampiyon görselleri, adları ve wiki metinleri kendi sahiplerine aittir. Bunlar MIT ile dağıtılmaz.
+- **Uygulama resmî değildir.** Oyunun geliştiricileriyle bağlantısı yoktur.
