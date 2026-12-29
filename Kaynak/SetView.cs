@@ -27,7 +27,7 @@ partial class Desk : Window {
  readonly System.Windows.Threading.DispatcherTimer refresh=new System.Windows.Threading.DispatcherTimer{Interval=TimeSpan.FromMinutes(5)};
  void ChooseHero(){
   selected=Array.FindIndex(catalog,p=>p.Name==Rules.Heroes[H]);
-  route=book.Plans[H].Goal==1?1:0;
+  route=0;
  }
  void Schedule(){
   refresh.Tick+=(s,e)=>{if(Tab==5&&selected>=0)Sync(selected,false);};

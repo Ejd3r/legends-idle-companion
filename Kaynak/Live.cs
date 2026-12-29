@@ -28,6 +28,8 @@ partial class Desk : Window {
    var at=File.GetLastWriteTime(path);var dir=FilePath.Combine(RankDir,"Arsiv");
    var keep=FilePath.Combine(dir,FilePath.GetFileNameWithoutExtension(path)+"-"+at.ToString("yyyyMMdd")+".xml");
    if(!File.Exists(keep)){Directory.CreateDirectory(dir);File.Copy(path,keep);}
+   // Biten günün son hâli de saklanır. Yoksa ertesi günkü okuma, listeden çıkanların eşyalarını siler.
+   else if(at.Date<DateTime.Today){var last=keep.Substring(0,keep.Length-4)+"-son.xml";if(!File.Exists(last))File.Copy(path,last);}
   }
   Disk.Write(path,data);
  }
@@ -112,9 +114,6 @@ partial class Desk : Window {
   }catch(Exception ex){Ready();MessageBox.Show(ex.Message,"Legends Idle Companion",MessageBoxButton.OK,MessageBoxImage.Information);}
  }
  void Ready(){reading=false;System.Windows.Input.Mouse.OverrideCursor=null;}
- void SameHero(string found){
-  if(found!=null&&found!=Rules.Heroes[H])throw new Exception("Oyunda "+found+" açık, uygulamada "+Rules.Heroes[H]+" seçili. Aynı şampiyonu seç.");
- }
  void ReadOwn(string expected,Action<OwnGear> done){
   FromScreen(ScreenParser.Own,o=>{
    if(o.Gear==null||o.Gear.Length==0)throw new Exception("Kuşanılmış eşyalar ekranda bulunamadı. Oyunda av ekranı görünür olmalı.");
@@ -152,7 +151,7 @@ partial class Desk : Window {
   return nav;
  }
 #if ARKADAS
- const string LiveHelp="İlk 15’i okut’a bas, sonra oyunda oyuncuların profillerini aç.",LiveNote="Profilleri sen açarsın, uygulama okuyup kaydeder. Oyunda hiçbir yere tıklamaz. Pazar okunmaz.";
+ const string LiveHelp="İlk 15’i okut’a bas, sonra oyunda oyuncuların profillerini aç.",LiveNote="Profilleri sen açarsın, uygulama okuyup kaydeder. Bu sırada oyunda hiçbir yere tıklamaz. Pazar okunmaz.";
 #else
  const string LiveHelp="Şampiyonu seç ve İlk 15’i tara’ya bas. Oyun penceresi açık olmalı.",LiveNote="Otomatik tarama oyunda tıklar ve geliştirici onayı bekliyor. Elle takip oyunda tıklamaz. Pazar okunmaz.";
 #endif
@@ -161,7 +160,7 @@ partial class Desk : Window {
   if(lastRead==null||lastRead.Champion!=liveName)lastRead=testing?null:following&&follower.Champion==liveName?follower.Current:LoadReading(liveName);
   var select=Pick(catalog.Select(p=>p.Name).ToArray(),Array.FindIndex(catalog,p=>p.Name==liveName));
   select.Width=185;select.IsEnabled=!following;
-  select.SelectionChanged+=(s,e)=>{if(select.SelectedIndex<0||following)return;liveName=catalog[select.SelectedIndex].Name;lastRead=null;notice="";Render();};
+  System.Windows.Automation.AutomationProperties.SetName(select,Lang.L("Şampiyon","Campeão"));select.SelectionChanged+=(s,e)=>{if(select.SelectedIndex<0||following)return;liveName=catalog[select.SelectedIndex].Name;lastRead=null;pathPlayer="";notice="";Render();};
   var acts=Row(select,Gap());
   if(following)acts.Children.Add(Btn(scanning?"Taramayı durdur":"Takibi durdur",()=>stopFollow.Cancel()));
 #if ARKADAS
@@ -175,7 +174,9 @@ partial class Desk : Window {
   for(int i=0;i<3;i++){steps[i]=T("",13,Sub,true);guide.Children.Add(new Border{Child=steps[i],Background=B(Bg),CornerRadius=new CornerRadius(7),Padding=new Thickness(10,7,10,7),Margin=new Thickness(0,0,i==2?0:8,0)});}
   if(!following)liveStep=0;ShowSteps();
   var about=T(scanning?"Yalnız sıralama ve profil menüleri açılıyor. Bitene kadar oyun menülerini kullanma.":following?"Elle takipte uygulama oyunda hiçbir yere tıklamaz.":LiveNote,12,Sub);about.Margin=new Thickness(0,following&&!scanning?0:6,0,0);
-  page.Children.Add(Box(following&&!scanning?V(liveStatus,guide,about):V(liveStatus,about),12,"#142939",12,"#265062"));
+  // Oyuncunun ağacı açıkken genel kutular gizlenir, ağaç yukarıda başlar.
+  bool tree=!following&&listMode==2&&lastRead!=null&&lastRead.Rows.Any(r=>r.Player==pathPlayer);
+  if(!tree)page.Children.Add(Box(following&&!scanning?V(liveStatus,guide,about):V(liveStatus,about),12,"#142939",12,"#265062"));
   var order=lastRead==null?new List<string>():lastRead.Order;
   if(following&&lastRead!=null&&order.Count>0){
    var chips=new WrapPanel();
@@ -190,17 +191,18 @@ partial class Desk : Window {
    return;
   }
   var rows=lastRead.Rows.OrderBy(x=>x.Rank).ToList();var usage=Meta.Usage(rows);var wiki=catalog.First(c=>c.Name==liveName);
+  if(tree){PathView(rows,wiki);return;}
   Summary(rows,usage);
-  string[] modes={"Eşya kullanımı","Ortak dizilimler","Yol eğilimi",rows.Count+"’li karşılaştırma","Benim setim"};
-  page.Children.Add(Segments(modes,listMode,k=>{listMode=k;Render(true);}));page.Children.Add(Gap());
-  switch(listMode){case 0:UsageView(rows,usage);break;case 1:CoreView(rows);break;case 2:PathView(rows,wiki);break;case 3:ProfileView(rows,wiki);break;case 4:OwnView(rows,usage);break;}
+  string[] modes={"Eşya kullanımı","Ortak dizilimler","Yol eğilimi",rows.Count+"’li karşılaştırma","Benim setim",Lang.L("Ne değişti","O que mudou")};
+  page.Children.Add(Segments(modes,listMode,k=>{listMode=k;pathPlayer="";Render(true);}));page.Children.Add(Gap());
+  switch(listMode){case 0:UsageView(rows,usage);break;case 1:CoreView(rows);break;case 2:PathView(rows,wiki);break;case 3:ProfileView(rows,wiki);break;case 4:OwnView(rows,usage);break;case 5:ChangeView();break;}
  }
  void Summary(List<RankRow> rows,List<ItemUse> usage){
   DateTime oldest=rows.Min(r=>r.Seen??lastRead.Time),newest=rows.Max(r=>r.Seen??lastRead.Time);
   var build=new UniformGrid{Rows=1};
   foreach(var u in usage.Where(x=>!x.Boots).Take(6).Concat(usage.Where(x=>x.Boots).Take(1))){
    var pic=Picture(u.Name,40);pic.HorizontalAlignment=HorizontalAlignment.Center;
-   var name=T(u.Name,12,Ink,true);name.TextAlignment=TextAlignment.Center;name.Height=34;var pct=T("%"+u.Share.ToString("0"),14,u.Share>=50?Mint:u.Share>=30?Blue:Sub,true);pct.TextAlignment=TextAlignment.Center;
+   var name=T(u.Name,12,Ink,true);name.TextAlignment=TextAlignment.Center;name.MinHeight=34;var pct=T("%"+u.Share.ToString("0"),14,u.Share>=50?Mint:u.Share>=30?Blue:Sub,true);pct.TextAlignment=TextAlignment.Center;
    var cell=V(pic,Gap(5),name,pct);cell.ToolTip=Lang.Of(u.Name+"   "+u.Count+" / "+u.Total+" oyuncu");cell.Margin=new Thickness(3,0,3,0);build.Children.Add(cell);
   }
   var info=V(T("Medyan seviye",12,Sub),T(N(Meta.Median(rows.Select(r=>r.Level))),19,Blue,true,7),T("Medyan Güç",12,Sub),T(N(Meta.Median(rows.Select(r=>r.Power))),19,Mint,true,7),T(rows.Count+" profil  ·  "+(newest-oldest<TimeSpan.FromHours(1)?Age(newest):Age(newest)+" – "+Age(oldest)),12,Sub));
@@ -236,17 +238,6 @@ partial class Desk : Window {
   if(cores.Count>12)list.Children.Add(Hint("En sık 12 grup gösteriliyor. Toplam "+cores.Count+" grup var."));
   list.Children.Add(Hint("Çizme, kalite, yükseltme ve yuva sırası çekirdekleri ayırmaz."));
   page.Children.Add(Box(list,14));
- }
- void PathView(List<RankRow> rows,SetPage wiki){
-  var box=V(Row(Badge("TAHMİN"),T("Eşyalara göre yetenek yolu eğilimi",18,Ink,true)),Gap(8),
-   Hint("Oyun, başka oyuncuların kabiliyet puanlarını göstermez. Burada her oyuncunun altı eşyası, resmî wiki'nin üç yol için önerdiği setlerle karşılaştırılır. Gerçek puan dağılımı farklı olabilir."));
-  foreach(var v in Meta.Paths(rows,wiki)){
-   double share=100.0*v.Count/rows.Count;
-   box.Children.Add(Box(Cols("190 * 150 190",T(v.Title??"Belirsiz",15,v.Title==null?Sub:Ink,true),Bar(share,v.Title==null?"#5B7396":Gold),T("   "+v.Count+" / "+rows.Count+"   ·   %"+share.ToString("0"),14,Ink,true),T(Ranks(v.Owners),12,Sub)),11,Bg,6));
-  }
-  box.Children.Add(Hint("Bir yola saymak için en az iki ortak eşya ve tek bir birinci gerekir. Diğerleri Belirsiz kalır."));
-  box.Children.Add(Row(Btn("Wiki setlerini aç",()=>{selected=Array.IndexOf(catalog,wiki);route=0;book.Tab=5;Render();})));
-  page.Children.Add(Box(box,14));
  }
  static readonly string[] Sorts={"Sıralama","Güç","Seviye","Bana benzerlik"};
  void ProfileView(List<RankRow> rows,SetPage wiki){

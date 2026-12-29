@@ -1,0 +1,25 @@
+﻿LEGENDS IDLE COMPANION   /   DEĞİŞİKLİKLER
+
+v1.8   /   29.12.2026
+• İlk 15 > Ne değişti: iki kayıt gününü karşılaştırır.
+• Build kodu ve build resmi: Danışman > Benim build'im > Paylaş.
+• İkonlu yetenek ağacı: 19 şampiyon, önerilen düğümler parlak ve sıralı.
+• Destek ol: isteyen davet kodunu kendisi girer ya da onaylayıp uygulamaya
+  girdirir. Zorunlu değildir, kendiliğinden açılmaz.
+• Yol tahmini eşyaların parlattığı düğümlere de bakar.
+• Build planı, Farm kıyası ve Gelişim sekmeleri kalktı. Eski kayıtlar silinmez.
+• Tarayıcı yeni açıldıysa oyun ekranının okunamaması düzeltildi.
+
+v1.7 – v1.7.3   /   29.12.2026
+• Danışman sekmesi: build değerlendirme, eşya önerisi, yetenek sırası.
+• Brezilya Portekizcesi. Daha koyu ve göz yormayan renkler.
+• Oyunun yeni profil penceresine uyum, taramanın yarıda durması düzeltildi.
+
+v1.6   /   28.12.2026
+• Yerel site ve Siteyi aç düğmesi. Eşya yükseltmeleri (+6, +7) doğru okunur.
+
+v1.5   /   28.12.2026
+• Kullanıcının başlattığı İlk 15 taraması ve 15'li karşılaştırma.
+
+v1.4   /   28.12.2026
+• Elle takip, eşya kıyası, resmî satıcı fiyatları, GERÇEK / TAHMİN etiketleri.

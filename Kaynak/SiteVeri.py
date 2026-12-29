@@ -8,15 +8,11 @@ from pathlib import Path
 K=Path(__file__).resolve().parent;S=K.parent/'Site'
 def tsv(n):return [l.split('\t') for l in (K/n).read_text('utf-8-sig').splitlines() if l and not l.startswith('#')]
 num=lambda s:None if s=='' else float(s) if '.' in s else int(s)
-items={};trees=[];champs={};zones=[];levels=[]
+items={};champs={}
 for a in tsv('wiki.tsv'):
-    if a[0]=='C':trees.append(dict(key=a[1],order=a[2],branches=a[3:6],nodes=[]))
-    elif a[0]=='N':trees[-1]['nodes'].append([a[2],int(a[3]),int(a[4]),int(a[5]),a[6] if len(a)>6 else ''])
-    elif a[0]=='I':items[a[1]]=dict(n=a[2],l=int(a[3]),s={k:num(v) for k,v in (x.split('=') for x in a[4:])})
+    if a[0]=='I':items[a[1]]=dict(n=a[2],l=int(a[3]),s={k:num(v) for k,v in (x.split('=') for x in a[4:])})
 for a in tsv('market.tsv'):
-    if a[0]=='L':levels.append([num(a[2]),num(a[3])])
-    elif a[0]=='B':zones.append([a[1],int(a[2]),int(a[3]),int(a[4]),a[5]])
-    elif a[0]=='P':
+    if a[0]=='P':
         i=items.setdefault(a[1],dict(n=a[2]));i['p']=dict(t=int(a[3]),b=[num(x) for x in a[4:11]],a={int(x.split(':')[0]):num(x.split(':')[1]) for x in a[11].split(';') if x})
 for a in tsv('sets.tsv'):
     c=champs.setdefault(a[0],dict(key=a[0],name=a[1],paths=[]));keys=[]
@@ -30,10 +26,19 @@ for n,i in enumerate(draw):
     im=Image.open(io.BytesIO(base64.b64decode(icons[i['n']][1]))).convert('RGBA');assert im.size==(32,32),i['n']
     sheet.paste(im,(n%16*32,n//16*32));i['i']=n
 sheet.save(S/'esyalar.png',optimize=True);n=len(draw)
-why=re.search(r'Why=\{(.*?)\n \};',(K/'Model.cs').read_text('utf-8-sig'),re.S).group(1)
-why=[re.findall(r'"([^"]*)"',l) for l in why.strip().splitlines()]
-assert len(champs)==19 and len(trees)==4 and all(len(t['nodes'])==52 for t in trees) and len(levels)==500 and [len(w) for w in why]==[3]*4 and all(len(p[1])==7 for c in champs.values() for p in c['paths'])
-data=dict(date='28.12.2026',champs=sorted(champs.values(),key=lambda c:c['name']),items=items,trees=trees,why=why,zones=zones,levels=levels)
+# Yol tahmini için hangi eşyanın hangi yolda hangi düğümü parlattığı ve Ornn şaheserlerinin adları (uygulamadaki danisman.tsv).
+work={}
+for a in tsv('danisman.tsv'):
+    if a[0]=='I':
+        items.setdefault(a[1],dict(n=a[2]))
+        if a[9]:work[a[9]]=a[1]
+    elif a[0]=='N' and a[2]!='root':
+        glow=champs[a[1]].setdefault('glow',[{},{},{}])['xyz'.index(a[2][0])]
+        for k in filter(None,a[14].split(',')):glow.setdefault(k,[]).append(a[3])
+# Davet kodu ve bağlantı yalnız Support.cs'te yazılıdır.
+c=(K/'Support.cs').read_text('utf-8-sig');code=re.search(r'string Code="(\w+)"',c).group(1);link=re.search(r'string Link="([^"]+)"\+Code;',c).group(1)+code
+assert len(champs)==19 and all(len(p[1])==7 for c in champs.values() for p in c['paths']) and all(len(c['glow'])==3 and all(c['glow']) for c in champs.values()) and link.startswith('https://legendsidle.lol/')
+data=dict(date='28.12.2026',invite=dict(code=code,link=link),champs=sorted(champs.values(),key=lambda c:c['name']),items=items,work=work)
 (S/'veri.js').write_text('// SiteVeri.py üretir. Kaynak: wiki.legendsidle.lol\nvar VERI='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n','utf8',newline='\n')
 print(len(items),'eşya',n,'görsel',(S/'veri.js').stat().st_size//1024,'KB')
 import sys
@@ -50,7 +55,7 @@ if '--paket' in sys.argv:
             names|={w['player'] for w in q['rows']}
             out.append(dict(c=q['c'],time=q['time']+'+03:00',rows=[dict(rank=w['rank'],player=str(w['rank'])+'. oyuncu',level=w['level'],power=w['power'],seen=w['seen']+'+03:00',gear=w['gear']) for w in q['rows']]))
         if out:
-            pay=dict(shared=True,at=max(q['time'] for q in out),readings=out,own=[],history=[],hunts=[],plans=[])
+            pay=dict(shared=True,at=max(q['time'] for q in out),readings=out,own=[])
             (Y/'ilk15.js').write_text('// İsimsiz İlk 15. SiteVeri.py --paket üretir.\nvar PAYLAS='+json.dumps(pay,ensure_ascii=False,separators=(',',':'))+';\n','utf8',newline='\n')
             print('İlk 15:',', '.join(q['c'] for q in out))
     (Y/'index.html').write_text(h.replace(t,'<script src="ilk15.js"></script>' if (Y/'ilk15.js').exists() else ''),'utf8',newline='\n')

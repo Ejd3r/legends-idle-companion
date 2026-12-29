@@ -93,7 +93,7 @@ def line(*a):
 
 def main():
     sys.stdout.reconfigure(encoding='utf8')
-    trees, champs, items, sources = J('agaclar.json'), J('sampiyonlar.json'), J('esyalar.json'), J('kaynaklar.json')
+    trees, champs, items, sources = J('agaclar.json'), J('sampiyonlar.json'), J('esyalar.json'), [k for k in J('kaynaklar.json') if '/static/' not in k['adres']]  # ağaç resimleri sayfa sayılmaz
     seen = {s['adres']: s['okundu'] for s in sources}
     out, dump = [], {'dugumler': {}, 'esyalar': {}}
     dates = sorted(x[:10] for x in seen.values())

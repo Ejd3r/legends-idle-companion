@@ -19,8 +19,10 @@ partial class Desk : Window {
 
  const string Bg="#0B101C",PanelBg="#141E2F",Edge="#27354C",Ink="#EDF4FF",Sub="#C3D1E6",Mint="#59E2C1",MintFill="#42B397",Gold="#FFC670",Pink="#FF97AB",Blue="#8FAFFF",Wiki="https://wiki.legendsidle.lol/tr/";
  static string[] Colors4={Blue,"#D59AFF","#FF8A90","#C2F56C"};
- static string[] Tabs={"Gelişim","Build planı","Farm kıyası","Eşya kıyası","Kaynaklar","Wiki setleri","İlk 15","Danışman"};
- static string[] Icons={"\uE9D9","\uE8FD","\uE128","\uE7B8","\uE8F1","\uE719","\uE734","\uE82F"};
+ // Sekme numaraları kayıt dosyasında durur, bu yüzden değişmez. 0, 1 ve 2 v1.8'de kaldırılan ekranlardı.
+ static readonly int[] TabOrder={7,6,5,3,4};
+ static readonly Dictionary<int,string> Tabs=new Dictionary<int,string>{{3,"Eşya kıyası"},{4,"Kaynaklar"},{5,"Wiki setleri"},{6,"İlk 15"},{7,"Danışman"}};
+ static readonly Dictionary<int,string> Icons=new Dictionary<int,string>{{3,"\uE7B8"},{4,"\uE8F1"},{5,"\uE719"},{6,"\uE734"},{7,"\uE82F"}};
  static string file=FilePath.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"LegendsIdleCompanion","kayitlar.xml");
  static string PriceFile{get{return FilePath.Combine(FilePath.GetDirectoryName(file),"fiyatlar.xml");}}
  Book book;
@@ -114,6 +116,7 @@ partial class Desk : Window {
  // keep=true: aynı ekranda kal, kaydırma yerini koru. Aksi hâlde kısa bir geçişle başa dön.
  void Render(bool keep=false){
   double y=keep?scroller.VerticalOffset:0;
+  if(!Tabs.ContainsKey(Tab))book.Tab=7; // Eski kayıt kaldırılan bir ekranda kalmış olabilir.
   header.Children.Clear();page.Children.Clear();
   if(!keep&&!testing&&SystemParameters.ClientAreaAnimation)page.BeginAnimation(OpacityProperty,new System.Windows.Media.Animation.DoubleAnimation(0.25,1,TimeSpan.FromMilliseconds(140)));
   var brand=Row(Crest(4,Mint),Gap(),T("Legends Idle",21,Ink,true),Gap(6),T("Companion",21,Mint));
@@ -123,21 +126,22 @@ partial class Desk : Window {
    string to=code;bool on=Lang.Pt==(code!="tr");var b=Btn(code=="tr"?"TR":"PT-BR",()=>{if(coach.Language==to)return;coach.Language=to;Lang.Pt=to!="tr";SaveCoach();Render(true);},on);
    b.Padding=new Thickness(11,5,11,5);b.Margin=new Thickness(0,0,5,0);b.ToolTip=code=="tr"?"Türkçe":"Português (Brasil)";AutomationProperties.SetName(b,code=="tr"?"Dil: Türkçe":"Idioma: Português");speak.Children.Add(b);
   }
-  header.Children.Add(Cols("* a 14 a 8 a",brand,followBadge=T(following?(scanning?"●  Taranıyor":"●  Takip açık")+"    /    v1.7.3":"v1.7.3    /    Yerel kayıtlar",13,following?Gold:Sub,true),Gap(),speak,Gap(8),web));
+  var help=Act(Lang.L("Destek ol","Apoiar"),SupportCard);help.Padding=new Thickness(12,5,12,5);help.Margin=new Thickness(0,0,7,0);help.Background=B("#17312F");help.BorderBrush=B("#2F6A5D");help.Foreground=B(Mint);help.FontSize=14;
+  header.Children.Add(Cols("* a 14 a 8 a a",brand,followBadge=T(following?(scanning?"●  Taranıyor":"●  Takip açık")+"    /    v1.8":"v1.8    /    Yerel kayıtlar",13,following?Gold:Sub,true),Gap(),speak,Gap(8),help,web));
   header.Children.Add(Gap(14));
   var nav=new UniformGrid{Rows=1};
-  foreach(int i in new[]{7,6,0,5,1,2,3,4}){
+  foreach(int i in TabOrder){
    int j=i;bool on=Tab==i;var b=Btn(Tabs[i],()=>{if(j==5&&Tab!=5)ChooseHero();if(j==6&&Tab!=6&&!following&&liveName=="")liveName=Rules.Heroes[H];book.Tab=j;Render();});
-   b.Padding=new Thickness(2,8,2,8);
-   b.Content=Row(Symbol(Icons[i],on?Mint:Sub,16),Gap(5),T(Tabs[i],14,on?Mint:"#E3ECF9",true));
-   b.Background=B(on?"#153337":Bg);b.BorderBrush=B(on?"#295551":Bg);b.Margin=new Thickness(0,0,4,0);nav.Children.Add(b);
+   b.Padding=new Thickness(2,9,2,9);
+   b.Content=Row(Symbol(Icons[i],on?Mint:Sub,18),Gap(8),T(Tabs[i],16,on?Mint:"#E3ECF9",true));
+   b.Background=B(on?"#153337":"#101829");b.BorderBrush=B(on?"#295551":"#1C283D");b.Margin=new Thickness(0,0,i==4?0:8,0);nav.Children.Add(b);
   }
   header.Children.Add(nav);header.Children.Add(Gap(12));
-  if(Tab!=4&&Tab!=5&&Tab!=6&&Tab!=7){
+  if(Tab==3){
    var cards=new UniformGrid{Rows=1};
    for(int i=0;i<4;i++){
-    int j=i;var s=book.Last(j);string c=Colors4[j];var b=Btn(Rules.Heroes[j],()=>{book.Hero=j;Render();});
-    string status=s==null?"Kayıt yok":("Sv. "+s.Level+"   ·   "+(s.Free.HasValue?s.Free+" boş puan":"Puan —"));
+    int j=i;var s=Known(Rules.Heroes[j]);string c=Colors4[j];var b=Btn(Rules.Heroes[j],()=>{book.Hero=j;Render();});
+    string status=s==null?"Kayıt yok":"Sv. "+s.Item1+"   ·   "+Age(s.Item2);
     b.Content=Cols("40 *",Crest(i,c),V(T(Rules.Heroes[i],16,Ink,true,4),T(status,13,j==H?c:Sub)));
     b.HorizontalContentAlignment=HorizontalAlignment.Stretch;b.Padding=new Thickness(14,13,8,13);
     b.Margin=new Thickness(0,0,i==3?0:10,0);
@@ -146,7 +150,7 @@ partial class Desk : Window {
    }
    header.Children.Add(cards);header.Children.Add(Gap(16));
   }
-  switch(Tab){case 0:Growth();break;case 1:Planner();break;case 2:Farm();break;case 3:Items();break;case 4:Sources();break;case 5:SetView();break;case 6:Live();break;case 7:Coach();break;}
+  switch(Tab){case 3:Items();break;case 4:Sources();break;case 5:SetView();break;case 6:Live();break;case 7:Coach();break;}
   scroller.UpdateLayout();scroller.ScrollToVerticalOffset(y);
  }
  void TitleRow(string title,string detail,UIElement action){
@@ -165,24 +169,23 @@ partial class Desk : Window {
  void Open(Window d){opened=d;DarkTitle(d);Watch(d);if(!testing)d.ShowDialog();}
  // Yalnız deneme derlemesinde (Derle.ps1 -Deneme) gövdesi vardır, yayımlanan sürümde boştur.
  partial void Watch(Window w);
- static string TreeLink(int h){return Wiki+"arvores/"+Rules.Info[h][0];}
  static TextBox Link(string path){
   if(Lang.Pt)path=path.Replace("wiki.legendsidle.lol/tr/","wiki.legendsidle.lol/");
   var f=Field(path);f.IsReadOnly=true;f.Foreground=B(Mint);f.MaxLength=400;f.GotKeyboardFocus+=(s,e)=>f.SelectAll();return f;
  }
  void Sources(){
-  TitleRow("Kaynaklar ve hesaplar","Resmî wiki   /   Temel katalog 28 Aralık 2026",T("v1.7.3",15,Mint,true));
+  TitleRow("Kaynaklar ve hesaplar","Resmî wiki   /   Temel katalog 28 Aralık 2026",T("v1.8",15,Mint,true));
   var s=V(Section("Veri kapsamı"),Hint("Wiki setleri açıkken seçili şampiyonun herkese açık wiki sayfası saatte bir kontrol edilir. Eşya ikonları Türkçe wiki kataloğundan alınmıştır. Diğer hesaplar yerel katalog kullanır. İlk 15 taraması yalnız sen başlatınca sıralama ve profil menülerini açar. Pazar okunmaz."),
     Row(Badge("GERÇEK"),Badge("RESMÎ"),Badge("TAHMİN"),Badge("NOTUN")),Gap(8),
     Hint("Gerçek • Ekrandan okunan veya senin ölçtüğün değer. Resmî • Wiki tablosunda doğrudan yazan değer. Tahmin • Resmî formülle hesaplanan değer. Notun • Pazarda görüp elle yazdığın fiyat."),
     Hint("Fiyat • Satıcı fiyatları 28.12.2026 tarihli wiki eşya sayfalarından gelir. Oyuncu pazarı için herkese açık bir veri kaynağı bulunamadı. Oyunun koşulları (madde 4.5) ilanları izleyen programları yasakladığı için pazar otomatik okunmaz."),
     Hint("Danışman • Bilgiler 29 Aralık 2026 tarihinde resmî wikiden okunan 1.108 sayfadan gelir. Uyum puanı hasar hesabı değildir ve oyunda ölçülmedi. Ayrıntı Danışman sekmesinin Bilgi bankası bölümünde."),
     Hint("Puanlar • Sv. 1'de 2, Sv. 6 hariç her seviyede +1, tavan 500. Kök yol eşiklerine katılmaz. Zirve 40 + 60, diğer rütbeler için toplam maliyet eşit bölünür."),
-    Hint("Farm • Saatlik XP = (son − ilk XP) × 60 / dakika. Net altın/saat = (son − ilk altın − iksir gideri) × 60 / dakika. Her ölçüt yalnız eksiksiz oturumların toplam süresiyle ağırlıklandırılır."),
     Hint("Eşya • A +0 referansı × kalite × (1 + yükseltme). Hız, kritik ihtimali, can çalma türleri, sıvışma, iyileştirme ve kalkan için çarpanın karekökü kullanılır. Yüzdesel zırh delme yalnız kaliteye bağlıdır."),
     Hint("Can, can/5 sn., SG ve YG için seviye ölçeği oranı ve 1 / (1 + 0,12 × kademe sonunu aşan seviye / 50) uygulanır. Yuvarlanmış referanslar sapma yaratabilir. Seviye ölçeği ayrıntısı aşağıdaki formülde."),
+    Hint("Yetenek ağacı • Resimler 29 Aralık 2026 tarihinde resmî wikinin ağaç sayfalarından alındı ve uygulamanın içinde durur. Başka oyuncunun yolu eşyalarından tahmin edilir, puanlar ve sıra öneridir."),
     Section("Resmî adresler"));
-  foreach(var p in new[]{"atualizacoes","arvores","sistemas/clas-e-ranking","sistemas/mercado","sistemas/arvores","arvores/aurelion-sol","arvores/lulu","arvores/yone","arvores/zeri","sistemas/cacada","zonas","sistemas/atributos","formulas/atributos-por-nivel","itens","sistemas/qualidade","sistemas/craft"})s.Children.Add(Link(Wiki+p));
+  foreach(var p in new[]{"atualizacoes","arvores","sistemas/clas-e-ranking","sistemas/mercado","sistemas/arvores","sistemas/atributos","formulas/atributos-por-nivel","itens","sistemas/qualidade","sistemas/craft","sistemas/convites"})s.Children.Add(Link(Wiki+p));
   s.Children.Add(Gap());s.Children.Add(Section("Yerel dosya"));s.Children.Add(Link(file));page.Children.Add(Box(s));
  }
  // Geliştirici denemesi için ayrı veri klasörü. Asıl kayıtlara dokunmaz.

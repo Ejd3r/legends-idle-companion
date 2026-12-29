@@ -1,11 +1,11 @@
-﻿LEGENDS IDLE COMPANION   /   v1.7.3   /   Windows x64
+﻿LEGENDS IDLE COMPANION   /   v1.8   /   Windows x64
 Resmî olmayan Türkçe yardımcı uygulama
 Temel katalog 28 Aralık 2026
 
 BAŞLATMA
-Önce açık olan eski sürümü kapat. Sonra masaüstündeki Legends Idle Companion
-kısayolunu aç ya da bu klasördeki Legends Idle Companion v1.7.3.exe dosyasına çift
-tıkla. Kısayol bu dosyanın konumuna bağlı. Uygulamayı taşırsan kısayolu yenile.
+Önce açık olan eski sürümü kapat. Sonra bu klasördeki
+Legends Idle Companion v1.8.exe dosyasına çift tıkla. Sağ üstte v1.8 yazmalı.
+Masaüstü kısayolu eski sürümü açıyorsa kısayolun hedefini bu dosya yap.
 Bu yardımcı uygulama .NET Framework ve WPF ile çalışır. Codex, API anahtarı
 veya ek oturum açma gerekmez. Oyunun kendi oturumu tarama için açık olmalıdır.
 
@@ -14,11 +14,22 @@ Benim build'im: 7 eşyanı seç ya da Top 15'ten, kendi ekipmanından veya resm�
 setten al. Uyum puanı, güçlü ve zayıf yönler, eşya önerileri, yetenek rotası ve
 sonraki adımlar çıkar. Build'de dene, öneriyi yalnız uygulamadaki build'e yazar.
 Top 15 analizi: ortak build türleri. İncele ile oyuncunun 7 eşyası açılır.
-Yetenek ağacı: hangi düğüme hangi sırayla kaç puan verileceği ve nedeni.
+Yetenek ağacı: ikonlu ağaç. Parlak düğümler önerilir, üstünde sırası ve puanı
+yazar. Sarı çerçeve, düğümü takılı bir eşyanın parlattığını gösterir. Düğüme
+tıklayınca ne yaptığı ve neden önerildiği çıkar. Altında adım adım liste var.
 Bilgi bankası: şampiyonlar, ağaçlar, eşyalar, eksik ve çelişen bilgiler.
 Bütün sonuçlar ÖNERİDİR, oyunda ölçülmedi. Takmadan önce Güç farkına bak.
 Dil: sağ üstte TR ve PT-BR düğmeleri. Ekrandan okuma Türkçe oyunla çalışır.
 Build'lerin danisman.xml dosyasında, diğer kayıtlarından ayrı saklanır.
+
+BUILD PAYLAŞMA   (Danışman > Benim build'im > Paylaş)
+Resmi kopyala: build'in resmini panoya alır. Discord'da Ctrl+V ile yapıştır.
+Resmi kaydet: aynı resmi PNG dosyası olarak kaydeder.
+Kodu kopyala: build'i LI1- ile başlayan kısa bir koda çevirir.
+Kod yapıştır: arkadaşının kodunu yeni bir build olarak açar. Kendi build'lerin
+değişmez. Kod eksik ya da bozuksa uygulama bunu yazar ve hiçbir şey eklemez.
+Kodda ve resimde build adı ve oyuncu adı yoktur. Uygulama hiçbir yere göndermez.
+Ana sürüm ile arkadaş sürümü birbirinin kodunu açar.
 
 İLK 15   /   OYUNCU EKİPMANLARI
 Tarama yalnız sen başlatınca çalışır. Onur salonu, Güç, şampiyon ve ilk 15
@@ -35,14 +46,22 @@ Başlamadan önce oyunda açık kalan oyuncu profilini kapat.
 Artısı (+) olmayan bazı eşyaların kalite harfini oyun uygulamaya vermiyor. Bu
 eşyalarda kalite boş kalır, tahmin yazılmaz.
 Elle takip, oyunda hiçbir yere tıklamadan senin açtığın profilleri okur.
-Eski satırlar kendi tarihiyle kalır. Günün ilk değişikliğinden önceki kayıt
+Eski satırlar kendi tarihiyle kalır. Her günün ilk kaydı ve o günün son hâli
 Ilk15\Arsiv klasöründe saklanır.
+Ne değişti: iki kayıt gününü karşılaştırır. Hangi eşya oyuncu kazandı ya da
+kaybetti, kim neyi bırakıp neye geçti, listeye kim girdi ve çıktı. En az iki
+farklı günde okuma gerekir. Okunamayan oyuncu ve kalite değişiklik sayılmaz.
+Bir eşyaya çok kişinin geçmesi onun daha iyi olduğunu göstermez.
 15'li karşılaştırma: oyuncuları sıra, Güç, seviye veya sana benzerliğe göre
 dizer. Kendi setini Ekrandan oku ile al. Kıyasla, eşya farkını ve eşit
 koşuldaki (A +0, aynı seviye) nitelik farkını gösterir. Bu fark tahmindir.
 Görünümler: Eşya kullanımı, Ortak dizilimler (2, 3 veya 4 eşyalık çekirdek),
-Yol eğilimi, profiller ve Benim setim. Yol eğilimi bir tahmindir. Oyun başka
-oyuncuların kabiliyet puanlarını göstermez.
+Yol eğilimi, profiller, Benim setim ve Ne değişti.
+Yol eğilimi: oyuncunun hangi yetenek yolunda olduğunu eşyalarından tahmin eder.
+Eşya yolun resmî setindeyse 1, o yolda bir düğümü parlatıyorsa 1 puan verir.
+Sonuç güçlü tahmin, orta tahmin, iki yol arasında ya da belirsiz olur.
+Oyuncuya tıklayınca ağacı açılır. Oyun başka oyuncuların puanlarını göstermez:
+yol TAHMİN, puanlar ve sıra ÖNERİDİR.
 
 VERİ ETİKETLERİ
 GERÇEK   Ekrandan okunan veya senin ölçtüğün değer
@@ -50,10 +69,24 @@ RESMÎ    Wiki tablosunda doğrudan yazan değer
 TAHMİN   Resmî formülle hesaplanan değer
 NOTUN    Pazarda görüp elle yazdığın fiyat
 
-EKRANDAN DOLDURMA
-Gelişim ve Farm formlarındaki düğmeler kendi ekranındaki seviye, XP, puan, Güç
-ve av analizini (H) forma yazar. Kontrol edip kaydetmek sana kalır. Av
-analizindeki süre ve saatlik XP yuvarlanmış olduğundan kazanç yaklaşıktır.
+EKRANDAN OKUMA
+Benim setim ve Eşya kıyası bölümlerindeki Ekrandan oku düğmesi, oyunda açık olan
+av ekranındaki 7 eşyanı ve seviyeni okur. Yalnız düğmeye basınca çalışır.
+
+DESTEK OL
+Sağ üstteki Destek ol düğmesi davet kodunu gösterir: MREJDER. Zorunlu değildir,
+uygulama kodsuz da aynı çalışır. Kart kendiliğinden açılmaz.
+Kodu kopyala ve adımları göster: kodu panoya alır, oyundaki dört adımı çizimle
+gösterir. Oyuna hiç dokunmaz.
+Kodu benim için gir: önce hangi düğmelere basacağını yazar ve onayını ister.
+Onaylarsan oyunda Ayarlar, Hesap ve Arkadaşlarını davet et'e basar, “Davet kodum
+var” kutusuna kodu yazar, Kullan'a bir kez basar ve açtığı pencereleri kapatır.
+Durdur her an çalışır.
+Oyun açık ve Türkçe olmalı. Kutudan emin olamazsa basmaz, adımları gösterir.
+Hesabı sil, Hesabı sıfırla, Hesaptan çık ve Bağlantıyı kaldır düğmelerine basması
+kodda yasaktır. Hediye kodu kutusuna dokunmaz. Hesap bilgilerini almaz, kaydetmez.
+Kod bir hesapta yalnız bir kez, ilk 7 gün içinde girilir ve geri alınamaz.
+Kurallar resmî wikiden ve oyunun davet penceresindendir, 29.12.2026.
 
 FİYATLAR
 Satıcı fiyatları 28.12.2026 tarihli resmî wiki sayfalarından gelir. Oyuncu
@@ -77,38 +110,10 @@ son geçerli liste gösterilir. WikiSets klasörü kayıt dosyasının yanındad
 Yeni bir ad katalogda yoksa görsel yerine boş bir simge gösterilebilir.
 Wiki içerikleri ile İlk 15 oyuncularının ekipmanları ayrı tutulur.
 
-İLK KULLANIM
-• Gelişim sekmesinde karakterini seç. Kayıt ekle ile
-  seviyeni gir. İstersen boş puan, güç ve birikimli XP de ekle.
-  Bilinmeyenleri boş bırak. Tarihi ve kaynağı seç. İkinci ölçümle
-  grafikteki değişimi gör. Nokta binlik, virgül ondalık ayırıcıdır.
-• Yalnızca istediğin değerleri yaz veya Ctrl+V ile ilgili alana yapıştır.
-  Av raporundan alınan veriler için kaynak listesinden av raporunu seç.
-  Ham rapor dosyası veya pano okunmaz. Ekrandan doldurma yalnız düğmeye basınca çalışır.
+KALDIRILAN SEKMELER
+Build planı, Farm kıyası ve Gelişim ekranları v1.8'de kaldırıldı. Eski gelişim,
+av ve plan kayıtların silinmedi, kayitlar.xml dosyasında olduğu gibi durur.
 
-BUILD PLANI
-1. Son kaydı al veya seviyeni ve boş puanını yaz. Hedefi seçip Rota oluştur'a bas.
-2. Harcanmış puan varsa Dağılımı düzenle'de oyundaki K ekranına bakarak
-   rütbeleri eşleştir. Yol listesinden üç dalı da düzenleyebilirsin.
-   Kök bir kez sayılır. Puanı hesapla, yazdığın rütbelere göre boş puanı bulur.
-3. Av şartlarını yalnızca oyunda tamamladıysan işaretle. Şart onayı elle yapılır.
-   Eşikleri, puan bütçesini ve birbirini kapatan seçenekleri uygulama denetler.
-   Planı kaydet. +1 rütbe yalnız yerel taslağı ilerletir.
-4. Öneriler, tam yol ve ardından kökü bitiren birer tercihtir. Daha hızlı zirve
-   rotası veya en yüksek hasar garantisi yok. Aynı anda bir hedef gösterilir.
-   Alternatif dalı elle düzenleyebilirsin. Kayıt kartı ile taslak ayrıdır.
-   Wiki'de tekil fiyatı verilmeyen eş rütbeler için toplam bedel rütbe sayısına
-   bölünür. Zirve 40 ve 60 puandır. Son kontrolü oyunun önizlemesinde yap.
-
-FARM KIYASI
-Aynı karakter için iki bölgede ayrı ayrı Av ekle. Mümkünse aynı ekipmanla ölç.
-Başlangıç ve bitiş sayaçlarını gir. Raporda yalnız kazanılan XP ve altın varsa
-ilk değeri 0, son değeri kazanım olarak yaz. Seviye atlayınca sıfırlanan XP
-çubuğunun iki değerini çıkarma. Takım toplamını tek karaktere mal etme.
-İksir maliyetini toplam altın olarak yaz. Zaten düşülmüşse veya iksir yoksa
-0 gir. Bilinmiyorsa boş bırak. Bu durumda net altın hesaplanmaz.
-Saatlik oran = ilgili kazanç × 60 / dakika. Net kazançtan iksir gideri düşülür.
-Bölge özeti, her ölçütü o ölçütün tam olduğu oturumların toplam süresine böler.
 EŞYA KIYASI
 Seviyeyi kontrol et. A ve B tarafında adla ara, eşyayı listeden seç.
 Kaliteyi, etkin kademeyi ve yükseltmeyi seç. Farklar B eksi A'dır.
@@ -135,25 +140,22 @@ https://wiki.legendsidle.lol/tr/arvores
 https://wiki.legendsidle.lol/tr/sistemas/clas-e-ranking
 https://wiki.legendsidle.lol/tr/sistemas/mercado
 https://wiki.legendsidle.lol/tr/atualizacoes
-https://wiki.legendsidle.lol/tr/arvores/aurelion-sol
-https://wiki.legendsidle.lol/tr/arvores/lulu
-https://wiki.legendsidle.lol/tr/arvores/yone
-https://wiki.legendsidle.lol/tr/arvores/zeri
 https://wiki.legendsidle.lol/sistemas/arvores
-https://wiki.legendsidle.lol/sistemas/cacada
 https://wiki.legendsidle.lol/sistemas/atributos
 https://wiki.legendsidle.lol/formulas/atributos-por-nivel
-https://wiki.legendsidle.lol/tr/zonas
 https://wiki.legendsidle.lol/tr/itens
 https://wiki.legendsidle.lol/tr/sistemas/qualidade
 https://wiki.legendsidle.lol/tr/sistemas/craft
+https://wiki.legendsidle.lol/tr/sistemas/convites
+Yetenek ağacının 86 resmi wikinin ağaç sayfalarındandır, exe içinde durur.
 
 WEB SİTESİ (DENEME)
 Uygulamada sağ üstteki Siteyi aç'a bas. Kayıtların Site\yerel klasörüne yazılır
 ve site tarayıcında açılır. İnternete hiçbir şey gönderilmez. Yeni okumadan
 sonra tekrar basınca site güncellenir. Site klasörünü uygulamanın yanından ayırma.
-Sitede uygulamadaki yedi sekme vardır. Oyunu site okuyamaz, uygulama okur.
-Setini ve gelişim kayıtlarını sitede elle de girebilirsin. Sitede girdiklerin
+Sitede İlk 15, Wiki setleri, Eşya kıyası ve Kaynaklar vardır. Danışman ve ikonlu
+ağaç yalnız uygulamadadır. Oyunu site okuyamaz, uygulama okur.
+Setini sitede elle de girebilirsin. Sitede girdiklerin
 o tarayıcıda kalır, uygulamaya geri dönmez.
 Site yayınlanacaksa yerel klasörü yüklenmemelidir. Oyuncu adları içerir.
 Arkadaşların için kopya Site-Yayin klasöründedir: İlk 15 oyuncu adları olmadan
@@ -162,7 +164,9 @@ python .\Kaynak\SiteVeri.py --paket   (bir kez: pip install pillow)
 Veriyi yenilemek için: python .\Kaynak\SiteVeri.py
 
 GELİŞTİRİCİ İÇİN
-Kaynak klasöründe C# kodu, WPF teması, simge, wiki.tsv, icons.tsv, sets.tsv ve market.tsv bulunur.
+Kaynak klasöründe C# kodu, WPF teması, simge, wiki.tsv, icons.tsv, sets.tsv,
+market.tsv, danisman.tsv ve agac.tsv bulunur. Davet kodu yalnız Support.cs'tedir.
+Kod değişirse orayı düzelt, SiteVeri.py'yi çalıştır ve uygulamayı yeniden derle.
 Normal kullanımda yeniden derleme gerekmez. Uygulamayı kapatıp bu klasörde
 PowerShell ile .\Kaynak\Derle.ps1 çalıştırıldığında exe yeniden oluşturulur.
 Test kodu dağıtılan uygulamaya dahil değildir. Geliştirici kontrolleri
@@ -175,4 +179,4 @@ $test = Join-Path $dir.FullName 'Check.exe'
 Get-Content (Join-Path $dir.FullName 'check-ok.txt')
 
 Kayıtlara dokunmadan denemek için ayrı veri klasörüyle aç:
-& '.\Legends Idle Companion v1.7.3.exe' --veri 'C:\Deneme'
+& '.\Legends Idle Companion v1.8.exe' --veri 'C:\Deneme'

@@ -32,8 +32,8 @@ partial class Desk : Window {
   pairs[H]=names.Select(name=>{var item=Rules.Items.First(i=>i.Name==name);return new Choice{Item=item,Tier=item.BaseLevel};}).ToArray();
  }
  void Items(){
-  var snap=book.Last(H);
-  int initial=snap==null?150:snap.Level;
+  var plan=coach.Builds.Where(x=>x.Champion==Rules.Heroes[H]).OrderByDescending(x=>x.Time).FirstOrDefault();
+  int initial=LastLevel(Rules.Heroes[H])??(plan==null?150:plan.Level);
   var lv=Field(userLevel[H]??initial.ToString());lv.Width=105;
   TitleRow("Eşya kıyası","A +0 referansından tahmin   /   "+Rules.Items.Count+" eşya   /   "+Rules.Heroes[H],Row(T("Şampiyon seviyesi",13,Sub),Gap(),lv));
   Pair();var ranks=testing?null:LoadReading(Rules.Heroes[H]);var usage=ranks==null?null:Meta.Usage(ranks.Rows);
@@ -103,12 +103,25 @@ partial class Desk : Window {
    });
    b.Content=Row(Picture(name,22),Gap(6),T(raw,12,Ink,true));b.Padding=new Thickness(8,4,8,4);b.Margin=new Thickness(0,0,6,6);b.ToolTip=Lang.Of("A tarafına al. Okunamayan yükseltme +0 olur.");bar.Children.Add(b);
   }
-  page.Children.Add(Box(V(Cols("* a 8 a",mine==null?T("Kuşandıklarını okuyup tek tıkla A tarafına alabilirsin.",13,Sub):(FrameworkElement)Tagged("GERÇEK","Kuşandıkların   ·   "+Age(mine.Time)),Btn("Ekrandan oku",()=>ReadOwn(Rules.Heroes[H],x=>Render(true))),Gap(),Btn("A ⇄ B",()=>{var x=pair[0];pair[0]=pair[1];pair[1]=x;Render(true);})),bar.Children.Count>0?Gap(8):Gap(0),bar,T(bar.Children.Count>0?"Tıklayınca A tarafına geçer. Kademe ekrandan okunmaz, yükseltme okunamadıysa +0 kalır. İkisini de elle kontrol et.":"",12,Sub)),12));
+  page.Children.Add(Box(V(Cols("* a 8 a",mine==null?T("Kuşandıklarını okuyup tek tıkla A tarafına alabilirsin.",13,Sub):(FrameworkElement)Tagged("GERÇEK","Kuşandıkların   ·   "+Age(mine.Time)),Btn("Ekrandan oku",()=>ReadOwn(Rules.Heroes[H],x=>{if(x.Level>0)userLevel[H]=x.Level.ToString();Render(true);})),Gap(),Btn("A ⇄ B",()=>{var x=pair[0];pair[0]=pair[1];pair[1]=x;Render(true);})),bar.Children.Count>0?Gap(8):Gap(0),bar,T(bar.Children.Count>0?"Tıklayınca A tarafına geçer. Kademe ekrandan okunmaz, yükseltme okunamadıysa +0 kalır. İkisini de elle kontrol et.":"",12,Sub)),12));
   page.Children.Add(Cols("* 12 *",side(0),Gap(),side(1)));page.Children.Add(result);
   PriceList();
   lv.TextChanged+=(s,e)=>draw();draw();
  }
 
+ static string Span(double hours){
+  if(hours<1)return Math.Max(1,Math.Ceiling(hours*60))+" dk";
+  if(hours<48)return hours.ToString("0.#")+" saat";
+  return (hours/24).ToString("0.#")+" gün";
+ }
+ // Kayıt dosyasındaki eski av ölçümlerinden saatlik net altın. Ölçüm yoksa süre tahmini gösterilmez.
+ double? GoldRate(out string zone){
+  var best=book.Hunts.Where(x=>x.Hero==H).GroupBy(x=>x.Zone).Select(g=>new{g.Key,Rate=Rate(g,x=>x.Net)}).Where(x=>x.Rate>0).OrderByDescending(x=>x.Rate).FirstOrDefault();
+  zone=best==null?null:best.Key;return best==null?null:best.Rate;
+ }
+ static double? Rate(IEnumerable<Run> hunts,Func<Run,double?> measure){
+  var a=hunts.Where(x=>measure(x).HasValue).ToList();return a.Count==0?null:a.Sum(measure)*60/a.Sum(x=>x.Minutes);
+ }
  // Fiyatın kaynağı her satırda yazar. Bilinmeyen fiyat boş kalır.
  void Money(StackPanel result,Choice[] pair,List<ItemUse> usage,Reading ranks){
   string zone;double? rate=GoldRate(out zone);

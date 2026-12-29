@@ -2,17 +2,18 @@
 
 **Legends Idle için resmî olmayan, Türkçe ve Portekizce (PT-BR) Windows yardımcı uygulaması.**
 
-Sürüm: **v1.7.3** · Windows 10/11 x64 · Oyunun geliştiricileriyle bağlantısı yoktur.
+Sürüm: **v1.8** · Windows 10/11 x64 · Ücretsiz · Oyunun geliştiricileriyle bağlantısı yoktur.
 
 ![Benim build'im](Ekranlar/1-benim-buildim.png)
 
 ## Ne yapar?
 
 - **Build danışmanı:** 7 eşyanı değerlendirir, güçlü ve zayıf yönleri yazar, "X yerine Y" önerir ve nedenini açıklar.
-- **Top 15 analizi:** En güçlü 15 oyuncunun ortak build türlerini gösterir.
-- **Yetenek ağacı:** Hangi düğüme, hangi sırayla, kaç puan verileceğini nedeniyle yazar.
-- **Bilgi bankası:** 19 şampiyon, 988 yetenek düğümü ve 258 takılabilen eşya. Kaynak: [resmî wiki](https://wiki.legendsidle.lol/).
-- **Diğer ekranlar:** Gelişim kaydı, wiki setleri, build planı, farm kıyası ve eşya kıyası.
+- **İkonlu yetenek ağacı:** Hangi düğüme, hangi sırayla, kaç puan verileceğini gösterir. 19 şampiyon.
+- **İlk 15:** En güçlü 15 oyuncunun eşyaları, ortak dizilimleri ve tahmini yetenek yolları.
+- **Ne değişti:** İki gün arasında kim neyi bırakıp neye geçti?
+- **Build paylaşma:** Kısa bir kod ya da resim. İçinde oyuncu adı olmaz.
+- **Bilgi bankası, wiki setleri ve eşya kıyası.** Kaynak: [resmî wiki](https://wiki.legendsidle.lol/).
 
 Bütün build ve yetenek sonuçları **öneridir**, oyunda ölçülmedi. Uygulama hasar yüzdesi söylemez.
 
@@ -20,7 +21,7 @@ Bütün build ve yetenek sonuçları **öneridir**, oyunda ölçülmedi. Uygulam
 
 1. Yeşil **Code** düğmesine, sonra **Download ZIP**'e bas.
 2. Zip'i bir klasöre çıkar. Zip'in içinden çalıştırma.
-3. `Legends Idle Companion v1.7.3.exe` dosyasını aç. `Site` klasörü yanında kalsın.
+3. `Legends Idle Companion v1.8.exe` dosyasını aç. `Site` klasörü yanında kalsın.
 
 Program imzasız olduğu için Windows uyarı gösterebilir. Ayrıntılı kılavuz: [Başlarken.txt](Başlarken.txt)
 
@@ -28,16 +29,31 @@ Program imzasız olduğu için Windows uyarı gösterebilir. Ayrıntılı kılav
 
 | Sürüm | İlk 15 nasıl okunur? |
 |---|---|
-| `Legends Idle Companion v1.7.3.exe` | **Elle takip** ya da **otomatik tarama** |
-| `Arkadas-Surumu\Legends Idle Companion v1.7.3.exe` | Yalnız elle. Oyunda tıklayan kod içinde yoktur |
+| `Legends Idle Companion v1.8.exe` | **Elle takip** ya da **otomatik tarama** |
+| `Arkadas-Surumu\Legends Idle Companion v1.8.exe` | Yalnız elle. Tarama kodu içinde yoktur |
 
 > **Dikkat:** Otomatik tarama oyunda kendisi tıklar ve oyunun geliştiricileri buna henüz onay vermedi. Onay gelene kadar **Elle takip**'i kullan.
 
+## Oyunda ne zaman tıklar?
+
+Kendiliğinden hiçbir zaman. Yalnız şu iki durumda, sen başlatınca:
+
+1. **İlk 15'i tara** (yalnız ana sürümde): Sıralama ekranında gezer.
+2. **Destek ol > Kodu benim için gir** (iki sürümde de): Önce hangi düğmelere basacağını yazar ve onayını ister. Onaylarsan Ayarlar > Hesap > Arkadaşlarını davet et yolundan davet kodunu yazar ve bir kez **Kullan**'a basar. Hesap silme, sıfırlama ve çıkış düğmelerine basması kodda yasaktır. Hesap bilgisi almaz.
+
+Davet kodu zorunlu değildir. Kodu kullanırsan uygulamayı yapan da oyunda ödül kazanır, kartta açıkça yazar. Kodu elle girmek için adım adım rehber de var.
+
 ## Ekranlar
 
-| Eşya önerisi | Yetenek ağacı |
+| Yetenek ağacı | Ne değişti |
 |---|---|
-| ![Eşya önerisi](Ekranlar/2-esya-onerisi.png) | ![Yetenek ağacı](Ekranlar/5-yetenek-agaci.png) |
+| ![Yetenek ağacı](Ekranlar/2-yetenek-agaci.png) | ![Ne değişti](Ekranlar/4-ne-degisti.png) |
+
+| Build resmi | Português |
+|---|---|
+| ![Build resmi](Ekranlar/3-build-karti.png) | ![Português](Ekranlar/5-portugues-arvore.png) |
+
+Resimlerdeki oyuncular örnektir, gerçek değildir.
 
 ## Kayıtların nerede?
 
@@ -52,9 +68,9 @@ Kayıtlar yalnız kendi bilgisayarında durur: `%LOCALAPPDATA%\LegendsIdleCompan
 | `Kaynak` | C# / WPF kaynak kodu, testler ve veri betikleri |
 | `Veri` | Wikiden alınan yapılandırılmış veri, kaynak adresleri ve [eksik bilgiler](Veri/EKSİKLER.md) |
 | `Site` | "Siteyi aç" düğmesinin kullandığı yerel site |
-| `Arkadas-Surumu` | Oyunda tıklamayan sürüm |
+| `Arkadas-Surumu` | İlk 15'i taramayan sürüm |
 
-Son sürümün ayrıntısı: [Rapor v1.7.md](Rapor%20v1.7.md)
+Sürüm geçmişi: [Değişiklikler.txt](Değişiklikler.txt)
 
 ## Derleme
 
@@ -64,7 +80,7 @@ Ek kurulum gerekmez, Windows'taki .NET Framework 4 derleyicisi yeter:
 .\Kaynak\Derle.ps1 -OutputFile "$PWD\Deneme.exe"
 ```
 
-Oyunda tıklama kodu olmayan sürüm için `-Arkadas` ekle. Testlerin nasıl çalıştırılacağı [Başlarken.txt](Başlarken.txt) dosyasının sonunda yazıyor.
+Tarama kodu olmayan sürüm için `-Arkadas` ekle. Testlerin nasıl çalıştırılacağı [Başlarken.txt](Başlarken.txt) dosyasının sonunda yazıyor.
 
 `WikiVeri.py` önceden indirilmiş wiki sayfalarını okur. O sayfalar depoda yoktur, sonuçları `Veri` klasöründedir.
 

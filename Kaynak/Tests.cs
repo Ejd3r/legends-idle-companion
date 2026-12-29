@@ -105,7 +105,7 @@ partial class Desk : Window {
   check(Rules.Check(0,changed,true)!=null,"unassigned point");
   check(Rules.Trees.All(tree=>tree.Where(x=>x.Row==9).All(x=>x.Cost(1)==40&&x.Cost(2)==100)),"apex cost");
   check(Rules.Items.All(item=>item.Stats.All(k=>Rules.Factor(k.Key,3,0,item.BaseLevel,item.BaseLevel,item.BaseLevel)==1)),"catalog identity");
-  for(int h=0;h<4;h++)for(int t=0;t<7;t++){
+  for(int h=0;h<4;h++)for(int t=3;t<7;t++){
    copy.Hero=h;copy.Tab=t;w.Render();w.ContentAsLayout();
    check(w.page.Children.Count>0,"layout "+h+"/"+t);
   }
@@ -117,8 +117,6 @@ partial class Desk : Window {
   for(int m=0;m<5;m++){w.listMode=m;w.rankSort=m%4;w.Render(true);w.ContentAsLayout();check(w.page.Children.Count>3,"top 15 view "+m);}
   w.prices.Notes.Add(new PriceNote{Key="k",Name="DEMO",Grade=3,Tier=50,Price=100,At=DateTime.Now});
   copy.Tab=3;w.Render();w.ContentAsLayout();check(w.page.Children.Count>4,"gear with own items and price notes");
-  copy.History.Add(new Snapshot{Hero=1,Level=71,Source="DEMO",At=DateTime.Now});copy.Hunts.Add(new Run{Hero=1,Zone=Rules.Zones[3],Minutes=60,X0=0,X1=1000000,G0=0,G1=5000,Cost=0,At=DateTime.Now,Source="DEMO"});
-  copy.Tab=2;w.Render();w.ContentAsLayout();check(w.page.Children.Count>4,"farm with forecast");
   if(part=="")Verify17(check,folder,"");
   File.WriteAllLines(FilePath.Combine(folder,"check-ok.txt"),log);
  }
@@ -232,19 +230,16 @@ partial class Desk : Window {
   check(o.Champion=="Lulu"&&o.Level==71&&o.Free==2&&o.Power==2594,"own HUD: champion, level, points, power");
   check(o.Gear.SequenceEqual(new[]{"Meltem A","Melanet B","Tezyürüyüş Çizmeleri A"}),"own HUD: transient counter is not an upgrade");
   check(o.XpNow==115931&&o.XpNeed==Market.Need[71],"own HUD: XP bar matches official level table");
-  var hunt=ScreenParser.Hunt(hud);
-  check(hunt.Zone=="Alacakurtlar · Mavi"&&hunt.Minutes==83&&hunt.Xph==1.1e6&&hunt.Gph==126200&&hunt.Balance==-2102,"own hunt analyzer");
   check(Rules.Zones.SequenceEqual(Market.Zones.Select(z=>z.Name)),"zone names match");
   var shop=new TrapNode("Pazar");
-  ScreenParser.Read(F(15,"Legends Idle",F(20,"",shop)),champs);ScreenParser.Own(F(15,"Legends Idle",F(20,"",shop)));ScreenParser.Hunt(F(15,"Legends Idle",F(20,"",shop)));
+  ScreenParser.Read(F(15,"Legends Idle",F(20,"",shop)),champs);ScreenParser.Own(F(15,"Legends Idle",F(20,"",shop)));
   check(!shop.Opened,"market window is never entered");
   // Yükseltme üç ayrı metin olarak gelebilir. Artısız sayı yine yükseltme değildir.
   check(ScreenParser.Suffix(new[]{"A","+","7"})==" A+7"&&ScreenParser.Suffix(new[]{"+","10","SS"})==" SS+10"&&ScreenParser.Suffix(new[]{"B+","6"})==" B+6"&&ScreenParser.Suffix(new[]{"A + 7"})==" A+7","upgrade split into separate texts");
   check(ScreenParser.Suffix(new[]{"A","5"})==" A"&&ScreenParser.Suffix(new[]{"+","7"})==""&&ScreenParser.Suffix(new[]{"A","+","11"})==" A"&&ScreenParser.Suffix(new[]{"A","+"})==" A","bare or invalid counter is still not an upgrade");
   // Site aktarımı
-  var sb=new Book();sb.History.Add(new Snapshot{Hero=1,Level=71,Free=2,Power=2965,At=new DateTime(2026,12,28,20,0,0),Source="a\"b\\<",Note=null});sb.Hunts.Add(new Run{Hero=2,Zone="Alt Koridor",At=new DateTime(2026,12,28),Minutes=1.5,G0=10,G1=5});
-  var js=SiteExport.Json(new DateTime(2026,12,28,21,0,0),new[]{new Reading{Champion="Lulu",Time=new DateTime(2026,12,28),Rows={new RankRow{Rank=1,Player="DEMO",Level=98,Power=4470,Gear=new[]{"Seraph'ın Şefkati A+7"}}}}},new OwnGear[0],sb);
-  check(js.StartsWith("{\"at\":\"2026-12-28T21:00:00\",\"readings\":[{\"c\":\"Lulu\"")&&js.Contains("\"gear\":[\"Seraph'ın Şefkati A+7\"]")&&js.Contains("\"source\":\"a\\\"b\\\\\\u003c\",\"note\":null")&&js.Contains("\"min\":1.5,\"xp\":null,\"gold\":-5,\"cost\":null"),"site export json");
+  var js=SiteExport.Json(new DateTime(2026,12,28,21,0,0),new[]{new Reading{Champion="Lulu",Time=new DateTime(2026,12,28),Rows={new RankRow{Rank=1,Player="DEMO",Level=98,Power=4470,Gear=new[]{"Seraph'ın Şefkati A+7"}}}}},new[]{new OwnGear{Champion="a\"b\\<",Time=new DateTime(2026,12,28),Level=71,Gear=new[]{"Meltem A"}}});
+  check(js.StartsWith("{\"at\":\"2026-12-28T21:00:00\",\"readings\":[{\"c\":\"Lulu\"")&&js.Contains("\"gear\":[\"Seraph'ın Şefkati A+7\"]")&&js.EndsWith("\"own\":[{\"c\":\"a\\\"b\\\\\\u003c\",\"time\":\"2026-12-28T00:00:00\",\"level\":71,\"gear\":[\"Meltem A\"]}]}"),"site export json");
   bool nosite=false;try{SiteExport.Write(FilePath.Combine(FilePath.GetTempPath(),"yok-"+Guid.NewGuid()),"{}");}catch(FileNotFoundException){nosite=true;}check(nosite,"site export needs the site folder");
 #if !ARKADAS
   // Tarayıcı
@@ -303,8 +298,8 @@ partial class Desk : Window {
   var c2=Meta.Cores(rows,2);check(c2[0].Count==4&&string.Join("",c2[0].Items)=="ab"&&c2.All(c=>c.Count>1&&!c.Items.Any(i=>i.StartsWith("boot"))),"core pairs");
   check(Meta.Cores(rows,3)[0].Count==3&&string.Join("",Meta.Cores(rows,3)[0].Items)=="abc"&&Meta.Cores(rows,4).Single().Count==2,"core triples and quads");
   check(Meta.Median(new[]{5,1,3})==3&&Meta.Median(new[]{4,1,3,2})==2.5,"median");
-  foreach(var page in SetPage.Bundled())check(page.Paths.All(p=>{string got=Meta.Path(new RankRow{Gear=p.Items.Select(i=>i.Name).ToArray()},page);return got==null||got==p.Title;}),"path tendency "+page.Name);
-  check(Meta.Path(rows[0],SetPage.Bundled()[0])==null,"path unknown without overlap");
+  foreach(var page in SetPage.Bundled())check(page.Paths.All(p=>{var got=Advisor.Guess(Guide.Champ(page.Name),p.Items.Select(i=>Piece.Parse(i.Name)));return got.Sure==Sure.Strong&&got.Way(got.First)==p.Title;}),"path tendency "+page.Name);
+  check(Advisor.Guess(Guide.Champs[0],rows[0].Gear.Select(Piece.Parse)).Sure==Sure.None,"path unknown without overlap");
   // Resmî fiyat, XP ve bölge tabloları
   bool official;var blade=Market.Vendor["gume-do-infinito"];
   check(Rules.Items.All(i=>Market.Vendor.ContainsKey(i.Key)&&Market.Vendor[i.Key].Tier==i.BaseLevel&&Market.Vendor[i.Key].Name==i.Name),"vendor price for all 248 items");
@@ -314,7 +309,6 @@ partial class Desk : Window {
   check(Market.XpTo(72,new Snapshot{Level=71,XP=Market.Total[71]+115931})==757743-115931&&Market.XpTo(72,new Snapshot{Level=71})==757743&&Market.XpTo(72,new Snapshot{Level=71,XP=5})==757743,"XP to next level");
   check(Math.Abs(Market.XpKept(105,Market.Zones[3])-.8)<1e-9&&Math.Abs(Market.XpKept(400,Market.Zones[3])-.1)<1e-9&&Market.XpKept(60,Market.Zones[3])==1,"XP falloff");
   check(Market.AfterFee(101)==95&&Market.AfterFee(1000)==950,"5% fee rounded up");
-  check(Trust(1,500)=="Zayıf"&&Trust(2,30)=="Orta"&&Trust(3,90)=="Güçlü","farm confidence");
   string pf=FilePath.Combine(folder,"DEMO-fiyat.xml");var pb=new PriceBook();
   pb.Notes.Add(new PriceNote{Key="k",Grade=3,Tier=50,Refine=2,Price=100,At=t0});pb.Notes.Add(new PriceNote{Key="k",Grade=3,Tier=50,Refine=2,Price=120,At=t0.AddDays(1)});pb.Save(pf);pb.Save(pf);
   var back=PriceBook.Read(pf);check(back.Latest("k",3,50,2).Price==120&&back.Latest("k",3,50,3)==null&&back.Latest("k",4,50,2)==null,"price notes match exact variant");

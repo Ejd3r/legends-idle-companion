@@ -5538,5 +5538,435 @@
   "adres": "https://wiki.legendsidle.lol/tr/formulas/interacoes",
   "okundu": "2026-12-29T16:52:10+03:00",
   "sha256": "3c188fe66ce8b084cf6c0a664235ba05a967e280f7804515becc7cb0e50a03c4"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/arvore/ad.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "b06151425fd1258d4256dd23d4ff86236b50ad57aad430ebfa40d4c7a3f4d512"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/arvore/ap.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "e109fdb83c0945d35bba8f208bc3fe9a21f51e046c8d03e969579acd44bebd43"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/arvore/talentos.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "1b3b15cd7abc03a118d04570f001022f98b9cbea548e1a51a33e1893e95789e0"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ahri-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "f96bf9951caa7bb1e31db6b9f49619b0cfe192b43434f6ba54a80ec64149e7fa"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ahri-p.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "1ea266c99f6eb531c80d6afc7c42ebb31b2899ac17d93fd45896fb6265e3eebe"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ahri-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "3c7e83fb487ed71dc30c17aa8f10e9e8504d63be63c4a8ffdc09bb49c93e70be"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ahri-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "8abaed6e845ed7565cf5b82cba8be1a13feaf8b783bdb5baa04495e32eef00b5"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ahri-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "1787afec0d1b125cac559a80453ccf754e6e09681488ffc58db9e132a3f93ddb"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/aurelion-sol-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "32c8891ea35fe49ae239d32ff2861e7d5928d332031731f3b3b096bcbffa2934"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/aurelion-sol-p.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "224e42565d0813749415ad1aad627214fa5b28a7210bf801e5c05b30a4e47ec4"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/aurelion-sol-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "59a24dca5702e45c9a35e8cc91968abd5075af4510d0738cd385ad76970efec2"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/aurelion-sol-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "f4f0f4158ea1b8b8de34ea41bf8aa0b4dfc3540ea1e03105f4544230a1d36a67"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/aurelion-sol-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "a1b3685fba28217458cf69471936ab2d08971b48838aca80a7c5fe63a375bdbe"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/braum-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "5d00265cd7d2c5b6ba3c7fdd734f928c2b70596983ed697b06f43bee8188e8f3"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/braum-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "463649d1cc5c9498b5dc936427f2bfff6398643d9c5d20312b233ad6b9cbf882"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/braum-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "524f8fe3e598987f136f82973d8a2bccb5ebe018a48619e34338111c53565918"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/braum-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "2986b79193fd54be252ac2ec650d9065bea5cf99677bc9de4f0fe555681a8cbf"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/darius-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "286b1d84ad4514a68f610297bdbb3f2512cdbd7eb93b3c5516a1ce7cfd4d9b2b"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/darius-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "f127ce5ee0c37e110560480b6127a55cefc6461b2f7bbd6f8d6a3a8e27a088e0"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/darius-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "71f5bdc3907689c05943948cefa736733b356528b12cd37d3045be53356d4fd1"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/darius-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "34094628e97b99bf73de2c1984d3e82776d021ea2c1dd6c6b670a902064d3a4b"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/draven-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "882918a1b2f15aa62950697155b4694b74619c57fdcd447bfd34c34b47d2dfa4"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/draven-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "a116bd542a5d6fd107901ce675d56394abcece390249d422ea3aa939d6c09580"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/draven-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "1af9bc003d80884a5d2f63f98858db6271c27951c474683d4f13d72d79472258"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/draven-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "dca07332b5b4811b97952759e60bbd4440e27350224a1ae26655a925ccfaf71d"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ezreal-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "a21307536251479f6d90b6390a1bb6a858c220b5c7b5b5ed1287d735e823b812"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ezreal-p.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "640571161a12c395256538570716925066ece4f0eeadf1266faf1c1549e38de8"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ezreal-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "663f57a950f6f923a89ce9459f96168c85c5a643bc53b99f8aac46fa9951bcca"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ezreal-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "d7ece73967f9e141e810f33c99e385f6e4519ef5590f5caf18075b73b5d2d18b"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/ezreal-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "db519413f69b4f6bf9452c0bc7a89ba306d59221944aeea0662c9fad580f2302"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/galio-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "e5d2e083d234c0c14b0021c6b3b0f759f0657eb3e87fa0a2a218b780246538b1"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/galio-p.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "45ff3a267468a54554c75f3cef6eb598af4f5bf32a6baed76dad8da492dc4b0e"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/galio-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "c45f6c50635ee953e50e8ed2a8d05bdbd55cbfc50596f27db56c9235c4543a9c"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/galio-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "827e3e04d6c09c98cde8ac67052bde9ca24254b7d68813341e4e141baab6a1e5"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/galio-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "e1d27941a172cac0fc4ee230f05e1d67b69ccda89f0dbe398f8e36f7140ac53a"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/garen-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "f53a2419936cfdde6734a3a322f08029d08995e2806404dc9011c9173a09cb5e"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/garen-q.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "75c3ef7907858e71b471a46c46ee6735f266734414a0439d5de3adea808c36b6"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/garen-r.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "d102a51e678d08143987a3de52c3eb9f7bd5ae6d04e61ecee401ded657b1894e"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/garen-w.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "fa18b805fd9288845144867b54ce7ebab711c71461269e4c483ab44bc67b4796"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/irelia-e.png",
+  "okundu": "2026-12-29T22:04:00+03:00",
+  "sha256": "a3e658baece4ebd21506865b817368a40964a2f1f0a90108048bcc25319fba09"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/irelia-p.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "f2a2add26294814b84538c7c652e7616f85b1df5d433315701d9dd3f3363f980"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/irelia-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "3a888b4e061d6e3de4341d99e0dd0c06ecc237581632dca64c46304a1d113573"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/irelia-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "fdb3ded29a34cb39b6ac6621410021fd402364efaef9495763fcb262690a0a88"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/irelia-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "0ba4860ef8c297f00ace159f40447b4042f08f8a97216f33ea4b11e89da58217"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/katarina-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "02f0e9519d6b42953c39cdb1d314175e3f3fac29665b5f1de37ed5f732ac1de4"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/katarina-p.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "6e4d22a37b91d5f6b98ab858daf36b72fe873be77355e6e35069100207bdf787"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/katarina-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "489d8177f923a8c41abb89f1588b0d370f3a937a679b7d4a6c8f0b5e7f9a55c9"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/katarina-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "05c771c2f51c3d63ff2562663026b65da5e81fd6b15662e93dd06207d027a191"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/katarina-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "5ffd04e32737c319dd48fb1d9ba58b07446c52d928a1e39e64fa4ebc80621fbb"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/locke-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "d152326e625a75ebcf59f7840c86e7535e7a6d9a143cf5821b50c0d9f7e4e5c2"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/locke-p.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "e60aef5308e474db2ab554081d3360f82e0f176c89c678f2cabc1487cee2b909"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/locke-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "db39a1941d3194da3d60aab204515b40f98cff958dd2b8f4a806de1d55ac8561"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/locke-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "2cc8e84866451dabbabc60887a71a17a156055908086889319b01c534288fc70"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/locke-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "48134cc0a62458991b3c3afec99a128e2e4aad2bac840af0200edc708a6db1dc"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lulu-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "98f88146304291a35474ad1a472d60e2674a3495a462a9fe4e79093f6e195f07"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lulu-p.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "2fa1252dc4dbbc77e3cd835f4b962ec29259bcc626ae83e745dff74f4c335fb9"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lulu-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "d173321de2e4fcfac6ca3a1842fe6f31d569bd5975b549efe36d1395fdf966ec"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lulu-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "00eae65713e044b4ff3d06ad7d11ad554a7ba331e39e8064218bed222c7bbef7"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lulu-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "dddcc7a467ffe05d5d8be6e7b2b14059bb9edd328650823f1aac6ee8ab678567"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lux-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "37fdc97fe4dde8d6f4ee8220b2f1747983911fce6eb323878e809df6f79a38cb"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lux-p.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "23d8ee507afc73c0a716f8e6bfcf92a8a9ebdf0a1e1120c0dc923de8ef22af32"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lux-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "9c27a23283e9451c8580fc650866cdc534ee295c2deb9743392d6750a617f9a0"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lux-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "24e0afd5a53f2df6b7820a9570db589670bfef584fbd461b1064f1cb25e472f9"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/lux-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "de14cde79b895ea86410bd536a4931823a9372030d70e9bc2ad12ee5eb972e7c"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/singed-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "1721c6d65f99411cf35e7dc2809f2f6fac4360cb3168245ad6a46b2ede8999aa"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/singed-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "d595d368bb9e9e130165547c021387f44ba64ddd457fb783a994f62a0dee2efe"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/sion-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "250c85e064fb994afd542f826c3b401f530277f85c00986cff277a81c78d308b"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/sion-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "e8b00fe0ec1412319db47dc7e1d2b8176cab59ebbf6fa40e53b61cc6ba8bcca5"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/sion-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "2ca6f0f4ffc4f7298afaebc75235fcbb5b0b061a6a3b9abb33bda180959d2a2c"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/sion-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "94f8713034e9fbceba715d470707ff54794c19ccf71bbd4b55f02e9ddc2a50ff"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/twitch-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "75c459beffd27f1927aabd34afbcf197e660f2795efb060d601bd1d3f5e33963"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/twitch-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "a0976837e31ed1f0ae6c53f6d5225afb57e17a51cf817d430b3943249e71c1b2"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/twitch-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "f8fdefc742d57406ece5ee9e9da5380b63419209695cff49db5642f38bc9e2a8"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yasuo-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "b4967dafa9254415e8115c27da7ee23b2ae9961b951095da49b6b99abe19fa65"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yasuo-p.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "a715ddf5de2956f563c458bb26741b7cb21b492bcd9ae98579048983855af8a2"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yasuo-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "eda9c6a6c95ba5f8b596809608f43476aef0549222b8178814ede0429a521fb9"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yasuo-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "2be1b36b85a0dfb2062c3a84f7cab2756cec40914d8a73649776d3697cd00818"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yasuo-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "ec46e8bbcc6e5dd1ad5cef4f534517eaf0521d6bf873f0bde69c04d8c2d35312"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yone-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "b5de355eccc7b94b67825d790582350da7322d83ebe509f46662be31f1d41e19"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yone-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "2617f41c11319c56cea56f9b2deeb31095a4f8f763a58ac11680e585f0d16c40"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yone-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "47de2474cb051992f2176092bea3172ccb8c5927dfcafd6a82a162bf8e3c8f71"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/yone-w.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "bc1ade3e44c981ee40ca9eeed52f868bf61404ee1a9577d2de91cd72c3f8b503"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/zeri-e.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "4c4920f1ee776c6bb91e7ecccd7292cba74a5da2beac71b3d58cbd311d47737c"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/zeri-q.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "dbd5bbe4af66ccea17f435bf919a26c6890248f92c084148e47827ef85a4a29e"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/zeri-r.png",
+  "okundu": "2026-12-29T22:05:00+03:00",
+  "sha256": "2470dc6f3814f8062ba3a66f5c36bd1e7bbd6d27210fac155efc221946aefd99"
+ },
+ {
+  "adres": "https://wiki.legendsidle.lol/static/skills/zeri-w.png",
+  "okundu": "2026-12-29T22:06:00+03:00",
+  "sha256": "ce636702c607893b40f7ce6fa2fea6aaadcff9797e3d4270c88c2c495bb2ab9f"
  }
 ]

@@ -17,13 +17,11 @@ static class SiteExport {
  static string N(double? d){return d.HasValue?d.Value.ToString("R",CultureInfo.InvariantCulture):"null";}
  static string T(DateTime d){return S(d.ToString("yyyy-MM-ddTHH:mm:ss"));}
  static string A(IEnumerable<string> x){return "["+string.Join(",",x)+"]";}
- public static string Json(DateTime now,IEnumerable<Reading> ranks,IEnumerable<OwnGear> own,Book book){
+ public static string Json(DateTime now,IEnumerable<Reading> ranks,IEnumerable<OwnGear> own){
   return "{\"at\":"+T(now)+
    ",\"readings\":"+A(ranks.Select(r=>"{\"c\":"+S(r.Champion)+",\"time\":"+T(r.Time)+",\"rows\":"+A(r.Rows.OrderBy(x=>x.Rank).Select(x=>"{\"rank\":"+x.Rank+",\"player\":"+S(x.Player)+",\"level\":"+x.Level+",\"power\":"+x.Power+",\"seen\":"+T(x.Seen??r.Time)+",\"gear\":"+A(x.Gear.Select(S))+"}"))+"}"))+
    ",\"own\":"+A(own.Select(o=>"{\"c\":"+S(o.Champion)+",\"time\":"+T(o.Time)+",\"level\":"+o.Level+",\"gear\":"+A(o.Gear.Select(S))+"}"))+
-   ",\"history\":"+A(book.History.Select(h=>"{\"c\":"+S(Rules.Heroes[h.Hero])+",\"at\":"+T(h.At)+",\"level\":"+h.Level+",\"free\":"+N(h.Free)+",\"xp\":"+N(h.XP)+",\"power\":"+N(h.Power)+",\"source\":"+S(h.Source)+",\"note\":"+S(h.Note)+"}"))+
-   ",\"hunts\":"+A(book.Hunts.Select(h=>"{\"c\":"+S(Rules.Heroes[h.Hero])+",\"at\":"+T(h.At)+",\"zone\":"+S(h.Zone)+",\"min\":"+N(h.Minutes)+",\"xp\":"+N(h.Experience)+",\"gold\":"+N(h.G1-h.G0)+",\"cost\":"+N(h.Cost)+",\"kill\":"+N(h.Kills)+"}"))+
-   ",\"plans\":"+A(book.Plans.Select((p,i)=>"{\"c\":"+S(Rules.Heroes[i])+",\"level\":"+p.Level+",\"goal\":"+p.Goal+",\"ranks\":["+string.Join(",",p.Ranks)+"],\"done\":["+string.Join(",",p.Done.Select(d=>d?"true":"false"))+"]}"))+"}";
+   "}";
  }
  // Site bulunamazsa hata verir, bulunursa açılacak dosyanın yolunu döner.
  public static string Write(string root,string json){
@@ -40,7 +38,7 @@ partial class Desk {
   if(testing)return;
   Save();
   var ranks=catalog.Select(c=>LoadReading(c.Name)).Where(r=>r!=null&&r.Rows.Count>0).ToList();
-  System.Diagnostics.Process.Start(SiteExport.Write(Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"Site"),SiteExport.Json(DateTime.Now,ranks,own,book)));
+  System.Diagnostics.Process.Start(SiteExport.Write(Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"Site"),SiteExport.Json(DateTime.Now,ranks,own)));
  }
 }
 }

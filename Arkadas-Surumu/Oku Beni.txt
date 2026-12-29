@@ -3,7 +3,7 @@ Resmî olmayan Türkçe yardımcı uygulama
 
 KURULUM
 1. Zip dosyasını bir klasöre çıkar. Zip'in içinden çalıştırma.
-2. Legends Idle Companion v1.7.3.exe dosyasını aç. Site klasörü yanında kalmalı.
+2. Legends Idle Companion v1.8.exe dosyasını aç. Site klasörü yanında kalmalı.
    Sağ üstten Türkçe veya Português seçebilirsin.
 Program imzasız olduğu için Windows uyarı gösterebilir. Dosyayı sana gönderen
 kişiyi tanımıyorsan açma.
@@ -15,6 +15,23 @@ kişiyi tanımıyorsan açma.
 4. İlk 15 oyuncunun profilini tek tek aç. Her profil okununca listede işaretlenir.
 5. Bitince Takibi durdur'a bas. İstersen Siteyi aç ile tarayıcıda gör.
 
-Bu sürüm oyunda hiçbir yere tıklamaz, pazarı okumaz ve kayıtlarını hiçbir yere
-göndermez. Yalnız wiki setlerini yenilemek için oyunun wiki sitesine bağlanır.
+BUILD KODU VE RESMİ
+Danışman > Benim build'im > Paylaş bölümünde Kod yapıştır ile sana gelen LI1-
+kodunu yeni bir build olarak açarsın. Kodu kopyala ve Resmi kopyala ile kendi
+build'ini gönderebilirsin. Kodda ve resimde ad yoktur.
+
+İKONLU YETENEK AĞACI
+İlk 15 > Yol eğilimi'nde oyuncuya tıkla, tahmini yolu ağaç olarak açılır.
+Danışman > Yetenek ağacı aynı çizimle kendi build'ine öneri verir.
+
+DESTEK OL
+Uygulama ücretsiz. İstersen sağ üstteki Destek ol'dan davet kodumu kullan:
+MREJDER. Zorunlu değil. Yalnız 7 günden yeni hesaplar kod girebilir, bir kez.
+Kodu kopyala ve adımları göster: kodu kendin girersin.
+Kodu benim için gir: onaylarsan uygulama kodu oyunda senin yerine girer.
+
+Bu sürüm oyunda kendiliğinden hiçbir yere tıklamaz. Tek istisna, sen isteyip
+onaylayınca davet kodunu girmesidir. İlk 15'i tarayan kod bu sürümde yoktur.
+Pazarı okumaz ve kayıtlarını hiçbir yere göndermez. Yalnız wiki setlerini
+yenilemek için oyunun wiki sitesine bağlanır.
 Kayıtların bu bilgisayarda kalır: %LOCALAPPDATA%\LegendsIdleCompanion

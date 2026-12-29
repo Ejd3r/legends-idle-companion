@@ -9,7 +9,6 @@ sealed class ItemUse {
  public double Share{get{return Total==0?0:100.0*Count/Total;}}
 }
 sealed class Core {public string[] Items;public int Count;public int[] Owners;}
-sealed class PathVote {public string Title;public int Count;public int[] Owners;}
 static class Meta {
  // Kayıtta çizme her zaman yedinci yuvadadır.
  public static List<ItemUse> Usage(IList<RankRow> rows){
@@ -32,18 +31,6 @@ static class Meta {
    .GroupBy(x=>string.Join("|",x.Items)).Where(g=>g.Count()>1)
    .Select(g=>new Core{Items=g.First().Items,Count=g.Count(),Owners=g.Select(x=>x.Row).OrderBy(x=>x).ToArray()})
    .OrderByDescending(c=>c.Count).ThenBy(c=>c.Owners.Sum()).ThenBy(c=>string.Join("|",c.Items),StringComparer.Ordinal).ToList();
- }
- // Oyuncunun eşyalarını wiki yollarıyla karşılaştırır. En az iki ortak eşya ve tek birinci gerekir.
- public static string Path(RankRow r,SetPage page){
-  var mine=new HashSet<string>(r.Gear.Take(6).Select(RankRow.Base));
-  var hits=page.Paths.Select(p=>new{p.Title,N=p.Items.Count(i=>mine.Contains(i.Name))}).OrderByDescending(x=>x.N).ToList();
-  return hits[0].N<2||hits[0].N==hits[1].N?null:hits[0].Title;
- }
- public static List<PathVote> Paths(IList<RankRow> rows,SetPage page){
-  var votes=rows.Select(r=>new{r.Rank,Path=Path(r,page)}).ToList();
-  return page.Paths.Select(p=>p.Title).Concat(new string[]{null}).Select(t=>{
-   var who=votes.Where(v=>v.Path==t).Select(v=>v.Rank).OrderBy(x=>x).ToArray();
-   return new PathVote{Title=t,Count=who.Length,Owners=who};}).ToList();
  }
  // Boş değil: iki sette de bulunan yalın eşya adı sayısı.
  public static int Shared(IEnumerable<string> a,IEnumerable<string> b){return a.Select(RankRow.Base).Distinct().Intersect(b.Select(RankRow.Base)).Count();}

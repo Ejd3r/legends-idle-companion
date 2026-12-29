@@ -14,6 +14,15 @@ sealed class Swap {
  public List<string> Why=new List<string>(),Lose=new List<string>();public string Even,Access;public bool Open;public int Users,Of;
 }
 sealed class PieceReport {public Piece Piece;public int Slot,Verdict;public double Worth;public List<StatLine> Stats=new List<StatLine>();public List<Note> Notes=new List<Note>();public List<Swap> Swaps=new List<Swap>();}
+// Bir oyuncunun eşyalarından yol tahmini. İlk 15, Danışman ve site aynı hesabı kullanır.
+enum Sure {None,Between,Fair,Strong}
+sealed class Proof {public Item Item;public bool Set;public Talent[] Nodes;}
+sealed class PathGuess {
+ public Champ C;public int First=-1,Second=-1,Known;public int[] Points=new int[3];public Proof[][] Proofs=new Proof[3][];public Sure Sure;
+ public string Way(int w){return C.Ways[w].Name.ToString();}
+ public string Title{get{return Sure==Sure.None?Lang.L("Belirsiz","Indefinido"):Sure==Sure.Between?Lang.F("{0} ile {1} arasında","Entre {0} e {1}",Way(First),Way(Second)):Way(First);}}
+ public string Power{get{return Sure==Sure.Strong?Lang.L("Güçlü tahmin","Estimativa forte"):Sure==Sure.Fair?Lang.L("Orta tahmin","Estimativa média"):Sure==Sure.Between?Lang.L("İki yol arasında","Entre dois caminhos"):Lang.L("Tahmin yok","Sem estimativa");}}
+}
 sealed class WayFit {public Way Way;public int Index;public double Score;public string[] Hits,Shine;}
 sealed class Step {public Talent Node;public int From,To,Cost,Sum,Level;public bool Now,Side;public string Why;public string Other;}
 sealed class ComboLine {public Combo Combo;public string Names;public int Level;public bool Now;}
@@ -32,7 +41,7 @@ static class Advisor {
  static double[] median;
  static Dictionary<string,double[]> units;
  static readonly Dictionary<string,Ctx> known=new Dictionary<string,Ctx>();
- public static string[] Focuses{get{return Lang.Pt?new[]{"Geral","Grupos","Chefe","Resistência"}:new[]{"Genel","Kalabalık","Boss","Dayanıklılık"};}}
+ public static string[] Focuses{get{return new[]{Lang.L("Genel","Geral"),Lang.L("Kalabalık","Grupos"),Lang.L("Boss","Chefe"),Lang.L("Dayanıklılık","Resistência")};}}
  static bool Scaled(string s){return s=="hp"||s=="ad"||s=="ap"||s=="hreg"||s=="adapt";}
  static double Flat(Item i,string code){double v;return !i.Stats.TryGetValue(code,out v)?0:Scaled(code)?v/Rules.Scale(i.Tier):v;}
  static void Prepare(){
@@ -218,6 +227,26 @@ static class Advisor {
  }
  public static double Fit(Champ c,int focus,IList<Piece> gear){return Fit(c,Ways(c,focus,gear)[0].Index,focus,gear);}
 
+ // ——— Yol tahmini ———
+ // Her eşya bir yola en çok iki puan verir: yolun resmî setindeyse 1, o yolda bir düğümü parlatıyorsa 1.
+ // En yüksek yol 3 puanın altındaysa tahmin yok. İkinciyle fark 0-1 ise iki yol arasında, 2 ise orta, 3 ve üstü ise güçlü.
+ // Üç yol birden yakınsa tek ya da iki yol adı verilmez.
+ public static PathGuess Guess(Champ c,IEnumerable<Piece> gear){
+  var worn=(gear??new Piece[0]).Where(p=>p!=null&&p.Item!=null).Select(p=>p.Item).GroupBy(i=>i.Key).Select(k=>k.First()).ToList();
+  var g=new PathGuess{C=c,Known=worn.Count};
+  for(int k=0;k<3;k++){
+   int w=k;g.Proofs[w]=worn.Select(i=>new Proof{Item=i,Set=c.Ways[w].Set.Contains(i.Key),Nodes=c.Nodes.Where(n=>n.Way==w&&n.Shine.Contains(i.Key)).ToArray()}).Where(p=>p.Set||p.Nodes.Length>0).ToArray();
+   g.Points[w]=g.Proofs[w].Sum(p=>(p.Set?1:0)+(p.Nodes.Length>0?1:0));
+  }
+  var order=Enumerable.Range(0,3).OrderByDescending(w=>g.Points[w]).ToArray();int top=g.Points[order[0]],gap=top-g.Points[order[1]];
+  if(top<3||top-g.Points[order[2]]<=1)return g;
+  g.First=order[0];g.Second=order[1];g.Sure=gap<=1?Sure.Between:gap==2?Sure.Fair:Sure.Strong;return g;
+ }
+ // Ağaçta hangi yol çizilecek: tahmin varsa o, iki yol berabereyse uyumu yüksek olan, tahmin yoksa en uyumlu yol.
+ public static int Lead(PathGuess g,List<WayFit> ways){
+  return g.Sure==Sure.None?ways[0].Index:g.Points[g.First]>g.Points[g.Second]?g.First:ways.First(w=>w.Index==g.First||w.Index==g.Second).Index;
+ }
+
  // ——— Yol seçimi ———
  public static List<WayFit> Ways(Champ c,int focus,IList<Piece> gear){
   var worn=gear.Where(p=>p!=null&&p.Item!=null).Select(p=>p.Item).ToList();
@@ -256,10 +285,10 @@ static class Advisor {
   Func<string,int> has=code=>worn.Count(p=>Gives(p.Item,code,mage));
   switch(tag){
    case "ap":case "ad":case "as":case "crit":case "hp":case "armor":case "mr":
-    int n=has(tag);return n==0?null:n==1?Lang.F("{0} ister; setinde bunu veren tek eşya {1}","Pede {0}; só {1} dá isso no seu conjunto",Guide.Stat(tag),worn.First(p=>Gives(p.Item,tag,mage)).Item):Lang.F("Setindeki {0} eşya {1} veriyor, bu düğüm onunla çalışır","{0} itens do seu conjunto dão {1}, e este nó trabalha com isso",n,Guide.Stat(tag));
-   case "onhit":case "atk":return Lang.L("Temel saldırı ve isabet etkili eşyalarını güçlendirir","Fortalece os itens de ataque básico e efeito ao acertar");
-   case "spell":return Lang.L("Yetenek isabetiyle çalışan eşyalarını daha sık tetikler","Ativa com mais frequência os itens que dependem de acerto de habilidade");
-   case "itemfx":return Lang.L("Eşya etkisi hasarını büyütür; setinde hasar veren pasifler var","Aumenta o dano de efeitos de item; seu conjunto tem passivas de dano");
+    int n=has(tag);return n==0?null:n==1?Lang.F("{0} ister; takılı eşyalardan bunu yalnız {1} veriyor","Pede {0}; dos itens equipados, só {1} dá isso",Guide.Stat(tag),worn.First(p=>Gives(p.Item,tag,mage)).Item):Lang.F("Takılı {0} eşya {1} veriyor, bu düğüm onunla çalışır","{0} itens equipados dão {1}, e este nó trabalha com isso",n,Guide.Stat(tag));
+   case "onhit":case "atk":return Lang.L("Temel saldırı ve isabet etkili eşyaları güçlendirir","Fortalece os itens de ataque básico e efeito ao acertar");
+   case "spell":return Lang.L("Yetenek isabetiyle çalışan eşyaları daha sık tetikler","Ativa com mais frequência os itens que dependem de acerto de habilidade");
+   case "itemfx":return Lang.L("Eşya etkisi hasarını büyütür; takılı eşyalarda hasar veren pasifler var","Aumenta o dano de efeitos de item; os itens equipados têm passivas de dano");
    case "pen":case "shred":return Lang.L("Hedefin direncini aşarak bütün hasarını destekler","Reduz ou ignora a defesa do alvo e ajuda todo o seu dano");
    case "all":return Lang.L("Belirli bir niteliğe bağlı kalmadan bütün hasarı artırır","Aumenta todo o dano, sem depender de um atributo");
    case "skill":return node.Slot=='P'?Lang.L("Pasif hasarını doğrudan büyütür","Aumenta direto o dano da passiva"):Lang.F("{0} hasarını doğrudan büyütür","Aumenta direto o dano do {0}",node.Slot);
@@ -276,7 +305,7 @@ static class Advisor {
  }
  static string NodeWhy(Ctx x,Dictionary<string,double> tv,Talent n,List<Piece> worn,bool mage){
   var lines=new List<string>();var shine=worn.Where(p=>n.Shine.Contains(p.Item.Key)).Select(p=>p.Item.ToString()).ToArray();
-  if(shine.Length>0)lines.Add(Lang.F("Wiki bu düğümü {0} ile eşleştiriyor ve sende var","A wiki liga este nó a {0}, que você tem",string.Join(", ",shine)));
+  if(shine.Length>0)lines.Add(Lang.F("Takılı eşyayla parlıyor: {0}","Brilha com item equipado: {0}",string.Join(", ",shine)));
   foreach(var tag in n.Tags.Where(tv.ContainsKey).OrderByDescending(t=>tv[t])){var s=TagWhy(x,n,tag,worn,mage);if(s!=null&&!lines.Contains(s)){lines.Add(s);if(lines.Count==2)break;}}
   if(lines.Count==0)lines.Add(Lang.F("{0} yeteneğine yeni bir vuruş ekler","Adiciona um novo golpe à habilidade {0}",n.Slot=='P'?Lang.L("Pasif","Passiva"):n.Slot.ToString()));
   return string.Join(". ",lines)+".";
@@ -648,7 +677,7 @@ static class Advisor {
    if(p!=null)add(0,Lang.F("{0}: +{1} denemesi","{0}: tentar +{1}",Held(p),p.Refine+1),Lang.F("Başarı şansı %{0}. Başarısız olursa 1 seviye düşer ve kesin başarı yoktur. Deneme başına {1} altın.","Chance de {0}%. Se falhar, cai 1 nível e não há garantia. {1} de ouro por tentativa.",Num(Guide.Odds[p.Refine+1,p.Grade]),Num((p.Refine+1)*Guide.Gold[p.Grade])));
   }
   // 4. Mana evrimi
-  foreach(var kv in evolve){var p=r.Gear.FirstOrDefault(q=>q!=null&&q.Item!=null&&q.Item.Key==kv.Key);if(p!=null)add(1,Lang.F("{0} → {1} evrimi","Evolução {0} → {1}",p.Item,Guide.Items[kv.Value]),Lang.L("360 mana yükü ve 2.500 altınla dönüşür. Aynı anda yalnız bir mana eşyası dolar.","Evolui com 360 cargas de mana e 2.500 de ouro. Só um item de mana carrega por vez."));}
+  foreach(var kv in Evolve){var p=r.Gear.FirstOrDefault(q=>q!=null&&q.Item!=null&&q.Item.Key==kv.Key);if(p!=null)add(1,Lang.F("{0} → {1} evrimi","Evolução {0} → {1}",p.Item,Guide.Items[kv.Value]),Lang.L("360 mana yükü ve 2.500 altınla dönüşür. Aynı anda yalnız bir mana eşyası dolar.","Evolui com 360 cargas de mana e 2.500 de ouro. Só um item de mana carrega por vez."));}
   // 5. Ağaç
   var next=r.Route.Steps.FirstOrDefault(s=>!s.Now);
   if(next!=null){
@@ -661,7 +690,7 @@ static class Advisor {
   var poor=r.Gear.Where(p=>p!=null&&p.Item!=null&&p.Grade>=0&&p.Grade<3).ToList();
   if(poor.Count>=3)add(0,Lang.L("Kaliteyi yükselt","Suba a qualidade"),Lang.F("{0} eşya A'nın altında. Aynı seviyede bir üst kalite, bir fazla yükseltmeden daha değerlidir (A+6, B+7'den iyidir). Yeni kaliteli eşya bulunca D/C/B'ye pahalı yükseltme yapma.","{0} itens estão abaixo de A. Uma qualidade acima vale mais que um refino a mais (A+6 supera B+7). Não gaste refino caro em D/C/B se achar um melhor.",poor.Count));
  }
- static readonly Dictionary<string,string> evolve=new Dictionary<string,string>{{"manamune","muramana"},{"cajado-do-arcanjo","abraco-de-seraph"},{"aproximacao-invernal","fimbulwinter"},{"tiara-sussurrante","diadema-de-cancoes"}};
+ public static readonly Dictionary<string,string> Evolve=new Dictionary<string,string>{{"manamune","muramana"},{"cajado-do-arcanjo","abraco-de-seraph"},{"aproximacao-invernal","fimbulwinter"},{"tiara-sussurrante","diadema-de-cancoes"}};
  public static void Reset(){known.Clear();}
 }
 }

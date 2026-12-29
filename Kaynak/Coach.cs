@@ -49,7 +49,13 @@ partial class Desk {
   string name=champion;int n=2;while(coach.Builds.Any(b=>b.Name==name))name=champion+" "+n++;
   return new SavedBuild{Name=name,Champion=champion,Time=DateTime.Now,Level=Math.Max(1,Math.Min(100000,LastLevel(champion)??100))};
  }
- int? LastLevel(string champion){int h=Array.IndexOf(Rules.Heroes,champion);var s=h<0?null:book.Last(h);if(s!=null)return s.Level;var o=own.FirstOrDefault(x=>x.Champion==champion);return o==null||o.Level<1?(int?)null:o.Level;}
+ // Bilinen son seviye: ekrandan okunan ekipman ile kayıt dosyasındaki eski ölçümden hangisi yeniyse.
+ Tuple<int,DateTime> Known(string champion){
+  int h=Array.IndexOf(Rules.Heroes,champion);var old=h<0?null:book.Last(h);var read=own.FirstOrDefault(x=>x.Champion==champion&&x.Level>0);
+  if(old!=null&&(read==null||old.At>read.Time))return Tuple.Create(old.Level,old.At);
+  return read==null?null:Tuple.Create(read.Level,read.Time);
+ }
+ int? LastLevel(string champion){var k=Known(champion);return k==null?(int?)null:k.Item1;}
  SavedBuild Mine(){
   if(mine==null){
    var have=own.OrderByDescending(o=>o.Time).FirstOrDefault(o=>Guide.Champ(o.Champion)!=null&&o.Gear!=null);
@@ -96,7 +102,7 @@ partial class Desk {
    var pic=p==null||p.Item==null?(FrameworkElement)new Border{Child=W("+",26,Dark,true),Width=52,Height=52,Background=B("#2A3A56"),CornerRadius=new CornerRadius(8),HorizontalAlignment=HorizontalAlignment.Center}:Icon(p.Item,44);
    if(p==null||p.Item==null){((TextBlock)((Border)pic).Child).HorizontalAlignment=HorizontalAlignment.Center;}
    pic.HorizontalAlignment=HorizontalAlignment.Center;cell.Children.Add(pic);cell.Children.Add(Gap(6));
-   var label=W(p==null?(k==6?Lang.L("Çizme seç","Escolher botas"):Lang.L("Eşya seç","Escolher item")):p.Item==null?p.Raw:p.Item.ToString(),14,Dark,true);label.TextAlignment=TextAlignment.Center;label.MinHeight=38;cell.Children.Add(label);
+   var label=W(p==null?(k==6?Lang.L("Çizme seç","Escolher botas"):Lang.L("Eşya seç","Escolher item")):p.Item==null?p.Raw:p.Work?p.Item.Work.ToString():p.Item.ToString(),14,Dark,true);label.TextAlignment=TextAlignment.Center;label.MinHeight=38;cell.Children.Add(label);
    var q=W(p==null?" ":p.Quality==""?Lang.L("kalite seç","qualidade?"):p.Quality,15,p!=null&&p.Grade>=4?Warn:Deep,true);q.TextAlignment=TextAlignment.Center;cell.Children.Add(q);
    var but=Btn("",()=>PickItem(b,j));but.Content=cell;but.Background=B(Paper);but.BorderBrush=B(Line);but.Padding=new Thickness(6,10,6,8);but.Margin=new Thickness(0,0,k==6?0:7,0);but.HorizontalContentAlignment=HorizontalAlignment.Stretch;
    AutomationProperties.SetName(but,Lang.F("{0}. yuva: {1}","Espaço {0}: {1}",k+1,label.Text));slots.Children.Add(but);
@@ -108,7 +114,7 @@ partial class Desk {
    Space(Act(Lang.L("Kendi ekipmanımı al","Usar meu equipamento"),()=>FromOwn(b))),
    Space(Act(Lang.L("Resmî seti al","Usar conjunto oficial"),()=>FromWiki(b))),
    Space(Act(Lang.L("Sil","Excluir"),()=>{if(MessageBox.Show(Lang.F("“{0}” build kaydı silinsin mi?","Excluir a build “{0}”?",b.Name),"Legends Idle Companion",MessageBoxButton.YesNo)!=MessageBoxResult.Yes)return;coach.Builds.Remove(b);mine=null;openPiece.Clear();Mine();SaveCoach();Render(true);}))});
-  page.Children.Add(Box(V(top,slots,Gap(12),tools),16));
+  page.Children.Add(Box(V(top,slots,Gap(12),tools,ShareRow(b)),16));
   var gear=Pieces(b.Gear);
   if(gear.All(p=>p==null)){page.Children.Add(Card(V(W(Lang.L("Eşyalarını seçerek başla","Comece escolhendo seus itens"),21,Dark,true,8),W(Lang.L("Yukarıdaki yuvalara tıkla ya da hazır bir set al. Kalite ve yükseltmeyi de seçersen öneriler elindeki eşyaya göre hesaplanır.","Clique nos espaços acima ou copie um conjunto pronto. Com qualidade e refino, as sugestões usam os itens que você tem de verdade."),16,Soft))));return;}
   var rows=CoachRows(b.Champion);var report=Advisor.Analyze(c,gear,b.Level,b.Focus,b.Way,rows==null?null:rows.Rows,3);
@@ -260,12 +266,14 @@ partial class Desk {
  static UIElement StepLine(Step s,int from,int cost){
   var line=Cols("120 * 110 130",Chip(Advisor.Kind(s.Node),s.Node.Row==9?Warn:s.Node.Row==5?Good:Deep,s.Node.Row==9?WarnBg:s.Node.Row==5?GoodBg:DeepBg),W(s.Node.Name.ToString(),17,Dark,true),W(s.To+" / "+s.Node.Max,17,Dark,true),W(Lang.F("{0} puan","{0} pontos",cost),16,Soft,true));line.Margin=new Thickness(0,0,0,4);return line;
  }
+ // Kayıtlı oyuncunun yolu: İlk 15'teki tahminle aynı hesap.
+ static int Lead(Champ c,int focus,Piece[] gear){return Advisor.Lead(Advisor.Guess(c,gear),Advisor.Ways(c,focus,gear));}
  void Versus15(Report r,Reading rows){
   page.Children.Add(Head(Lang.L("Gerçek Top 15 kayıtlarıyla karşılaştır","Compare com o Top 15 real"),Lang.L("En çok ortak eşyası olan üç oyuncu. Popülerlik uyum puanına girmez.","Os três jogadores com mais itens em comum. Popularidade não entra na pontuação.")));
   if(rows==null||rows.Rows.Count==0){page.Children.Add(Card(W(Lang.F("{0} için kayıtlı Top 15 profili yok. İlk 15 sekmesinden okutunca burada görünür.","Não há perfis do Top 15 salvos para {0}. Eles aparecem aqui depois da leitura na aba Top 15.",r.C.Name),16,Soft)));return;}
   Func<RankRow,Item[]> items=x=>x.Gear.Select(g=>Guide.ByName(RankRow.Base(g))).Where(i=>i!=null).ToArray();var have=new HashSet<string>(r.Gear.Where(p=>p!=null&&p.Item!=null).Select(p=>p.Item.Key));
   foreach(var row in rows.Rows.OrderByDescending(x=>items(x).Count(i=>have.Contains(i.Key))).ThenBy(x=>x.Rank).Take(3)){
-   var x=row;var theirs=items(x);var gear=Pieces(x.Gear);double fit=Advisor.Fit(r.C,r.Focus,gear);int shared=theirs.Count(i=>have.Contains(i.Key));
+   var x=row;var theirs=items(x);var gear=Pieces(x.Gear);double fit=Advisor.Fit(r.C,Lead(r.C,r.Focus,gear),r.Focus,gear);int shared=theirs.Count(i=>have.Contains(i.Key));
    var icons=Wrap(theirs.Select(i=>{var k=(Border)Icon(i,34);k.BorderThickness=new Thickness(2);k.BorderBrush=B(have.Contains(i.Key)?MintFill:"#45587A");return (UIElement)Space(k);}));
    var other=theirs.Where(i=>!have.Contains(i.Key)).Select(i=>i.ToString()).ToArray();
    page.Children.Add(Card(Cols("52 200 * 190 a",W("#"+x.Rank,20,Deep,true),V(W(x.Player,17,Dark,true),W(Lang.F("Sv. {0}","Nv. {0}",x.Level)+"   ·   "+Advisor.TypeOf(r.C,gear),15,Soft)),V(icons,W(other.Length==0?Lang.L("Bütün eşyaları sende de var.","Você tem todos os itens."):Lang.F("Sende olmayan: {0}","Você não tem: {0}",string.Join(", ",other)),14,Soft)),V(W(Lang.F("{0} / 7 ortak","{0} / 7 em comum",shared),17,shared>=3?Good:Soft,true,3),W(Lang.F("Uyum {0} (sen {1})","Encaixe {0} (você {1})",Math.Round(fit),Math.Round(r.Fit)),15,Dark,true)),Act(Lang.L("İncele","Analisar"),()=>{rankChamp=r.C.Name;openPlayer=x.Player;coachTab=1;Render();})),14,Paper,8));
@@ -282,11 +290,11 @@ partial class Desk {
   page.Children.Add(Box(Cols("230 200 *",Named(Lang.L("Şampiyon","Campeão"),hero),Named(Lang.L("Öncelik","Prioridade"),focus),W(have.Length==0?Lang.L("Henüz kayıtlı profil yok.","Ainda não há perfis salvos."):Lang.F("Kaydı olan şampiyonlar: {0}","Campeões com registros: {0}",string.Join(", ",have)),15,Sub,true)),16));
   if(data==null||data.Rows.Count==0){page.Children.Add(Card(V(W(Lang.F("{0} için kayıtlı Top 15 profili yok","Não há perfis do Top 15 para {0}",rankChamp),20,Dark,true,6),W(Lang.L("İlk 15 sekmesinden profilleri okutunca analiz burada kendiliğinden çıkar. Olmayan kayıt için tahmin üretilmez.","Leia os perfis na aba Top 15 e a análise aparece aqui. Nada é estimado para registros que não existem."),16,Soft))));return;}
   var rows=data.Rows.OrderBy(r=>r.Rank).ToList();
-  var view=rows.Select(r=>{var g=Pieces(r.Gear);var ways=Advisor.Ways(c,rankFocus,g);return new{Row=r,Gear=g,Way=ways[0],Fit=Advisor.Fit(c,ways[0].Index,rankFocus,g),Type=Advisor.TypeOf(c,g)};}).ToList();
+  var view=rows.Select(r=>{var g=Pieces(r.Gear);var guess=Advisor.Guess(c,g);int lead=Advisor.Lead(guess,Advisor.Ways(c,rankFocus,g));return new{Row=r,Gear=g,Guess=guess,Lead=lead,Fit=Advisor.Fit(c,lead,rankFocus,g),Type=Advisor.TypeOf(c,g)};}).ToList();
   var types=V(W(Lang.L("Ortak build türleri","Tipos de build em comum"),20,Dark,true,8));
   foreach(var g in view.GroupBy(x=>x.Type).OrderByDescending(g=>g.Count()).ThenByDescending(g=>g.Average(x=>x.Fit))){
    var core=g.SelectMany(x=>x.Gear.Take(6).Where(p=>p!=null&&p.Item!=null).Select(p=>p.Item)).GroupBy(i=>i.Key).Where(k=>g.Count()==1||k.Count()>1).OrderByDescending(k=>k.Count()).ThenBy(k=>k.Key,StringComparer.Ordinal).Take(6).Select(k=>k.First()).ToArray();
-   var way=g.GroupBy(x=>x.Way.Way.Name.ToString()).OrderByDescending(k=>k.Count()).First();
+   var way=g.GroupBy(x=>x.Guess.Title).OrderByDescending(k=>k.Count()).First();
    var line=Cols("210 90 * 260",V(W(g.Key,17,Dark,true),W(string.Join(" ",g.Select(x=>"#"+x.Row.Rank)),14,Soft)),W(g.Count()+" / "+rows.Count,18,Deep,true),core.Length==0?W(Lang.L("Aynı eşyayı paylaşmıyorlar","Não têm itens em comum"),14,Soft):(UIElement)Wrap(core.Select(i=>(UIElement)Space(Icon(i,30)))),V(W(Lang.F("Ortalama uyum {0}","Encaixe médio {0}",Math.Round(g.Average(x=>x.Fit))),15,Good,true,2),W(Lang.F("Ağaç eğilimi: {0} ({1}/{2})","Tendência de árvore: {0} ({1}/{2})",way.Key,way.Count(),g.Count()),14,Soft)));line.Margin=new Thickness(0,0,0,10);types.Children.Add(line);
   }
   types.Children.Add(W(Lang.L("Tür, eşyaların resmî ailelerinden çıkarılır. Simgeler o türde en çok ortak olan eşyalardır.","O tipo vem das famílias oficiais dos itens. Os ícones são os itens mais comuns do grupo."),14,Soft));
@@ -295,14 +303,14 @@ partial class Desk {
   foreach(var q in view){
    var x=q;bool open=openPlayer==x.Row.Player;string tone=x.Fit>=85?Good:x.Fit>=70?Deep:x.Fit>=55?Warn:Bad;
    var who=V(W(x.Row.Player,17,Dark,true,2),W(Lang.F("Sv. {0}   ·   {1} Güç","Nv. {0}   ·   {1} Poder",x.Row.Level,N(x.Row.Power)),14,Soft));
-   var kind=V(W(x.Type,16,Dark,true,2),W(x.Way.Way.Name.ToString(),14,Soft));var fit=V(W(Lang.F("Uyum {0}","Encaixe {0}",Math.Round(x.Fit)),16,tone,true,4),LightBar(x.Fit,tone,9));fit.Margin=new Thickness(0,0,12,0);kind.Margin=new Thickness(0,0,8,0);
+   var kind=V(W(x.Type,16,Dark,true,2),W(x.Guess.Title,14.5,Soft));var fit=V(W(Lang.F("Uyum {0}","Encaixe {0}",Math.Round(x.Fit)),16,tone,true,4),LightBar(x.Fit,tone,9));fit.Margin=new Thickness(0,0,12,0);kind.Margin=new Thickness(0,0,8,0);
    page.Children.Add(Card(Cols("50 168 190 * 120 a",W("#"+x.Row.Rank,20,Deep,true),who,kind,Wrap(x.Gear.Select(p=>(UIElement)Space(Icon(p==null?null:p.Item,30)))),fit,Act(open?Lang.L("Kapat","Fechar"):Lang.L("İncele","Analisar"),()=>{openPlayer=open?"":x.Row.Player;openPiece.Clear();Render(true);},!open)),12,open?"#223453":Paper,8,open?"#5D86DA":Line));
    if(!open)continue;
-   var report=Advisor.Analyze(c,x.Gear,x.Row.Level,rankFocus,-1,rows,2);
+   var report=Advisor.Analyze(c,x.Gear,x.Row.Level,rankFocus,x.Lead,rows,2);
    Summary(report);
    if(x.Gear.Any(p=>p!=null&&p.Item!=null&&(p.Grade<0||!p.Plus)))page.Children.Add(Card(W(Lang.L("Bazı eşyaların kalitesi veya yükseltmesi kayıtta okunamamış. Okunamayan kalite A, okunamayan yükseltme +0 sayıldı.","Alguns itens não têm qualidade ou refino legível no registro. Qualidade ausente conta como A e refino ausente como +0."),15,Warn,true),12,WarnBg));
    PieceCards(report,c.Name,null);
-   page.Children.Add(Card(Wrap(new UIElement[]{Space(Act(Lang.L("Bu build için yetenek rotası","Rota de talentos desta build"),()=>{treeFrom=x.Row.Rank;coachTab=2;Render();},true)),Space(Act(Lang.L("Kendi build’lerime kopyala","Copiar para minhas builds"),()=>{mine=Fresh(c.Name);string name=c.Name+" · "+x.Row.Player;if(!coach.Builds.Any(b=>b.Name==name))mine.Name=name;mine.Level=x.Row.Level;mine.Gear=x.Row.Gear.ToArray();mine.Focus=rankFocus;coach.Builds.Add(mine);SaveCoach();coachTab=0;Render();}))}),14));
+   page.Children.Add(Card(Wrap(new UIElement[]{Space(Act(Lang.L("Bu build için yetenek rotası","Rota de talentos desta build"),()=>{treeFrom=x.Row.Rank;treeWay=-1;coachTab=2;Render();},true)),Space(Act(Lang.L("Kendi build’lerime kopyala","Copiar para minhas builds"),()=>{mine=Fresh(c.Name);string name=c.Name+" · "+x.Row.Player;if(!coach.Builds.Any(b=>b.Name==name))mine.Name=name;mine.Level=x.Row.Level;mine.Gear=x.Row.Gear.ToArray();mine.Focus=rankFocus;coach.Builds.Add(mine);SaveCoach();coachTab=0;Render();}))}),14));
   }
  }
 
@@ -312,19 +320,21 @@ partial class Desk {
   var data=treeFrom>0?CoachRows(rankChamp):null;var row=data==null?null:data.Rows.FirstOrDefault(r=>r.Rank==treeFrom);
   if(row!=null){c=Guide.Champ(rankChamp);gear=Pieces(row.Gear);level=row.Level;focus=rankFocus;way=-1;source="#"+row.Rank+" "+row.Player;}
   else{treeFrom=-1;c=Guide.Champ(b.Champion);gear=Pieces(b.Gear);level=b.Level;focus=b.Focus;way=b.Way;source=b.Name;}
-  var ways=Advisor.Ways(c,focus,gear);if(way<0)way=ways[0].Index;var plan=Advisor.Route(c,focus,gear,level,ways,way);
+  if(!HasTree(c)){page.Children.Add(NoTree(c==null?rankChamp:c.Name));return;}
+  var ways=Advisor.Ways(c,focus,gear);var guess=Advisor.Guess(c,gear);int lead=row==null?ways[0].Index:Advisor.Lead(guess,ways);if(row!=null&&treeWay>=0)way=treeWay;if(way<0)way=lead;var plan=Advisor.Route(c,focus,gear,level,ways,way);
   var bar=V(Cols("* a",V(W(Lang.F("{0} için yetenek rotası","Rota de talentos de {0}",c.Name),23,Ink,true,3),W(Lang.F("Kaynak: {0}   ·   Sv. {1}   ·   {2} puan   ·   Öncelik: {3}","Base: {0}   ·   Nv. {1}   ·   {2} pontos   ·   Prioridade: {3}",source,level,plan.Points,Advisor.Focuses[focus]),16,Sub,true)),treeFrom>0?(UIElement)Act(Lang.L("Kendi build’ime dön","Voltar à minha build"),()=>{treeFrom=-1;Render();}):Gap(1)));
   page.Children.Add(Box(bar,16));
   if(gear.All(p=>p==null))page.Children.Add(Card(W(Lang.L("Build’inde eşya yok. Rota yalnız şampiyonun genel yapısına göre çıkarıldı.","Sua build está vazia. A rota usa só o perfil geral do campeão."),16,Warn,true),14,WarnBg));
   page.Children.Add(Card(Wrap(new UIElement[]{Chip(Lang.L("ÖNERİ","SUGESTÃO"),Warn,WarnBg,15),W(Lang.L("Oyun, puan dağılımını göstermez; gerçek dağılım bilinmiyor. Rota eşyalara, resmî düğüm metinlerine ve kapı kurallarına göre kurulur.","O jogo não mostra a distribuição de pontos; a real é desconhecida. A rota usa os itens, os textos oficiais e as regras de fileiras."),15,Soft)}),12));
-  var pick=new UniformGrid{Rows=1};
+  var pick=new UniformGrid{Rows=1};var choices=new Action[3];
   for(int k=0;k<3;k++){
    var w=ways.First(x=>x.Index==k);int j=k;bool on=k==way;
    var body=V(W(w.Way.Name.ToString(),18,Dark,true,2),W(w.Way.Style.ToString(),14.5,Soft,false,8),W(Lang.F("Yol uyumu {0}","Encaixe do caminho {0}",Math.Round(w.Score)),16,on?Good:Deep,true,4),LightBar(w.Score,on?Good:Deep),Gap(6),W(w.Hits.Length==0?Lang.L("Resmî setinden eşya yok","Nenhum item do conjunto oficial"):Lang.F("Resmî setten: {0}","Do conjunto oficial: {0}",string.Join(", ",w.Hits)),14,Soft));
-   var but=Btn("",()=>{if(treeFrom<0){b.Way=b.Way==j?-1:j;SaveCoach();Render(true);}});but.Content=body;but.Background=B(on?"#1C3A37":Paper);but.BorderBrush=B(on?MintFill:Line);but.HorizontalContentAlignment=HorizontalAlignment.Stretch;but.VerticalContentAlignment=VerticalAlignment.Top;but.VerticalAlignment=VerticalAlignment.Stretch;but.Padding=new Thickness(15,13,15,13);but.Margin=new Thickness(0,0,k==2?0:10,0);AutomationProperties.SetName(but,w.Way.Name.ToString());pick.Children.Add(but);
+   Action choose=()=>{if(treeFrom<0){b.Way=b.Way==j?-1:j;SaveCoach();}else treeWay=j==lead?-1:j;Render(true);};choices[j]=choose;var but=Btn("",choose);but.Content=body;but.Background=B(on?"#1C3A37":Paper);but.BorderBrush=B(on?MintFill:Line);but.HorizontalContentAlignment=HorizontalAlignment.Stretch;but.VerticalContentAlignment=VerticalAlignment.Top;but.VerticalAlignment=VerticalAlignment.Stretch;but.Padding=new Thickness(15,13,15,13);but.Margin=new Thickness(0,0,k==2?0:10,0);AutomationProperties.SetName(but,w.Way.Name.ToString());pick.Children.Add(but);
   }
   page.Children.Add(pick);page.Children.Add(Gap(12));
-  if(plan.Close)page.Children.Add(Card(W(Lang.F("İlk iki yol birbirine çok yakın: {0} ve {1}. Karar oyun tarzına kalmış.","Os dois primeiros caminhos estão muito próximos: {0} e {1}. Fica a seu gosto.",ways[0].Way.Name,ways[1].Way.Name),16,Warn,true),14,WarnBg));
+  page.Children.Add(TreeBoard(c,plan,gear,row==null?WayCard(guess,plan):GuessCard(guess),w=>choices[w]()));
+  if(plan.Close&&row==null)page.Children.Add(Card(W(Lang.F("İlk iki yol birbirine çok yakın: {0} ve {1}. Karar oyun tarzına kalmış.","Os dois primeiros caminhos estão muito próximos: {0} e {1}. Fica a seu gosto.",ways[0].Way.Name,ways[1].Way.Name),16,Warn,true),14,WarnBg));
   // QWER
   var skills=new UniformGrid{Rows=1};
   foreach(char ch in "QWER"){

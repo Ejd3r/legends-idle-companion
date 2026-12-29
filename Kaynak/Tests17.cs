@@ -24,7 +24,7 @@ partial class Desk {
   foreach(var k in LogicalTreeHelper.GetChildren(o).OfType<DependencyObject>())foreach(var x in Texts(k))yield return x;
  }
  static void Verify17(Action<bool,string> check,string folder,string part){
-  if(part==""||part=="yeni")Engine17(check,folder);
+  if(part==""||part=="yeni"){Engine17(check,folder);Engine18(check,folder);Engine19(check,folder);}
   if(part!="yeni")Screens17(check,folder,part);
  }
  static void Engine17(Action<bool,string> check,string folder){
@@ -100,7 +100,7 @@ partial class Desk {
    // Pencereler
    var b=w.Mine();b.Gear[0]="Ebedi Kılıç A+7";w.PickItem(b,0);w.DialogShot(FilePath.Combine(shots,tag+"-secici.png"));w.PickItem(b,6);w.FromWiki(b);w.DialogShot(FilePath.Combine(shots,tag+"-resmiset.png"));w.RenameBuild(b);w.testReading=load("Ahri");b.Champion="Ahri";if(w.testReading!=null)w.FromRanks(b);
    }
-   if(olds)Old(w,book,tag,shots);
+   if(olds){Old(w,book,tag,shots);Screens18(check,w,book,tag,shots,load);Screens19(check,w,book,tag,shots,load);}
    check(true,"all screens and dialogs "+tag);
    if(pt){
     var miss=Lang.Missing.Where(s=>!s.Contains("DEMO")).OrderBy(s=>s,StringComparer.Ordinal).ToArray();File.WriteAllLines(FilePath.Combine(folder,"eksik-ceviri.txt"),miss.Select(s=>s.Replace("\n","\\n")).ToArray());
@@ -114,8 +114,8 @@ partial class Desk {
  static double Measure(FrameworkElement e,double w){e.Measure(new Size(w,double.PositiveInfinity));return e.DesiredSize.Height+50;}
  // Eski ekranların dolu ve boş hâlleri
  static void Old(Desk w,Book book,string tag,string shots){
-  var lulu=w.catalog.First(p=>p.Name=="Lulu");string[] names={"gelisim","plan","farm","esya","kaynak","set","ilk15"};
-  for(int h=0;h<4;h++)for(int t=0;t<7;t++){book.Hero=h;book.Tab=t;w.Render();w.ContentAsLayout();}
+  var lulu=w.catalog.First(p=>p.Name=="Lulu");string[] names={"","","","esya","kaynak","set","ilk15"};
+  for(int h=0;h<4;h++)for(int t=3;t<7;t++){book.Hero=h;book.Tab=t;w.Render();w.ContentAsLayout();}
   foreach(var p in w.catalog){w.selected=Array.IndexOf(w.catalog,p);book.Tab=5;for(int k=0;k<3;k++){w.route=k;w.Render();}}
   w.liveName="Lulu";book.Hero=1;var now=DateTime.Now;
   w.lastRead=new Reading{Champion="Lulu",Time=now,Rows=Enumerable.Range(1,15).Select(i=>new RankRow{Rank=i,Player="DEMO"+i,Level=90+i,Power=4000-i,Seen=now.AddHours(-i*3),Gear=lulu.Paths[i%3].Items.Select(x=>x.Name+(i%2==0?" A+7":"")).ToArray()}).ToList()};
@@ -126,25 +126,23 @@ partial class Desk {
   for(int z=0;z<4;z++)book.Hunts.Add(new Run{Hero=1,Zone=Rules.Zones[z],Minutes=60,X0=0,X1=1000000,G0=0,G1=z==1?-5000:5000,Cost=z==2?(double?)null:0,Kills=z==3?(double?)100:null,Source=origins2[z%4],At=now.AddHours(-z)});
   w.prices.Notes.Clear();w.prices.Notes.Add(new PriceNote{Key=Rules.Items[0].Key,Name=Rules.Items[0].Name,Grade=3,Tier=Rules.Items[0].BaseLevel,Price=100,Kind=0,At=now.AddDays(-9)});
   w.Pair();w.pairs[1][0]=new Choice{Item=Rules.Items[0],Tier=Rules.Items[0].BaseLevel};w.pairs[1][1]=new Choice{Item=Rules.Items.First(i=>i.Stats.Count>3),Tier=Rules.Items.First(i=>i.Stats.Count>3).BaseLevel,Grade=5};
-  for(int t=0;t<7;t++)for(int m=0;m<3;m++){
-   book.Tab=t;w.metric=m;w.period=m;w.sort=m%2;w.range=m;book.Plans[1].Goal=m;book.Plans[1].Level=m==0?71:300;book.Plans[1].Free=Rules.Points(book.Plans[1].Level);w.Render();w.ContentAsLayout();
-   if(m==0&&t!=6)w.Shot(FilePath.Combine(shots,tag+"-eski-"+names[t]+".png"));
+  for(int t=3;t<7;t++){
+   book.Tab=t;w.Render();w.ContentAsLayout();
+   if(t!=6)w.Shot(FilePath.Combine(shots,tag+"-eski-"+names[t]+".png"));
   }
   book.Tab=6;w.rival="DEMO2";
-  for(int m=0;m<5;m++)for(int k=2;k<5;k++){w.listMode=m;w.coreSize=k;w.rankSort=k-1;w.Render();w.ContentAsLayout();if(k==3)w.Shot(FilePath.Combine(shots,tag+"-eski-ilk15-"+m+".png"));}
+  for(int m=0;m<5;m++)for(int k=2;k<5;k++){w.listMode=m;w.coreSize=k;w.rankSort=k-1;w.Render();w.ContentAsLayout();if(k==3)w.Shot(FilePath.Combine(shots,tag+"-eski-ilk15-"+m+".png"));if(m==2&&k==3){w.pathPlayer="DEMO4";w.Render();w.ContentAsLayout();w.Shot(FilePath.Combine(shots,tag+"-yol-agaci.png"));w.pathPlayer="";}}
   w.lastRead.Rows.RemoveRange(9,6);w.Render();
   w.follower=new Follower(c=>w.lastRead,r=>{});w.following=true;w.scanning=false;w.Render();w.scanning=true;w.Render();w.following=w.scanning=false;
   foreach(var text in w.Tabs17())Lang.Of(text);
   // Pencereler
-  w.EditSnapshot(null);w.EditSnapshot(book.History[0]);w.EditRun(null);w.EditRun(book.Hunts[0]);w.DialogShot(FilePath.Combine(shots,tag+"-eski-av.png"));
-  w.EditPrice(w.prices.Notes[0],true);w.EditPrice(w.prices.Notes[0],false);for(int k=0;k<3;k++)w.TreeDialog(book.Plans[1].Copy(),k);w.DialogShot(FilePath.Combine(shots,tag+"-eski-dagilim.png"));
+  w.EditPrice(w.prices.Notes[0],true);w.EditPrice(w.prices.Notes[0],false);w.DialogShot(FilePath.Combine(shots,tag+"-eski-fiyat.png"));
   w.Details(w.catalog[0],w.catalog[0].Paths[0].Items[0]);
   foreach(var msg in Says)Lang.Of(string.Format(msg,"Lulu","Yone"));
-  foreach(var list in new[]{Rules.Goals,Rules.Zones.ToArray(),Rules.Items.Select(i=>i.Name).ToArray(),Rules.Grades,Rules.Tiers.Select(x=>x.ToString()).ToArray(),PriceBook.Kinds,origins2,Sorts,StepText,Tabs,new[]{LiveHelp,LiveNote,"Kök","Seviye","Güç"}})foreach(var x in list)Lang.Of(x);
-  foreach(int h in new[]{0,1,2,3})foreach(var x in Rules.Info[h].Skip(2))Lang.Of(x);
+  foreach(var list in new[]{Rules.Zones.ToArray(),Rules.Items.Select(i=>i.Name).ToArray(),Rules.Grades,Rules.Tiers.Select(x=>x.ToString()).ToArray(),PriceBook.Kinds,Sorts,StepText,Tabs.Values.ToArray(),new[]{LiveHelp,LiveNote,"Kök","Seviye","Güç"}})foreach(var x in list)Lang.Of(x);
  }
  static readonly string[] origins2={"Elle giriş","Av raporu • elle aktarıldı","Oyun ekranı • elle aktarıldı","Oyun ekranından okundu"};
- string[] Tabs17(){return new[]{Age(DateTime.Now),Age(DateTime.Now.AddMinutes(-5)),Age(DateTime.Now.AddHours(-5)),Age(DateTime.Now.AddDays(-5)),Trust(1,1),Trust(2,30),Trust(3,99),Span(.2),Span(3),Span(80)};}
+ string[] Tabs17(){return new[]{Age(DateTime.Now),Age(DateTime.Now.AddMinutes(-5)),Age(DateTime.Now.AddHours(-5)),Age(DateTime.Now.AddDays(-5)),Span(.2),Span(3),Span(80)};}
  // Yalnız belli bir anda çıkan durum ve hata metinleri
  static readonly string[] Says={
   "Oyunda Onur salonunu aç (R).",
@@ -201,36 +199,20 @@ partial class Desk {
   "Seviye en az 1 olmalı.",
   "Tarihi gg.aa.yyyy ss:dd biçiminde gir.",
   "Fiyat en az 1 altın olmalı.",
-  "Seviye ekranda bulunamadı. Oyunda av ekranı görünür olmalı.",
-  "Bu seviyede en fazla 12 puan var.",
-  "Av analizi ekranda bulunamadı. Oyunda H ile aç ve en az 60 saniye bekle.",
-  "Bölge tanınmadı: {0}",
-  "Pozitif bir süre gir (en az 0,001 dakika).",
-  "XP azalmış. Sıfırlanan sayaç yerine rapordaki kazancı kullan.",
-  "En az bir av ölçümü gir.",
-  "Önce Gelişim sekmesine bir ölçüm ekle.",
   "Plan verisi okunamadı.",
   "Kaydetmeden kapat?",
   "Kayıt hatası",
   "Legends Idle Companion zaten açık. Görev çubuğundaki pencereyi seç.",
   "Veri yolu",
   "Legends Idle Companion • Açılış hatası",
-  "Bu yerel kayıt silinsin mi?",
-  "Kaydı sil",
   "Bu fiyat notu silinsin mi?",
   "Notu sil",
   "Site klasörü bulunamadı. Uygulamanın yanında olmalı: {0}",
-  "Şampiyon adı ekrandan doğrulanamadı",
-  "Av analizi",
-  "Süre ve saatlik XP oyunda yuvarlanmış göründüğü için XP kazancı yaklaşıktır. Bakiye, eşya satış değerini de içerir ve iksir düşülmüştür. Analizdeki şampiyonun {0} olduğunu kontrol edip kaydet.",
   "Güncellendi, yerel kopya yazılamadı.",
   "Güncelleme doğrulanamadı. Son geçerli set gösteriliyor.",
   "Wiki kontrol ediliyor…",
   "●  Taranıyor",
   "●  Takip açık",
-  "Seviye alanına 0–100 arasında tam sayı gir.",
-  "Toplam XP alanına 0–100 arasında sayı gir.",
-  "Seviye için Türkçe sayı biçimi kullan. Örneğin 1.250 veya 12,5.",
   "{0} • Geçersiz rütbe.",
   "{0} • Av şartını doğrula.",
   "{0} • Aynı yolda yalnız bir duruş ve bir zirve seçilebilir.",

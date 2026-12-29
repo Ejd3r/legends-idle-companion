@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using System.Text.RegularExpressions;
 using Accessibility;
-// Oyun ekranını okur. Tek etkin çağrı Node.Press'tir ve yalnız Scan.cs'teki izin listesinden geçerek kullanılır.
+// Oyun ekranını okur. Etkin çağrılar yalnız Node.Press ve Node.Write'tır. Scan.cs ve Redeem.cs bunları kendi izin listesinden geçirerek kullanır.
 // Pazar okuma ekleme: oyunun Kullanım Koşulları madde 4.5 bunu ayrıca yasaklar.
 namespace Companion {
 public class RankRow {
@@ -33,10 +33,15 @@ interface INode {
  bool Selected{get;}
  IEnumerable<INode> Kids();
 }
+interface IPress:INode {void Press();}
+// Yalnız davet kodu için (Redeem.cs).
+interface IBox:IPress {bool Editable{get;}bool Enabled{get;}string Value{get;}void Write(string code);}
 static class NodeTools {
  public const int Button=43,Radio=45,Tab=37,Panel=38,Group=20,Label=41,Text=42,Picture=40,Document=15;
  // Pazar ve sohbet pencerelerinin içine hiç girilmez.
  public static bool Closed(string name){return name=="Sohbet"||name=="Mesajlar"||name.StartsWith("Pazar",StringComparison.Ordinal)||name.StartsWith("Oyuncu pazarı",StringComparison.Ordinal);}
+ // Geri alınamaz hesap düğmeleri: Hesabı sil, Hesabı sıfırla, Hesaptan çık, Bağlantıyı kaldır. Kontrol basışın içindedir, hiçbir izin listesi bunu aşamaz.
+ public static bool Never(string name){return !name.StartsWith("Profil: ",StringComparison.Ordinal)&&Regex.IsMatch(name,@"(^|\s)([Ss]il|SİL|[Ss]ıfırla|SIFIRLA|[Kk]aldır|KALDIR|[Çç]ık|ÇIK)");}
  // Oyun ekranı okuma sırasında değişirse Chrome bu hataları verir. Yeniden okumak yeter.
  public static bool Moving(Exception e){return e is COMException||e is InvalidCastException||e is ArgumentException||e is NullReferenceException;}
  static bool Skip(INode n){int r=n.Role;return r==Button||r==Radio||r==Label||r==Text||Closed(n.Name);}
@@ -62,7 +67,6 @@ static class NodeTools {
 }
 sealed class BoardView {public string Champion;public string[] Order;public string Key(){return Champion+"|"+string.Join("|",Order);}}
 sealed class OwnView {public string Champion;public int Level;public int? Free,Power;public double? XpNow,XpNeed;public string[] Gear;}
-sealed class HuntView {public string Zone;public double Minutes;public double? Xph,Gph,Balance;}
 sealed class ScreenView {
  public BoardView Board;
  public RankRow Profile;
@@ -173,24 +177,6 @@ static class ScreenParser {
   if(same.Count==1)o.Champion=same[0].Groups[1].Value;
   return o;
  }
- public static HuntView Hunt(INode doc){
-  var box=doc.Walk(12).FirstOrDefault(x=>x.Name.StartsWith("Hunt Analyzer: ",StringComparison.Ordinal));
-  if(box==null)return null;
-  var h=new HuntView{Zone=box.Name.Substring(15).Trim()};var w=box.Words(6);
-  for(int i=0;i<w.Count;i++){
-   if(h.Minutes==0){
-    var t=Regex.Match(w[i],@"^(?:(\d+) sa\.\s*)?(?:(\d+) dk\.)?\s*(?:(\d+) sn\.)?$");
-    if(t.Success&&w[i].Trim()!="")h.Minutes=G(t,1)*60+G(t,2)+G(t,3)/60.0;
-   }
-   if(i+1<w.Count){
-    if(w[i]=="XP/sa."&&!h.Xph.HasValue)h.Xph=Short(w[i+1]);
-    if(w[i]=="Altın/sa."&&!h.Gph.HasValue)h.Gph=Short(w[i+1]);
-    if(w[i]=="Bakiye"&&!h.Balance.HasValue)h.Balance=Short(w[i+1]);
-   }
-  }
-  return h;
- }
- static int G(Match m,int i){return m.Groups[i].Success?int.Parse(m.Groups[i].Value):0;}
 }
 // Açık oyun penceresine erişim.
 internal sealed class GameScreen {
@@ -198,24 +184,33 @@ internal sealed class GameScreen {
  [DllImport("user32.dll",CharSet=CharSet.Unicode)]static extern IntPtr FindWindowEx(IntPtr root,IntPtr after,string cls,string name);
  [DllImport("oleacc.dll")]static extern int AccessibleObjectFromWindow(IntPtr window,uint objectId,ref Guid iid,[MarshalAs(UnmanagedType.Interface)]out IAccessible result);
  [DllImport("oleacc.dll")]static extern int AccessibleChildren(IAccessible obj,int start,int count,[Out,MarshalAs(UnmanagedType.LPArray,SizeParamIndex=2)]object[] children,out int obtained);
-#if ARKADAS
- sealed class Node:INode {
-#else
- sealed class Node:IPress {
-#endif
+ sealed class Node:IBox {
   readonly IAccessible el;string name;int role;
   public Node(IAccessible e){el=e;}
   public string Name{get{return name??(name=(el.get_accName(0)??"").Trim());}}
   public int Role{get{if(role==0){var raw=el.get_accRole(0);role=raw is int?(int)raw:-1;}return role;}}
   public bool Selected{get{return (Convert.ToInt32(el.get_accState(0))&18)!=0;}}
   public string Url{get{return el.get_accValue(0)??"";}}
-#if !ARKADAS
+  int State{get{return Convert.ToInt32(el.get_accState(0));}}
+  public bool Enabled{get{return (State&1)==0;}}
+  // Yazılabilir, odaklanabilir, parola olmayan metin kutusu.
+  public bool Editable{get{return Role==NodeTools.Text&&(State&0x20100041)==0x100000;}}
+  public string Value{get{return el.get_accValue(0)??"";}}
   public void Press(){
-   if((Convert.ToInt32(el.get_accState(0))&1)!=0)throw new InvalidOperationException("Menü şu anda devre dışı.");
-   if((el.get_accName(0)??"").Trim()!=Name)throw new InvalidOperationException("Menü değişti.");
+   if(!Enabled)throw new InvalidOperationException("Menü şu anda devre dışı.");
+   string now=(el.get_accName(0)??"").Trim();
+   if(now!=Name)throw new InvalidOperationException("Menü değişti.");
+   if(NodeTools.Never(now))throw new InvalidOperationException("Bu düğmeye basılamaz.");
+   // Yeni açılmış tarayıcı, düğmenin eylemi sorulana kadar basışı sessizce yok sayar. Eylem bir kez görülünce beklenmez.
+   for(int i=0;!awake&&i<10;i++){if((el.get_accDefaultAction(0)??"")!="")awake=true;else System.Threading.Thread.Sleep(120);}
    el.accDoDefaultAction(0);
   }
-#endif
+  static bool awake;
+  // Davet kodundan başka hiçbir şey yazılamaz.
+  public void Write(string code){
+   if(code!=Invite.Code||!Editable)throw new InvalidOperationException("Bu kutuya yazılamaz.");
+   el.set_accValue(0,code);
+  }
   public IEnumerable<INode> Kids(){
    int count=Math.Min(256,el.accChildCount);if(count<=0)yield break;
    object[] a=new object[count];int n;
@@ -233,15 +228,29 @@ internal sealed class GameScreen {
   var id=typeof(IAccessible).GUID;IAccessible e;
   return AccessibleObjectFromWindow(hwnd,0xfffffffc,ref id,out e)!=0||e==null?null:new Node(e);
  }
- // Her okumada yeniden bağlanır. Pencere veya adres farklıysa hiçbir şey okunmaz.
- public static INode Open(){
+ static Node Page(){
   var handle=FindWindow("Chrome_WidgetWin_1","Legends Idle");
   if(handle==IntPtr.Zero)throw new InvalidOperationException("Legends Idle oyun penceresi bulunamadı.");
   var n=Root(FindWindowEx(handle,IntPtr.Zero,"Chrome_RenderWidgetHostHWND",null))??Root(handle);
-  var doc=n==null?null:n.Role==NodeTools.Document?n:n.Walk(14).FirstOrDefault(x=>x.Role==NodeTools.Document&&x.Name=="Legends Idle") as Node;
-  if(doc==null)throw new InvalidOperationException("Oyun ekranı henüz okunamıyor. Birkaç saniye bekle.");
+  return n==null?null:n.Role==NodeTools.Document?n:n.Walk(14).FirstOrDefault(x=>x.Role==NodeTools.Document&&x.Name=="Legends Idle") as Node;
+ }
+ // Her okumada yeniden bağlanır. Pencere veya adres farklıysa hiçbir şey okunmaz.
+ public static INode Open(){
+  // Yeni açılmış tarayıcı ekran bilgisini ancak sayfanın adı sorulunca hazırlar. O zamana kadar adres boş gelir.
+  Node doc=null;
+  for(int i=0;i<8;i++){
+   if(i>0)System.Threading.Thread.Sleep(150);
+   doc=Page();if(doc!=null&&doc.Name!=""&&doc.Url!="")break;
+  }
+  if(doc==null||doc.Url=="")throw new InvalidOperationException("Oyun ekranı henüz okunamıyor. Birkaç saniye bekle.");
   Uri url;
-  if(!Uri.TryCreate(doc.Url,UriKind.Absolute,out url)||url.Scheme!="https"||url.Host!="legendsidle.lol"||url.AbsolutePath.TrimEnd('/')!="/jogar")throw new InvalidOperationException("Oyun adresi doğrulanamadı.");
+#if DENEME
+  // Deneme derlemesi gerçek oyuna hiç bağlanamaz, yalnız bilgisayardaki sahte sayfayı kabul eder.
+  if(!Uri.TryCreate(doc.Url.Split('?')[0],UriKind.Absolute,out url)||!url.IsFile||System.IO.Path.GetFileName(url.LocalPath)!="sahte-oyun.html")throw
+#else
+  if(!Uri.TryCreate(doc.Url,UriKind.Absolute,out url)||url.Scheme!="https"||url.Host!="legendsidle.lol"||url.AbsolutePath.TrimEnd('/')!="/jogar")throw
+#endif
+   new InvalidOperationException("Oyun adresi doğrulanamadı.");
   return doc;
  }
 }

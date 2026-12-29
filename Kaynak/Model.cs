@@ -90,12 +90,6 @@ public static class Rules {
  public static List<Gear> Items=new List<Gear>();
  public static List<string> Zones=new List<string>();
  public static List<int> Unlock=new List<int>();
- public static string[,] Why={
- {"Yıldızlar yakındaki grupları vurur. Nehir Burcu, öldürme sonrası alan hasarı ekler.","Can ve dirençle başla. Aç Yörünge uzun avda leşlerle azami can kazandırır.","Avcı Burcu elit ve boss hasarını destekler. W ile aynı hedefi yörüngede tutabildiğin avları kıyasla."},
- {"Sim Yelpazesi ek mermi verir. Sürü Burcu ile Q yan hedeflere de sıçrar.","E kalkanı ve kalkan altındaki dirençler için Dev Peri. Dikenli Peri alınan hasarı azaltır.","Ejder Burcu, E isabetinden sonra aynı hedefe verilen hasarı artırır. E ve yetenek hızını öne al."},
- {"Q çizgisi ve Rüzgâr Duruşu ile kalabalık gruplarda isabet etkilerini değerlendir.","Azami can ve her şeyden can çalma ile başla. Doymaz Biçim, E sonrası iyileşme sağlar.","Sürekli temel saldırı için Çelik Duruşu. Kritik isabetlerle zırh azaltma yolunu destekle."},
- {"Kritik vuruşlara yatırım yap. Paralel Devre yakındaki dört canavara yayılabilir.","Can ve kalkanı birleştir. Jeneratör Modu hasarı azaltırken yakın grupları da vurur.","Seri Devre aynı hedefte biriken hasar artışı sağlar. Saldırı hızı yükleri korumaya yardım eder."}
- };
  public static void Load(){
   using(var s=new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("wiki.tsv"))){
    string line;

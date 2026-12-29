@@ -7,7 +7,6 @@ using System.Threading;
 // Kullanıcının başlattığı İlk 15 taraması. Ekip 28.12.2026'da incelemek istedi, geliştirici onayı henüz yok.
 // Kapsam: Onur salonu > Güç > şampiyon > ilk 15 herkese açık profil. Pazar, alım satım ve av kapsam dışıdır.
 namespace Companion {
-interface IPress:INode {void Press();}
 sealed class Scanner {
  // Tarayıcının basabildiği tek düğme listesi. Listede olmayan hiçbir öğeye basılmaz.
  public static bool Allowed(int role,string name,string champion){
