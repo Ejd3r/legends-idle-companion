@@ -1,0 +1,661 @@
+{
+ "kaynaklar": [
+  "https://wiki.legendsidle.lol/tr/sistemas/craft",
+  "https://wiki.legendsidle.lol/tr/sistemas/qualidade",
+  "https://wiki.legendsidle.lol/tr/sistemas/arvores",
+  "https://wiki.legendsidle.lol/tr/sistemas/atributos",
+  "https://wiki.legendsidle.lol/tr/formulas/interacoes"
+ ],
+ "yukseltme_ihtimali": [
+  [
+   "Sonra",
+   "D",
+   "C",
+   "B",
+   "A",
+   "S",
+   "SS",
+   "SSS"
+  ],
+  [
+   "+1",
+   "%97",
+   "%95",
+   "%92",
+   "%90",
+   "%88",
+   "%84",
+   "%78"
+  ],
+  [
+   "+2",
+   "%93",
+   "%90",
+   "%87",
+   "%84",
+   "%80",
+   "%75",
+   "%67"
+  ],
+  [
+   "+3",
+   "%88",
+   "%85",
+   "%81",
+   "%77",
+   "%72",
+   "%66",
+   "%56"
+  ],
+  [
+   "+4",
+   "%83",
+   "%80",
+   "%75",
+   "%70",
+   "%65",
+   "%57",
+   "%46"
+  ],
+  [
+   "+5",
+   "%74",
+   "%70",
+   "%65",
+   "%60",
+   "%55",
+   "%45",
+   "%40"
+  ],
+  [
+   "+6",
+   "%54",
+   "%50",
+   "%45",
+   "%40",
+   "%35",
+   "%28",
+   "%24"
+  ],
+  [
+   "+7",
+   "%50",
+   "%47",
+   "%43",
+   "%39",
+   "%34",
+   "%27",
+   "%23"
+  ],
+  [
+   "+8",
+   "%44",
+   "%41",
+   "%37",
+   "%33",
+   "%29",
+   "%24",
+   "%21"
+  ],
+  [
+   "+9",
+   "%38",
+   "%35",
+   "%31",
+   "%27",
+   "%24",
+   "%21",
+   "%18"
+  ],
+  [
+   "+10",
+   "%32",
+   "%29",
+   "%25",
+   "%21",
+   "%18",
+   "%15",
+   "%12"
+  ]
+ ],
+ "yukseltme_altini": [
+  [
+   "Kalite",
+   "D",
+   "C",
+   "B",
+   "A",
+   "S",
+   "SS",
+   "SSS"
+  ],
+  [
+   "Altın",
+   "1.250",
+   "2.500",
+   "5.000",
+   "10.000",
+   "20.000",
+   "40.000",
+   "80.000"
+  ]
+ ],
+ "kesin_deneme": [
+  [
+   "Sonra",
+   "D",
+   "C",
+   "B",
+   "A",
+   "S",
+   "SS",
+   "SSS"
+  ],
+  [
+   "+1",
+   "2",
+   "2",
+   "2",
+   "2",
+   "2",
+   "2",
+   "2"
+  ],
+  [
+   "+2",
+   "2",
+   "2",
+   "2",
+   "2",
+   "2",
+   "2",
+   "3"
+  ],
+  [
+   "+3",
+   "2",
+   "2",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3"
+  ],
+  [
+   "+4",
+   "2",
+   "2",
+   "2",
+   "3",
+   "3",
+   "3",
+   "4"
+  ],
+  [
+   "+5",
+   "3",
+   "3",
+   "3",
+   "3",
+   "3",
+   "4",
+   "4"
+  ],
+  [
+   "+6",
+   "3",
+   "3",
+   "4",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  [
+   "+7",
+   "3",
+   "4",
+   "4",
+   "4",
+   "5",
+   "6",
+   "7"
+  ]
+ ],
+ "yukseltme_kazanci": [
+  [
+   "Yükseltme",
+   "İlave nitelikler"
+  ],
+  [
+   "+1",
+   "%2"
+  ],
+  [
+   "+2",
+   "%4"
+  ],
+  [
+   "+3",
+   "%7"
+  ],
+  [
+   "+4",
+   "%10"
+  ],
+  [
+   "+5",
+   "%14"
+  ],
+  [
+   "+6",
+   "%18"
+  ],
+  [
+   "+7",
+   "%23"
+  ],
+  [
+   "+8",
+   "%29"
+  ],
+  [
+   "+9",
+   "%36"
+  ],
+  [
+   "+10",
+   "%45"
+  ]
+ ],
+ "birlestirme_ihtimali": [
+  [
+   "Önce",
+   "Sonra",
+   "İhtimal"
+  ],
+  [
+   "D",
+   "C",
+   "%100"
+  ],
+  [
+   "C",
+   "B",
+   "%100"
+  ],
+  [
+   "B",
+   "A",
+   "%25"
+  ],
+  [
+   "A",
+   "S",
+   "%8"
+  ],
+  [
+   "S",
+   "SS",
+   "%3"
+  ],
+  [
+   "SS",
+   "SSS",
+   "%0,5"
+  ]
+ ],
+ "kademe_altini": [
+  [
+   "Yeni kademe",
+   "S",
+   "SS",
+   "SSS"
+  ],
+  [
+   "20 kademesi",
+   "34.792",
+   "69.583",
+   "139.167"
+  ],
+  [
+   "50 kademesi",
+   "69.500",
+   "139.000",
+   "278.000"
+  ],
+  [
+   "100 kademesi",
+   "130.308",
+   "260.616",
+   "521.232"
+  ],
+  [
+   "150 kademesi",
+   "188.000",
+   "376.000",
+   "752.000"
+  ],
+  [
+   "200 kademesi",
+   "248.500",
+   "497.000",
+   "994.000"
+  ],
+  [
+   "250 kademesi",
+   "328.000",
+   "656.000",
+   "1.312.000"
+  ],
+  [
+   "300 kademesi",
+   "390.000",
+   "780.000",
+   "1.560.000"
+  ],
+  [
+   "350 kademesi",
+   "461.250",
+   "922.500",
+   "1.845.000"
+  ],
+  [
+   "400 kademesi",
+   "537.500",
+   "1.075.000",
+   "2.150.000"
+  ],
+  [
+   "450 kademesi",
+   "613.750",
+   "1.227.500",
+   "2.455.000"
+  ],
+  [
+   "500 kademesi",
+   "695.000",
+   "1.390.000",
+   "2.780.000"
+  ]
+ ],
+ "kalite": [
+  [
+   "Kalite",
+   "Nitelikler",
+   "Sıradan leş",
+   "Boss"
+  ],
+  [
+   "D",
+   "%73",
+   "—",
+   "—"
+  ],
+  [
+   "C",
+   "%82",
+   "%58,5",
+   "%46"
+  ],
+  [
+   "B",
+   "%91",
+   "%28,7",
+   "%34,5"
+  ],
+  [
+   "A",
+   "%100",
+   "%12,8",
+   "%19,5"
+  ],
+  [
+   "S",
+   "%110",
+   "%0,02",
+   "%0,04"
+  ],
+  [
+   "SS",
+   "%121",
+   "%0,0025",
+   "%0,005"
+  ],
+  [
+   "SSS",
+   "%134",
+   "—",
+   "—"
+  ]
+ ],
+ "agac_metni": [
+  "Puan",
+  "Satın Al",
+  "Yeniden dağıt",
+  "Ranklar",
+  "Yollar",
+  "Kabiliyet türleri",
+  "Kabiliyet",
+  "Teknik",
+  "Duruş",
+  "Zirve",
+  "Şartlar",
+  "Yolları karıştırmak",
+  "Yapı yeteneği",
+  "Kombolar",
+  "Henüz onaylamadığın bir seviyeyi geri almak için −1 düğmesini kullan ya da kabiliyete sağ tıkla. Tümü, puanlar yettiğinde doğrudan son seviyeye götürür. Rota, satın alma sırasına göre, bir zirveye giden her şeyi gösterir: puanlarının şimdiden ödediğini, her adımın sığdığı seviyeyi ve eksik şartları. Satın alma ortasında bağlantı koparsa, Makbuza bak satın almanın geçerli olup olmadığını söyler."
+ ],
+ "etkilesim": {
+  "ao-acertar": {
+   "baslik": "İsabet etkileri",
+   "kim": {
+    "ezreal": "Q 1 kez",
+    "irelia": "Q 1 kez",
+    "katarina": "P yalnızca elit ve boss'larda; E 1 kez; R her vuruşta, her canavarda, ranka göre değerin %25 ile %35 arasıyla",
+    "twitch": "R sırasındaki saldırıda R, çizgideki diğer canavarlarda da",
+    "yasuo": "Q 1 kez, vurulan ilk canavarda",
+    "yone": "Q 1 kez, vurulan ilk canavarda"
+   },
+   "metin": [
+    "Eşyanın vuruşa eklediği ilave hasar ve bir sonraki vuruşun harcadığı yük.",
+    "Tüm şampiyonların temel saldırısı. Ayrıca:",
+    "Yalnızca ana vuruşta; diğer eşyaların okları ve sıçramaları sayılmaz:",
+    "Saldırı vuruşunda:"
+   ]
+  },
+  "ataque-basico": {
+   "baslik": "Saldırı pasifleri",
+   "kim": {
+    "ezreal": "Q 1 kez",
+    "katarina": "R her vuruşta, her canavarda",
+    "yasuo": "Q 1 kez, vurulan ilk canavarda",
+    "yone": "Q 1 kez, vurulan ilk canavarda"
+   },
+   "metin": [
+    "Saldırıları sayar ya da her normal saldırıda devreye girer.",
+    "Tüm şampiyonların temel saldırısı. Ayrıca:",
+    "Yalnızca temel saldırının kendisinde:"
+   ]
+  },
+  "acerto-de-habilidade": {
+   "baslik": "Yetenek isabeti",
+   "kim": {
+    "ahri": "Q her canavarda 2 kez; W 3 kez, canavarlara paylaştırılır; E 1 kez; R her canavarda 3 kez",
+    "aurelion-sol": "Q her canavarda 1 kez; R her canavarda 1 kez",
+    "braum": "Q 1 kez; R her canavarda 1 kez",
+    "darius": "Q her canavarda 1 kez; W sırasında yapılan saldırıda W, 1 kez; R 1 kez",
+    "draven": "E her canavarda 1 kez; R her canavarda 2 kez",
+    "ezreal": "Q 1 kez; E 1 kez; R her canavarda 1 kez",
+    "galio": "Q her canavarda 5 kez; W her canavarda 1 kez; E her canavarda 1 kez; R her canavarda 1 kez",
+    "garen": "Q sırasındaki saldırıda Q, 1 kez; E her canavarda 7 kez; R 1 kez",
+    "irelia": "Q 1 kez; W her canavarda 1 kez; E her canavarda 1 kez; R her canavarda 1 kez",
+    "katarina": "Q her canavarda 1 kez; E 1 kez; R her vuruşta, her canavarda",
+    "locke": "Q her canavarda 3 kez; E her canavarda 1 kez; E sırasındaki saldırıda, her canavarda 1 kez; R her canavarda 1 kez",
+    "lulu": "Q her canavarda 2 kez; E 1 kez",
+    "lux": "Q her canavarda 1 kez, en fazla 2; E her canavarda 1 kez; R her canavarda 1 kez",
+    "singed": "Q her vuruşta, her canavarda; E 1 kez",
+    "sion": "Q her canavarda 1 kez; W her canavarda 1 kez; E her canavarda 1 kez; R her canavarda 1 kez",
+    "twitch": "E her canavarda 2 kez",
+    "yasuo": "Q her canavarda 1 kez, vurulan ilk hariç; E 1 kez; R her canavarda 1 kez",
+    "yone": "Q her canavarda 1 kez, vurulan ilk hariç; W her canavarda 2 kez; E'nin sonunda E, hasar saklayan her canavarda 1 kez; R her canavarda 2 kez",
+    "zeri": "W 1 kez; R her canavarda 1 kez"
+   },
+   "metin": [
+    "Bir yetenekten hasar alan canavarda devreye girer.",
+    "Bir yetenek hasar verdiğinde, Aurelion Sol, Galio, Katarina, Locke, Lulu ve Zeri pasifinin hasarıyla da:",
+    "Yalnızca büyü ya da gerçek hasarda; pasifin ve eşyaların hasarı da dahil:",
+    "Yalnızca şampiyonun büyü hasarında, pasifinki de dahil:",
+    "Yalnızca R hasarında:"
+   ]
+  },
+  "qualquer-acerto": {
+   "baslik": "Herhangi bir isabet",
+   "kim": {
+    "draven": "Q sırasındaki saldırıda Q, 1 kez",
+    "garen": "Q sırasındaki saldırıda Q, 1 kez",
+    "twitch": "R sırasındaki saldırıda R, çizgideki diğer canavarlarda da",
+    "yone": "E'nin sonunda E, hasar saklayan her canavarda 1 kez",
+    "zeri": "E sırasındaki saldırıda E, çizgideki diğer canavarlarda da"
+   },
+   "metin": [
+    "Şampiyonun saldırı ya da yetenek her vuruşunda devreye girer.",
+    "Tüm şampiyonların temel saldırısı ve her yetenek isabeti. Ayrıca:",
+    "Her hasarda, pasifin ve diğer eşyaların hasarı da dahil:",
+    "Yalnızca fiziksel hasarda; pasifin, kabiliyetlerin ve diğer eşyaların hasarı da dahil:",
+    "Her hedefte, saldırı başına bir ve yetenek kullanımı başına bir kez:"
+   ]
+  },
+  "controle": {
+   "baslik": "Kontrol",
+   "kim": {
+    "ahri": "E büyüler",
+    "aurelion-sol": "Q sersemletir; R yavaşlatır ve sersemletir",
+    "braum": "Q yavaşlatır; R yavaşlatır ve havaya fırlatır",
+    "darius": "E yavaşlatır ve çeker",
+    "draven": "E yavaşlatır ve havaya fırlatır",
+    "galio": "W kışkırtır; E havaya fırlatır; R sersemletir",
+    "irelia": "E sersemletir; R yavaşlatır",
+    "locke": "Q yavaşlatır; R yavaşlatır",
+    "lulu": "Q yavaşlatır; R yavaşlatır ve havaya fırlatır",
+    "lux": "Q yerinde hapseder; E yavaşlatır",
+    "singed": "W yavaşlatır; E havaya fırlatır",
+    "sion": "Q sersemletir; E yavaşlatır ve havaya fırlatır; R yavaşlatır ve sersemletir",
+    "twitch": "W yavaşlatır",
+    "yasuo": "R havaya fırlatır",
+    "yone": "R havaya fırlatır",
+    "zeri": "W yavaşlatır"
+   },
+   "metin": [
+    "Şampiyon bir canavarı yavaşlattığında, tutsak ettiğinde, sersemlettiğinde, büyülediğinde ya da havaya kaldırdığında devreye girer.",
+    "Yetenek hasar vermeyip kontrol uyguladığında:",
+    "Sabitleyince. Yavaşlatmayla, yalnızca yakın dövüşçüler:",
+    "Yalnızca sabitlerken; yavaşlatma sayılmaz:"
+   ]
+  },
+  "cura-e-escudo": {
+   "baslik": "İyileştirme ve Kalkan Gücü",
+   "kim": {
+    "ahri": "P her iyileştirmede",
+    "darius": "Q 1 kez",
+    "garen": "W 1 kez",
+    "irelia": "Q 1 kez",
+    "locke": "W 1 kez",
+    "lulu": "E 1 kez",
+    "lux": "W 2 kez",
+    "sion": "W 1 kez",
+    "yasuo": "P her kalkanda",
+    "yone": "W 1 kez"
+   },
+   "metin": [
+    "Bir yetenek ya da pasif şampiyonu iyileştirdiğinde ya da ona kalkan verdiğinde devreye girer."
+   ]
+  },
+  "uso-de-habilidade": {
+   "baslik": "Yetenek kullanımı",
+   "kim": {},
+   "metin": [
+    "Şampiyon bir yetenek kullandığında devreye girer, kimseyi vurmasa bile.",
+    "Tüm şampiyonların tüm yetenekleri; temel saldırı olan Zeri Q'su hariç.",
+    "Mana harcayan bir yetenek kullanıldığında:"
+   ]
+  },
+  "uso-do-r": {
+   "baslik": "R kullanımı",
+   "kim": {},
+   "metin": [
+    "Şampiyon R yeteneğini kullandığında devreye girer.",
+    "Tüm şampiyonların R'si.",
+    "R kullanımı tamamlanır tamamlanmaz, etkisinin bitmesi beklenmeden:"
+   ]
+  },
+  "critico": {
+   "baslik": "Kritik isabet",
+   "kim": {
+    "garen": "E kritik olabilir; kritik hasar bonusunun %30 oranını alır",
+    "yasuo": "P: ihtimal 2× değerindedir; %100 sınırını aşan kısım SG'ye döner; Q temel saldırı gibi",
+    "yone": "P: ihtimal 2× değerindedir; %100 sınırını aşan kısım SG'ye döner; Q temel saldırı gibi",
+    "zeri": "W kritik hasar bonusunun %50 oranını alır; E: daha fazla hasar; her kritik saldırı bekleme süresinden 1,5 sn. düşer"
+   },
+   "metin": [
+    "Kritik vuruş ihtimali ve hasarı yalnızca bu vuruşlarda sayılır.",
+    "Tüm şampiyonların temel saldırısı. Ayrıca:"
+   ]
+  },
+  "roubo-de-vida": {
+   "baslik": "Can çalma",
+   "kim": {
+    "ezreal": "Q normal saldırı gibi iyileştirir",
+    "irelia": "Q normal saldırı gibi iyileştirir",
+    "yasuo": "Q normal saldırı gibi iyileştirir",
+    "yone": "Q normal saldırı gibi iyileştirir"
+   },
+   "metin": [
+    "Bu nitelik, bu darbelerin hasarının bir kısmı kadar can yeniler. Her şeyden can çalma her türlü hasarla iyileştirir.",
+    "Tüm şampiyonların temel saldırısı. Ayrıca:"
+   ]
+  },
+  "energia": {
+   "baslik": "Enerji",
+   "kim": {},
+   "metin": [
+    "Tek bir çubuk bütün enerji eşyalarına hizmet eder. Yürürken ve her saldırıda dolar; dolunca, isabet etkisi taşıyan sonraki vuruşta boşalır ve hepsi birlikte devreye girer."
+   ]
+  },
+  "abate": {
+   "baslik": "Leş",
+   "kim": {},
+   "metin": [
+    "Son 3 sn. içinde şampiyondan hasar almış bir canavar öldüğünde devreye girer, son vuruşu kule yapsa bile. Boss çağrılanları sayılmaz.",
+    "Yalnızca son darbeyi şampiyon vurursa sayılır; eşya hasarı dahil her hasarıyla. Bossta kulenin son darbesi de sayılır.",
+    "Şampiyonun son 3 sn. içinde yaraladığı bir canavara son darbeyi kule vurursa da sayılır."
+   ]
+  },
+  "vida-baixa": {
+   "baslik": "Düşük can",
+   "kim": {},
+   "metin": [
+    "Bir darbe şampiyonun canını eşyanın sınırının altına düşürecekken devreye girer. Kalkanların tuttuğu kısım sayılmaz."
+   ]
+  },
+  "movimento": {
+   "baslik": "Hareket",
+   "kim": {},
+   "metin": [
+    "Eşya, bir saldırının, yeteneğin ya da kontrolün ortasında değilse şampiyonu kendi kendine hareket ettirir. Varış yeri boş olmalı: yolda duvar olmamalı, kulenin ve boss darbelerinin menzili dışında kalmalı."
+   ]
+  },
+  "talentos": {
+   "baslik": "Kabiliyetlerin hasarı",
+   "kim": {},
+   "metin": [
+    "Kendi vuruşuyla yaralayan bir ağaç kabiliyeti (bir dalga, bir halka, bir çizgi) ne saldırı ne de yetenek isabeti yapar: isabet efektleri taşımaz, kritik olamaz ve can çalmayla iyileştirmez. Nüfuz, her şeyden can çalma ve yetenek hasarını artıran eşyalar onun için geçerlidir. Bir kabiliyetin bir saldırıya ya da yeteneğe eklediği, o vuruşun parçasıdır.",
+    "Bazı kabiliyetler bunu değiştirir ve metinleri söyler: isabet efektlerini uygulayan bir vuruş, eşyaların normal saldırıda yaptığını taşır ve yetenek isabeti sayılan bir vuruş, yeteneklere tepki veren eşyaları etkinleştirir.",
+    "Bir kabiliyetin kendi vuruşu bu eşyaların pasifini etkinleştirir:",
+    "Yalnızca hasarı büyü ise:",
+    "Yalnızca hasarı fiziksel ise:",
+    "Bir kabiliyetin verdiği yavaşlatma kontrol sayılır. Verdiği can ve kalkan iyileşme ve kalkan sayılır."
+   ]
+  }
+ }
+}

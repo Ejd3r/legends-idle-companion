@@ -1,0 +1,13 @@
+# Oyuncu adları ve kişisel kayıtlar depoya girmez
+yerel/
+kayitlar.xml*
+ekipman.xml*
+danisman.xml*
+fiyatlar.xml*
+Ilk15/
+WikiSets/
+
+# Derleme ve deneme artıkları
+__pycache__/
+Deneme.exe
+Check.exe

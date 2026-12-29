@@ -1,0 +1,19 @@
+﻿LEGENDS IDLE COMPANION v1.6   /   DEĞİŞİKLİKLER   /   28.12.2026
+
+DÜZELTİLEN
+• v1.4 ve v1.5 profillerdeki yükseltmeleri (+6, +7 gibi) okumuyordu. Oyun bunu
+  üç ayrı parça yazıyor. Okuyucu artık birleştiriyor. v1.5 ile alınan Lulu,
+  Irelia ve Yone kayıtlarında yükseltme yok, sonradan geri getirilemez.
+
+YENİ
+• Siteyi aç düğmesi: kayıtları siteye yazar ve tarayıcıda açar.
+• Site: İlk 15 (beş görünümüyle), Gelişim, kendi setini elle girme.
+  Build planında uygulamadaki planı alma. Sekmeler uygulamayla aynı.
+• İlk 15 sekmesinde otomatik taramanın onay beklediği yazıyor.
+
+SİTEDE OLMAYAN
+• Oyun ekranını okuma, tarama, pazar fiyatı notları, wiki setlerini kendiliğinden
+  yenileme.
+
+KAYNAK KOD
+• Yeni: Site.cs, SiteVeri.py. v1.5 yedeği: work\v15

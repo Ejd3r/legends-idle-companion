@@ -1,0 +1,19 @@
+﻿LEGENDS IDLE COMPANION v1.5   /   DEĞİŞİKLİKLER   /   28.12.2026
+
+YENİ
+• İlk 15'i tara: otomatik tarama geri geldi. Yalnız kullanıcı başlatır,
+  istediği an durdurur. Geliştirici onayı henüz yok (sonradan düzeltilen not).
+• Tarayıcı sabit bir izin listesiyle çalışır: Sıralama, Güç, seçili şampiyon,
+  Profil, Sonraki şampiyonlar, Geri, Kapat. Başka düğmeye basamaz.
+• Sabit beklemeler yerine ekran hazır olunca ilerler. Okunan profil hemen
+  kaydedilir. Okunamayan oyuncu atlanır ve adı yazılır.
+• 15'li karşılaştırma: yan yana setler, ortak eşya sayısı, dört sıralama,
+  oyuncu başına Kıyasla ile eşya ve nitelik farkı.
+• Tıklamasız takip Elle takip adıyla duruyor.
+
+DEĞİŞMEYEN
+• Pazar okunmaz. Kayıt dosyalarının biçimi aynı.
+
+KAYNAK KOD
+• Yeni: Scan.cs. Değişen: Ranking.cs, Stats.cs, Live.cs, App.cs, SetData.cs,
+  Tests.cs, Derle.ps1. v1.4 yedeği: work\v14

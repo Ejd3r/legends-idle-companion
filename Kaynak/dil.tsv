@@ -1,0 +1,556 @@
+# Türkçe	Portekizce (Brezilya)  ·  {0}, {1} yer tutucudur. Eşya, düğüm, yetenek ve şampiyon adları wikiden gelir, buraya yazılmaz.
+{0} – {1}	{0} – {1}
+1 gün önce	há 1 dia
+1 av	1 caçada
+1 boş puan	1 ponto livre
+{0}. rütbe için 1 puan	ranque {0} custa 1 ponto
+Gelişim	Evolução
+Build planı	Plano
+Farm kıyası	Farm
+Eşya kıyası	Itens
+Kaynaklar	Fontes
+Wiki setleri	Conjuntos
+İlk 15	Top 15
+Danışman	Conselheiro
+Legends Idle	Legends Idle
+Companion	Companion
+Legends Idle Companion	Legends Idle Companion
+TR	TR
+PT-BR	PT-BR
+Geral	Geral
+{0} için Türkçe sayı biçimi kullan. Örneğin 1.250 veya 12,5.	Em {0}, use ponto para milhar e vírgula para decimal. Exemplo: 1.250 ou 12,5.
+{0} alanına 0–{1} arasında tam sayı gir.	Em {0}, digite um número inteiro entre 0 e {1}.
+{0} alanına 0–{1} arasında sayı gir.	Em {0}, digite um número entre 0 e {1}.
+Seviye	Nível
+Seviye en az 1 olmalı.	O nível precisa ser pelo menos 1.
+Tarihi gg.aa.yyyy ss:dd biçiminde gir.	Digite a data no formato dd.mm.aaaa hh:mm.
+Siteyi aç	Abrir site
+Kayıtlarını siteye yazar ve tarayıcında açar. İnternete gönderilmez.	Grava seus registros no site local e abre no navegador. Nada é enviado à internet.
+●  Taranıyor	●  Lendo
+●  Takip açık	●  Acompanhando
+Yerel kayıtlar	Registros locais
+Kayıt yok	Sem registro
+{0} boş puan	{0} pontos livres
+Puan —	Pontos —
+Kaynaklar ve hesaplar	Fontes e cálculos
+Resmî wiki	Wiki oficial
+Temel katalog 28 Aralık 2026	Catálogo base de 28 de dezembro de 2026
+Veri kapsamı	Alcance dos dados
+Wiki setleri açıkken seçili şampiyonun herkese açık wiki sayfası saatte bir kontrol edilir. Eşya ikonları Türkçe wiki kataloğundan alınmıştır. Diğer hesaplar yerel katalog kullanır. İlk 15 taraması yalnız sen başlatınca sıralama ve profil menülerini açar. Pazar okunmaz.	Com a aba Conjuntos aberta, a página pública do campeão escolhido é verificada uma vez por hora. Os ícones dos itens vêm do catálogo da wiki. Os outros cálculos usam o catálogo local. A leitura do Top 15 só abre os menus de ranking e perfil quando você inicia. O mercado não é lido.
+GERÇEK	REAL
+RESMÎ	OFICIAL
+TAHMİN	ESTIMATIVA
+NOTUN	SUA NOTA
+Gerçek • Ekrandan okunan veya senin ölçtüğün değer. Resmî • Wiki tablosunda doğrudan yazan değer. Tahmin • Resmî formülle hesaplanan değer. Notun • Pazarda görüp elle yazdığın fiyat.	Real • Valor lido da tela ou medido por você. Oficial • Valor escrito direto na tabela da wiki. Estimativa • Valor calculado com a fórmula oficial. Sua nota • Preço que você viu no mercado e anotou à mão.
+Fiyat • Satıcı fiyatları 28.12.2026 tarihli wiki eşya sayfalarından gelir. Oyuncu pazarı için herkese açık bir veri kaynağı bulunamadı. Oyunun koşulları (madde 4.5) ilanları izleyen programları yasakladığı için pazar otomatik okunmaz.	Preço • Os preços do lojista vêm das páginas de itens da wiki de 28.12.2026. Não há fonte pública de dados do mercado de jogadores. Os termos do jogo (item 4.5) proíbem programas que acompanham anúncios, por isso o mercado não é lido automaticamente.
+Danışman • Bilgiler 29 Aralık 2026 tarihinde resmî wikiden okunan 1.108 sayfadan gelir. Uyum puanı hasar hesabı değildir ve oyunda ölçülmedi. Ayrıntı Danışman sekmesinin Bilgi bankası bölümünde.	Conselheiro • As informações vêm de 1.108 páginas da wiki oficial, lidas em 29 de dezembro de 2026. A pontuação de encaixe não é cálculo de dano e não foi medida no jogo. Detalhes no Banco de dados da aba Conselheiro.
+Puanlar • Sv. 1'de 2, Sv. 6 hariç her seviyede +1, tavan 500. Kök yol eşiklerine katılmaz. Zirve 40 + 60, diğer rütbeler için toplam maliyet eşit bölünür.	Pontos • 2 no Nv. 1, +1 por nível exceto no Nv. 6, máximo 500. A raiz não conta para abrir fileiras. Ápice 40 + 60; nos outros ranques o custo total é dividido por igual.
+Farm • Saatlik XP = (son − ilk XP) × 60 / dakika. Net altın/saat = (son − ilk altın − iksir gideri) × 60 / dakika. Her ölçüt yalnız eksiksiz oturumların toplam süresiyle ağırlıklandırılır.	Farm • XP por hora = (XP final − inicial) × 60 / minutos. Ouro líquido/hora = (ouro final − inicial − gasto com poções) × 60 / minutos. Cada medida usa só o tempo das sessões completas.
+Eşya • A +0 referansı × kalite × (1 + yükseltme). Hız, kritik ihtimali, can çalma türleri, sıvışma, iyileştirme ve kalkan için çarpanın karekökü kullanılır. Yüzdesel zırh delme yalnız kaliteye bağlıdır.	Item • Referência A +0 × qualidade × (1 + refino). Para velocidade, chance de crítico, roubos de vida, tenacidade, cura e escudo usa-se a raiz quadrada do multiplicador. A penetração percentual depende só da qualidade.
+Can, can/5 sn., SG ve YG için seviye ölçeği oranı ve 1 / (1 + 0,12 × kademe sonunu aşan seviye / 50) uygulanır. Yuvarlanmış referanslar sapma yaratabilir. Seviye ölçeği ayrıntısı aşağıdaki formülde.	Vida, vida/5 s, dano de ataque e poder de habilidade usam a escala de nível e 1 / (1 + 0,12 × níveis além da faixa / 50). Referências arredondadas podem gerar pequenas diferenças. A escala está na fórmula abaixo.
+Resmî adresler	Endereços oficiais
+Yerel dosya	Arquivo local
+Kaydetmeden kapat?	Fechar sem salvar?
+Kayıt hatası	Erro ao salvar
+Legends Idle Companion zaten açık. Görev çubuğundaki pencereyi seç.	O Legends Idle Companion já está aberto. Escolha a janela na barra de tarefas.
+Veri yolu	Caminho dos dados
+Legends Idle Companion • Açılış hatası	Legends Idle Companion • Erro ao abrir
+İlk ölçümünle kişisel geçmişini oluştur.	Comece seu histórico com a primeira medição.
+Son kayıt	Último registro
+＋  Kayıt ekle	＋  Novo registro
+Toplam XP	XP total
+Güç	Poder
+Tüm zamanlar	Sempre
+Son 7 gün	Últimos 7 dias
+Son 30 gün	Últimos 30 dias
+Gelişim grafiği	Gráfico de evolução
+Bu aralıkta ölçüm yok	Sem medições neste período
+Seçilen ölçüt için değer gir.	Registre valores para esta medida.
+Değişim için ikinci bir kayıt ekle.	Adicione um segundo registro para ver a mudança.
+{0} ölçüm    •    Değişim   {1}	{0} medições    •    Mudança   {1}
+SIRADAKİ ADIM	PRÓXIMO PASSO
+Şampiyonunu kaydet	Registre seu campeão
+Oyunda gördüğün seviye ve boş puanı gir. Güç ve birikimli XP isteğe bağlıdır.	Digite o nível e os pontos livres que aparecem no jogo. Poder e XP acumulado são opcionais.
+Grafikteki değişimi görmek için farklı tarihlerden iki kayıt ekle.	Adicione dois registros de datas diferentes para ver a mudança no gráfico.
+{0} güç	{0} de Poder
+{0} boş puan için build planını kontrol et.	Confira o Plano para {0} pontos livres.
+Boş puanı K ekranından kaydet.	Registre os pontos livres vistos na tela K.
+Bir sonraki puan seviye {0} ile gelir.	O próximo ponto vem no nível {0}.
+Puan tavanındasın. Eşyaların kademesini karşılaştır.	Você chegou ao máximo de pontos. Compare a faixa dos seus itens.
+Önce av şartını kontrol et.	Confira primeiro a façanha.
+Puan biriktir.	Junte pontos.
+Taslakta deneyebilirsin.	Você pode testar no rascunho.
+Son ölçüm zararda. Dayanıklılık rotasıyla iksir giderini tekrar ölç.	A última medição deu prejuízo. Meça de novo o gasto com poções usando a rota de resistência.
+Açık bölgelerde net altın ve XP hızını kıyasla.	Compare ouro líquido e XP por hora nas zonas abertas.
+Sıradaki bölge • {0} (Sv. {1}). Önce mevcut bölgenin hızını ölç.	Próxima zona • {0} (Nv. {1}). Meça antes o ritmo da zona atual.
+Güç düştü. Son ekipman değişimini karşılaştır.	O Poder caiu. Compare a última troca de equipamento.
+Build planına git   →	Ir ao plano de build   →
+Kayıt geçmişi	Histórico de registros
+Bu aralıkta kayıt yok. Her karakterin geçmişi ayrı tutulur.	Sem registros neste período. Cada campeão tem o próprio histórico.
+Düzenle	Editar
+Boş	Livres
+XP	XP
+Elle giriş	Digitado à mão
+Av raporu • elle aktarıldı	Relatório da caçada • copiado à mão
+Oyun ekranı • elle aktarıldı	Tela do jogo • copiado à mão
+Oyun ekranından okundu	Lido da tela do jogo
+Gelişim kaydı	Registro de evolução
+Değerleri yaz veya alanlara Ctrl+V ile yapıştır. Seviye zorunlu. Bilmediğin alanları boş bırak. Türkçe sayı biçimi kullan (1.250 = bin iki yüz elli).	Digite os valores ou cole com Ctrl+V. O nível é obrigatório. Deixe em branco o que não souber. Use ponto para milhar (1.250 = mil duzentos e cinquenta).
+Boş puan	Pontos livres
+Birikimli XP • biliniyorsa	XP acumulado • se souber
+Tarih ve saat	Data e hora
+Kaynak	Fonte
+Not • ör. eşya değişimi	Nota • ex.: troca de item
+Av raporundaki kazanılan XP’yi Farm kıyasına gir. Bu form build taslağını otomatik değiştirmez.	Registre na aba Farm o XP ganho no relatório da caçada. Este formulário não altera o rascunho da build.
+Oyun ekranından doldur	Preencher com a tela do jogo
+Seviye ekranda bulunamadı. Oyunda av ekranı görünür olmalı.	Nível não encontrado na tela. A tela da caçada precisa estar visível no jogo.
+Şampiyon adı ekrandan doğrulanamadı	O nome do campeão não foi confirmado pela tela
+Bu seviyede en fazla {0} puan var.	Neste nível há no máximo {0} pontos.
+Vazgeç	Cancelar
+Kaydı sil	Excluir registro
+Kaydet	Salvar
+Bu yerel kayıt silinsin mi?	Excluir este registro local?
+Güçlü	Alta
+Orta	Média
+Zayıf	Baixa
+≈ {0} dk	≈ {0} min
+≈ {0} saat	≈ {0} h
+≈ {0} gün	≈ {0} dias
+{0} dk önce	há {0} min
+{0} sa önce	há {0} h
+{0} gün önce	há {0} dias
+az önce	agora há pouco
+{0} dk farm	{0} min de farm
+{0} dk	{0} min
+{0} saat	{0} h
+{0} gün	{0} dias
+Yalnız {0}   /   Süreye göre ağırlıklı saatlik verim	Só {0}   /   Rendimento por hora ponderado pelo tempo
+＋  Av ekle	＋  Nova caçada
+XP / saat	XP / hora
+Net altın / saat	Ouro líquido / hora
+Ölçtüğün bölgeler	Zonas medidas
+Her sütun yalnız geçerli ölçümleri kullanır. Eksik gider sıfır kabul edilmez. Güven, av sayısı ve toplam süreden gelir.	Cada coluna usa só medições válidas. Gasto ausente não conta como zero. A confiança vem do número de caçadas e do tempo total.
+Bölge	Zona
+Leş / saat	Abates / hora
+Güven	Confiança
+{0} av	{0} caçadas
+Aralık {0}	Faixa {0}
+İksir {0} / sa	Poções {0} / h
+Seviyen tavanın üstünde, XP'nin %{0}'i kalır	Você passou do nível da zona; sobra {0}% do XP
+Kıyas için aynı karakterle iki ayrı bölgeden ölçüm ekle.	Para comparar, adicione medições de duas zonas com o mesmo campeão.
+Av geçmişi	Histórico de caçadas
+Av raporundan süre ve kazançları aktarabilir veya iki sayaç okuması girebilirsin.	Você pode copiar tempo e ganhos do relatório da caçada ou registrar duas leituras do contador.
+Tam	Completo
+Eksik • {0}	Falta • {0}
+iksir gideri, leş	gasto com poções, abates
+iksir gideri	gasto com poções
+altın	ouro
+leş	abates
+altın, iksir gideri	ouro, gasto com poções
+altın, iksir gideri, leş	ouro, gasto com poções, abates
+altın, leş	ouro, abates
+XP, altın	XP, ouro
+XP, leş	XP, abates
+XP, iksir gideri	XP, gasto com poções
+XP, iksir gideri, leş	XP, gasto com poções, abates
+XP, altın, iksir gideri	XP, ouro, gasto com poções
+XP, altın, leş	XP, ouro, abates
+XP, altın, iksir gideri, leş	XP, ouro, gasto com poções, abates
+{0} XP/sa	{0} XP/h
+{0} altın/sa	{0} ouro/h
+{0} leş	{0} abates
+Sıradaki hedefler	Próximas metas
+Seviyeni Gelişim sekmesine kaydedince açık bölgeler ve kalan süre burada görünür.	Registre seu nível na aba Evolução para ver aqui as zonas abertas e o tempo restante.
+{0} açılır (Sv. {1})	{0} abre (Nv. {1})
+{0} XP kaldı	faltam {0} XP
+Hız ölçümü yok	Sem medição de ritmo
+Süre için bu seviyeye uygun bir bölgede XP ölçümü ekle.	Para estimar o tempo, meça o XP em uma zona adequada a este nível.
+Süre, {0} bölgesindeki ölçülmüş XP hızın sabit kalırsa geçerlidir. Toplam XP kaydı olmadığından seviyenin başı varsayıldı. Son seviye kaydı {1}.	O tempo vale se o ritmo de XP medido em {0} continuar igual. Sem XP total registrado, conta desde o início do nível. Último registro de nível: {1}.
+Süre, {0} bölgesindeki ölçülmüş XP hızın sabit kalırsa geçerlidir. Son seviye kaydı {1}.	O tempo vale se o ritmo de XP medido em {0} continuar igual. Último registro de nível: {1}.
+Seviyene uygun, henüz ölçmediğin bölgeler	Zonas do seu nível que você ainda não mediu
+Boss	Chefe
+Av kaydı	Registro de caçada
+Sayaçları yaz veya tek tek yapıştır. Raporda yalnız kazanç varsa başlangıca 0, bitişe kazancı gir. Takım toplamını tek karaktere yazma.	Digite ou cole os contadores. Se o relatório só mostra o ganho, use 0 no início e o ganho no fim. Não registre o total do time em um campeão só.
+Süre • dakika	Tempo • minutos
+Başlangıç XP	XP inicial
+Bitiş XP	XP final
+Başlangıç altın	Ouro inicial
+Bitiş altın	Ouro final
+Öldürme sayısı	Número de abates
+İksir maliyeti • toplam altın	Custo de poções • ouro total
+İksir zaten bakiyeden düşüldüyse veya kullanılmadıysa 0 gir. Bilinmiyorsa boş bırak. Nokta binlik, virgül ondalık ayırır. XP sayacı sıfırlandıysa rapor kazancını kullan.	Digite 0 se a poção já foi descontada do saldo ou não foi usada. Deixe em branco se não souber. Ponto separa milhar e vírgula, decimal. Se o contador de XP zerou, use o ganho do relatório.
+Açık av analizinden doldur	Preencher com o Hunt Analyzer aberto
+Av analizi ekranda bulunamadı. Oyunda H ile aç ve en az 60 saniye bekle.	Hunt Analyzer não encontrado na tela. Abra com H no jogo e espere pelo menos 60 segundos.
+Bölge tanınmadı: {0}	Zona não reconhecida: {0}
+Süre ve saatlik XP oyunda yuvarlanmış göründüğü için XP kazancı yaklaşıktır. Bakiye, eşya satış değerini de içerir ve iksir düşülmüştür. Analizdeki şampiyonun {0} olduğunu kontrol edip kaydet.	O jogo mostra tempo e XP por hora arredondados, então o ganho de XP é aproximado. O saldo inclui a venda de itens e já desconta poções. Confira se o campeão da análise é {0} e salve.
+Av analizi	Hunt Analyzer
+Süre	Tempo
+İlk altın	Ouro inicial
+Son altın	Ouro final
+İksir	Poções
+Leş	Abates
+Pozitif bir süre gir (en az 0,001 dakika).	Digite um tempo positivo (mínimo 0,001 minuto).
+XP azalmış. Sıfırlanan sayaç yerine rapordaki kazancı kullan.	O XP diminuiu. Use o ganho do relatório em vez do contador zerado.
+En az bir av ölçümü gir.	Registre pelo menos uma medida da caçada.
+Avı sil	Excluir caçada
+Avı kaydet	Salvar caçada
+Yerel taslak	Rascunho local
+Kartlarda son gerçek kayıt, burada simülasyon görünür.	Os cartões mostram o último registro real; aqui é uma simulação.
+Dağılımı düzenle	Editar distribuição
+Son kaydı al	Usar último registro
+Önce Gelişim sekmesine bir ölçüm ekle.	Adicione antes uma medição na aba Evolução.
+Hedef	Meta
+Rota oluştur	Criar rota
+Toplam {0} puan	Total de {0} pontos
+Dağıtılan {0}	Usados {0}
+Boş {0}	Livres {0}
+Yetenek açılışları	Abertura das habilidades
+Girdiler değişti. Yeni seviyeyi ve kalan puanı uygulamak için Rota oluştur’u seç.	Os dados mudaram. Clique em Criar rota para usar o novo nível e os pontos restantes.
+Seçili duruş veya zirve korunuyor. Varsayılan öneriden farklı olduğun için etkileri oyunda kontrol et.	A postura ou o ápice escolhido foi mantido. Como difere da sugestão padrão, confira os efeitos no jogo.
+Öneri • Önce yolun alt sıralarını tamamla, sonra kökü bitir. Bu sıra zorunlu değil. Alt sıra eşikleri aynı yola aittir.	Sugestão • Complete primeiro as fileiras de baixo do caminho e depois a raiz. A ordem não é obrigatória. As exigências contam só o mesmo caminho.
+Sıra	Fileira
+Kabiliyet	Talento
+Rütbe	Ranque
+Alt eşik	Exigência
+Adım maliyeti	Custo do passo
+Plan durumu	Situação no plano
+Tamamlandı	Concluído
+Av şartı bekliyor	Falta a façanha
+Sıradaki adım	Próximo passo
+Tavanı aşar	Passa do máximo
+{0} puan eksik	faltam {0} pontos
+Şartı incele	Ver façanha
+＋1 rütbe	＋1 ranque
+Dağılım	Distribuição
+{0}. rütbe için {1} puan	ranque {0} custa {1} pontos
+{0} / {1} alt sıra puanı	{0} / {1} pontos nas fileiras de baixo
+Plan bütçesinde	Cabe no plano
+Tamamı Sv. {0}	Completo no Nv. {0}
+Kök	Raiz
+✓ Onaylı	✓ Confirmado
+◇ Gerekli	◇ Necessário
+Seçili yol ve kök tamamlandı. Diğer yollara Dağılımı düzenle’den puan ekleyebilirsin.	Caminho e raiz completos. Use Editar distribuição para colocar pontos em outros caminhos.
+Aşamalar	Etapas
+İleri adımlar önceki satırların ve av şartlarının tamamlandığını varsayar. Maliyet, kalan tüm rütbeler içindir.	Os passos seguintes supõem as linhas anteriores e as façanhas concluídas. O custo inclui todos os ranques restantes.
+Mevcut dağılım	Distribuição atual
+K ekranındaki rütbeleri seç. Üç yolun puanı birlikte sayılır. Av şartını yalnız oyunda gerçekleştiyse işaretle. Kök tüm yollar için ortaktır.	Escolha os ranques da tela K. Os três caminhos somam juntos. Marque a façanha só se ela já foi feita no jogo. A raiz vale para todos os caminhos.
+Yol	Caminho
+{0} / {1} harcandı   •   {2}	{0} / {1} usados   •   {2}
+Dağılım tutarlı.	Distribuição consistente.
+{0}. sıra	Fileira {0}
+Eşik {0}	Exige {0}
+{0} p / rütbe	{0} p / ranque
+{0}  (40+60)	{0}  (40+60)
+Tek seçim	Escolha única
+Puanı hesapla	Calcular pontos
+Taslağı sıfırla	Zerar rascunho
+Planı kaydet	Salvar plano
+Oyunda R ile Onur salonunu aç	No jogo, abra o Ranking com R
+Güç sekmesine geç, şampiyonu seç	Vá à aba Poder e escolha o campeão
+Oyuncu profillerini tek tek aç	Abra os perfis dos jogadores um a um
+Oyunda Onur salonunu aç (R).	Abra o Ranking no jogo (R).
+Ekran yenileniyor…	Atualizando a tela…
+Kayıt yazılamadı. {0}	Não foi possível gravar. {0}
+Ekran okunamadı. {0}	Não foi possível ler a tela. {0}
+Takip kapalı   ·   {0} profil güncellendi	Acompanhamento desligado   ·   {0} perfis atualizados
+Bağlanıyor…	Conectando…
+Tarama durduruldu	Leitura interrompida
+Bazı profiller okunamadı	Alguns perfis não foram lidos
+Tarama tamamlandı	Leitura concluída
+{0} profil	{0} perfis
+{0} sn	{0} s
+Okunamayan: {0}	Não lidos: {0}
+Oyun ekranı okunamadı. Tekrar dene.	Não foi possível ler a tela do jogo. Tente de novo.
+Oyunda {0} açık, uygulamada {1} seçili. Aynı şampiyonu seç.	{0} está aberto no jogo e {1} no aplicativo. Escolha o mesmo campeão.
+Kuşanılmış eşyalar ekranda bulunamadı. Oyunda av ekranı görünür olmalı.	Itens equipados não encontrados. A tela da caçada precisa estar visível no jogo.
+Ekrandaki şampiyonun adı doğrulanamadı. Bu ekipman {0} için mi?	O nome do campeão na tela não foi confirmado. Este equipamento é de {0}?
+Ekipman	Equipamento
+İlk 15’i okut’a bas, sonra oyunda oyuncuların profillerini aç.	Clique em Ler Top 15 e depois abra os perfis dos jogadores no jogo.
+Profilleri sen açarsın, uygulama okuyup kaydeder. Oyunda hiçbir yere tıklamaz. Pazar okunmaz.	Você abre os perfis, o aplicativo lê e grava. Ele não clica em nada no jogo. O mercado não é lido.
+Şampiyonu seç ve İlk 15’i tara’ya bas. Oyun penceresi açık olmalı.	Escolha o campeão e clique em Varrer Top 15. A janela do jogo precisa estar aberta.
+Otomatik tarama oyunda tıklar ve geliştirici onayı bekliyor. Elle takip oyunda tıklamaz. Pazar okunmaz.	A varredura automática clica no jogo e aguarda aprovação do desenvolvedor. O acompanhamento manual não clica. O mercado não é lido.
+Taramayı durdur	Parar varredura
+Takibi durdur	Parar acompanhamento
+İlk 15’i okut	Ler Top 15
+Elle takip	Acompanhar manual
+İlk 15’i tara	Varrer Top 15
+Güç sıralaması, ekipman ve seninle karşılaştırma	Ranking de Poder, equipamentos e comparação com você
+Yalnız sıralama ve profil menüleri açılıyor. Bitene kadar oyun menülerini kullanma.	Só os menus de ranking e perfil são abertos. Não use os menus do jogo até terminar.
+Elle takipte uygulama oyunda hiçbir yere tıklamaz.	No acompanhamento manual o aplicativo não clica em nada no jogo.
+{0} / {1} güncel	{0} / {1} atualizados
+{0} için kayıtlı profil yok	Sem perfis salvos de {0}
+Okunan her profil hemen kaydedilir. Yarıda kesilse de okunanlar kalır.	Cada perfil lido é salvo na hora. Se parar no meio, os lidos continuam.
+Bu arada resmî önerilere Wiki setleri sekmesinden bakabilirsin.	Enquanto isso, veja as sugestões oficiais na aba Conjuntos.
+Eşya kullanımı	Uso de itens
+Ortak dizilimler	Combinações comuns
+Yol eğilimi	Tendência de caminho
+{0}’li karşılaştırma	Comparar os {0}
+Benim setim	Meu conjunto
+{0} / {1} oyuncuda kalite okunabildi	qualidade lida em {0} / {1} jogadores
+{0} / {1} oyuncu	{0} / {1} jogadores
+{0} oyuncu	{0} jogadores
+Medyan seviye	Nível mediano
+Medyan Güç	Poder mediano
+En çok kullanılan altı eşya ve çizme	Seis itens e botas mais usados
+Tek tek en sık görülen eşyaların listesidir. Bir oyuncunun birebir seti olmayabilir.	São os itens mais vistos um a um. Pode não ser o conjunto exato de nenhum jogador.
+Oranlar yalnız okunan {0} profile göredir. İlk 15'in tamamını temsil etmez.	As taxas valem só para os {0} perfis lidos. Não representam o Top 15 inteiro.
+Çizmeler	Botas
+Eşyalar	Itens
+Kullanım	Uso
+Oyuncu	Jogador
+Kalite · ort. +	Qualidade · + médio
+Sıralama	Ranking
+Her eşya oyuncu başına bir kez sayılır. Kalite sütunu en sık görülen kalite ve okunabilen yükseltmelerin ortalamasıdır. Sıklık en yüksek hasarı garanti etmez.	Cada item conta uma vez por jogador. A coluna de qualidade mostra a mais vista e a média dos refinos lidos. Ser frequente não garante o maior dano.
+Birebir aynı yedi eşya	Sete itens idênticos
+Okunan {0} oyuncunun seti birbirinden farklı. Aşağıdaki çekirdekler ortak kısmı gösterir.	Os {0} jogadores lidos têm conjuntos diferentes. Os núcleos abaixo mostram a parte em comum.
+Birlikte kullanılan çekirdekler	Núcleos usados juntos
+{0} eşya	{0} itens
+En az iki oyuncuda ortak {0} eşyalık grup yok. Daha küçük grubu dene.	Nenhum grupo de {0} itens em comum entre dois jogadores. Tente um grupo menor.
+En sık 12 grup gösteriliyor. Toplam {0} grup var.	Mostrando os 12 grupos mais frequentes de {0}.
+Çizme, kalite, yükseltme ve yuva sırası çekirdekleri ayırmaz.	Botas, qualidade, refino e ordem dos espaços não separam os núcleos.
+Eşyalara göre yetenek yolu eğilimi	Tendência de caminho pelos itens
+Oyun, başka oyuncuların kabiliyet puanlarını göstermez. Burada her oyuncunun altı eşyası, resmî wiki'nin üç yol için önerdiği setlerle karşılaştırılır. Gerçek puan dağılımı farklı olabilir.	O jogo não mostra os talentos de outros jogadores. Aqui os seis itens de cada um são comparados aos conjuntos que a wiki oficial sugere para os três caminhos. A distribuição real pode ser outra.
+Belirsiz	Indefinido
+Bir yola saymak için en az iki ortak eşya ve tek bir birinci gerekir. Diğerleri Belirsiz kalır.	Para contar em um caminho é preciso ter dois itens em comum e um único primeiro lugar. Os demais ficam Indefinidos.
+Wiki setlerini aç	Abrir conjuntos da wiki
+Bana benzerlik	Parecido comigo
+İlk {0} yan yana	Top {0} lado a lado
+Kendi setini okut, her oyuncuyla ortak eşya sayısı ve nitelik farkı görünsün.	Leia seu conjunto para ver itens em comum e diferença de atributos com cada jogador.
+Ekrandan oku	Ler da tela
+Senin setin	Seu conjunto
+Parlak eşyalar sende de var	Itens destacados você também tem
+{0} Güç	{0} de Poder
+sende de var	você também tem
+Kapat	Fechar
+Kıyasla	Comparar
+{0} / 7 ortak	{0} / 7 em comum
+Okunamayan kalite — ile gösterilir, tahmin edilmez.	Qualidade não lida aparece como — e não é estimada.
+Yalnız sende	Só com você
+Yalnız {0} oyuncusunda	Só com {0}
+Eşit koşulda set farkı	Diferença dos conjuntos em condições iguais
+Hepsi A +0, Sv. {0}	Tudo A +0, Nv. {0}
+Sütunlar: sen, {0}, fark. Eşya seçimini kıyaslar. Gerçek kalite, yükseltme, pasif ve yetenekler dahil değildir. Katalogda olmayanlar sayılmadı: {1}.	Colunas: você, {0}, diferença. Compara a escolha de itens. Qualidade, refino, passivas e habilidades reais não entram. Fora do catálogo, não contados: {1}.
+Sütunlar: sen, {0}, fark. Eşya seçimini kıyaslar. Gerçek kalite, yükseltme, pasif ve yetenekler dahil değildir.	Colunas: você, {0}, diferença. Compara a escolha de itens. Qualidade, refino, passivas e habilidades reais não entram.
+Kuşandıkların ve ilk 15	Seu equipamento e o Top 15
+Oyunda {0} odaktayken Ekrandan oku'ya bas. Yalnız kendi HUD'undaki kuşanılmış eşyalar okunur.	Com {0} em foco no jogo, clique em Ler da tela. Só os itens equipados do seu próprio HUD são lidos.
+{0} tarihinde okundu	lido em {0}
+Kullanan yok	Ninguém usa
+Sende olmayan yaygın eşyalar	Itens comuns que você não tem
+Katalogda yok	Fora do catálogo
+Yaygın olması senin için daha iyi olduğunu kanıtlamaz. Seviye, kalite ve pasifleri oyunda kontrol et.	Ser comum não prova que é melhor para você. Confira nível, qualidade e passivas no jogo.
+A +0 referansından tahmin	Estimativa a partir de A +0
+Şampiyon seviyesi	Nível do campeão
+Her iki tarafta da bir eşya seç.	Escolha um item em cada lado.
+Kademe seviyenin üzerinde. Kuşanılabilir bir kademe seç veya simülasyon seviyesini artır.	A faixa está acima do seu nível. Escolha uma faixa que possa equipar ou aumente o nível da simulação.
+A → B	A → B
+A ⇄ B	A ⇄ B
+Nitelik değişimi	Mudança de atributos
+Nitelik	Atributo
+Mevcut	Atual
+Aday	Candidato
+Fark	Diferença
+Ne değişir?	O que muda?
+Uyarlanabilir güç • Eşyaların SG'den çok YG topluyorsa YG'ye, değilse %60 oranında SG'ye döner.	Força adaptativa • Vira poder de habilidade se seus itens somam mais PdH que DdA; senão, 60% vira dano de ataque.
+Temel saldırı ve SG oranları	Ataque básico e escalas de DdA
+Temel saldırı	Ataque básico
+Eşya şansının %25’i işler	Só 25% da chance dos itens vale
+Yone pasifi şansı ikiye katlar	A passiva de Yone dobra a chance
+Eşya şansı tam işler	A chance dos itens vale por inteiro
+YG oranlı yetenekler	Habilidades com escala de PdH
+can çalma	roubo de vida
+Canavarda %40 etkinlik	40% de eficácia em monstros
+Fiziksel dayanıklılık	Resistência física
+Büyü dayanıklılığı	Resistência mágica
+Hayatta kalma	Sobrevivência
+2/sn üstü yarı verimli	Acima de 2/s vale metade
+Adayda daha yüksek	Maior no candidato
+Adayda daha düşük	Menor no candidato
+Değişmez	Não muda
+Kademe sonrası korunan oran	Taxa mantida além da faixa
+Can, can yenileme, SG ve YG için	Para vida, regeneração, DdA e PdH
+Yeşil artış, pembe kayıp. Yüzdelerde fark yüzde puanıdır. Oyundaki Güç veya DPS hesaplanmaz. Pasifler, yuvalar, setler, şampiyon dönüşümleri ve kuşanma sınırlamaları toplama dahil değil. Yükseltilmiş kademede etkin kademeyi seç.	Verde é ganho, rosa é perda. Em porcentagens, a diferença é em pontos percentuais. O Poder do jogo e o DPS não são calculados. Passivas, engastes, conjuntos, conversões do campeão e limites de equipamento ficam de fora. Se o item subiu de faixa, escolha a faixa atual.
+A +0 tablosundaki yuvarlanmış değerler seviye ölçeğiyle dönüştürülür. Ayrıntılar Kaynaklar’da. Düşme veya üretim olasılığı kontrol edilmez.	Os valores arredondados da tabela A +0 são convertidos pela escala de nível. Detalhes em Fontes. A chance de queda ou criação não é verificada.
+Sonuç yok	Sem resultado
+A    MEVCUT	A    ATUAL
+B    ADAY	B    CANDIDATO
+İsimle ara	Buscar por nome
+Eşya	Item
+Kalite	Qualidade
+Kademe	Faixa
+Kademe {0}	Faixa {0}
+kademe {0}	faixa {0}
+Yükseltme	Refino
+K1	F1
+K20	F20
+K50	F50
+K100	F100
+K150	F150
+K200	F200
+K250	F250
+K300	F300
+K350	F350
+K400	F400
+K450	F450
+K500	F500
+A tarafına al. Okunamayan yükseltme +0 olur.	Colocar no lado A. Refino não lido vira +0.
+Kuşandıklarını okuyup tek tıkla A tarafına alabilirsin.	Leia seus itens equipados e coloque no lado A com um clique.
+Kuşandıkların	Seu equipamento
+Tıklayınca A tarafına geçer. Kademe ekrandan okunmaz, yükseltme okunamadıysa +0 kalır. İkisini de elle kontrol et.	Um clique leva ao lado A. A faixa não é lida da tela e o refino não lido fica em +0. Confira os dois.
+Satıcıya satış  {0} altın  (yükseltmesiz)	Venda ao lojista  {0} de ouro  (sem refino)
+Satıcıya satış  {0} altın	Venda ao lojista  {0} de ouro
+Bu kalite ve kademe için satıcı fiyatı yok	Sem preço de lojista para esta qualidade e faixa
+Güç sıralaması: {0} oyuncu	Ranking de Poder: {0} jogadores
+Güç sıralaması: {0}	Ranking de Poder: {0}
+Bu varyant için pazar fiyatı yazmadın	Você não anotou preço de mercado para esta variante
+{0} altın	{0} de ouro
+≈ {0} farm	≈ {0} de farm
+Pazar fiyatı yaz	Anotar preço de mercado
+Oyunda P ile pazarı açıp gördüğün fiyatı yaz. Pazar otomatik okunmaz. 30 günlük normal, oyunun eşya kartında yazan medyandır.	Abra o mercado com P e anote o preço que você viu. O mercado não é lido automaticamente. O normal de 30 dias é a mediana mostrada na ficha do item.
+Fiyat • altın	Preço • ouro
+Tür	Tipo
+Not	Nota
+Pazar fiyatı notu	Nota de preço do mercado
+Fiyat	Preço
+Fiyat en az 1 altın olmalı.	O preço precisa ser pelo menos 1 de ouro.
+Notu sil	Excluir nota
+Bu fiyat notu silinsin mi?	Excluir esta nota de preço?
+Pazar fiyatı notların	Suas notas de preço
+Oyuncu pazarının herkese açık veri kaynağı yok ve oyunun koşulları ilan izleyen programları yasaklar. Gördüğün fiyatı yukarıdan yazarak kendi geçmişini tutabilirsin.	O mercado de jogadores não tem fonte pública de dados e os termos do jogo proíbem programas que acompanham anúncios. Anote acima os preços que você vê para manter seu histórico.
+eski olabilir	pode estar antigo
+Satarsan eline geçen	Você recebe ao vender
+Eline geçen tutar, wiki'deki %5 komisyonun yukarı yuvarlanıp düşülmüş hâlidir.	O valor recebido já desconta a taxa de 5% da wiki, arredondada para cima.
+En düşük ilan	Menor anúncio
+30 günlük normal	Normal de 30 dias
+Gerçekleşen satış	Venda realizada
+Güncellendi, yerel kopya yazılamadı.	Atualizado, mas a cópia local não foi gravada.
+Güncelleme doğrulanamadı. Son geçerli set gösteriliyor.	Atualização não confirmada. Mostrando o último conjunto válido.
+Wiki kontrol ediliyor…	Verificando a wiki…
+Uygulamayla gelen set	Conjunto incluído no aplicativo
+Kontrol	Verificado
+Wiki {0}	Wiki {0}
+A kalite	Qualidade A
+{0} kataloğu	catálogo de {0}
+Sabit katalogda doğrulanmış referans değerleri yok.	O catálogo fixo não tem valores de referência confirmados.
+Satıcı fiyatı	Preço do lojista
+Pazar aramasında tam eşya adı, kalite, kademe ve yükseltme önemlidir. A ve üstünde teklif tutarı değişebilir.	Na busca do mercado importam o nome exato, a qualidade, a faixa e o refino. Em A ou acima o lance pode mudar.
+Eşya ayrıntısı	Detalhes do item
+Adı kopyala	Copiar nome
+Yenile	Atualizar
+Eşya setleri	Conjuntos de itens
+Resmî wiki önerileri	Sugestões oficiais da wiki
+19 şampiyon, 57 yol	19 campeões, 57 caminhos
+Oyuncuların ekipmanları için İlk 15 sekmesine geç. Burada wiki önerileri bulunur.	Para ver o equipamento dos jogadores, vá à aba Top 15. Aqui ficam as sugestões da wiki.
+Wiki setlerinde	Nos conjuntos da wiki
+Bilgi	Informação
+{0} / 3 yolda	em {0} / 3 caminhos
+Ayrıntı	Detalhes
+Sayılar, eşyanın bu şampiyon için önerilen üç yoldan kaçında yer aldığını gösterir.	Os números mostram em quantos dos três caminhos sugeridos o item aparece.
+Seti kopyala	Copiar conjunto
+Okunuyor…	Lendo…
+Önce Onur salonunda Güç sıralamasını ve şampiyonu aç.	Abra antes o Ranking de Poder e o campeão.
+Sıralama okunuyor…	Lendo o ranking…
+{0} profilinde {1} kartını seç.	No perfil de {0}, escolha o cartão de {1}.
+{0} açık {1} listesinde yok, kaydedilmedi.	{0} não está na lista aberta de {1}; não foi salvo.
+Liste tamam	Lista completa
+Sıradaki profil  {0}	Próximo perfil  {0}
+Plan verisi okunamadı.	Não foi possível ler os dados do plano.
+Farm	Farm
+Dayanıklılık	Resistência
+Yıldızlar yakındaki grupları vurur. Nehir Burcu, öldürme sonrası alan hasarı ekler.	As estrelas acertam grupos próximos. Signo do Rio soma dano em área após abates.
+Can ve dirençle başla. Aç Yörünge uzun avda leşlerle azami can kazandırır.	Comece com vida e resistências. Órbita Faminta dá vida máxima com abates em caçadas longas.
+Avcı Burcu elit ve boss hasarını destekler. W ile aynı hedefi yörüngede tutabildiğin avları kıyasla.	Signo do Caçador ajuda no dano contra elites e chefes. Compare caçadas em que o W mantém o mesmo alvo na órbita.
+Sim Yelpazesi ek mermi verir. Sürü Burcu ile Q yan hedeflere de sıçrar.	Leque de Purpurina dá projéteis extras. Com Signo do Enxame, o Q salta para alvos ao lado.
+E kalkanı ve kalkan altındaki dirençler için Dev Peri. Dikenli Peri alınan hasarı azaltır.	Fada Gigante para o escudo do E e as resistências sob ele. Fada Espinhuda reduz o dano recebido.
+Ejder Burcu, E isabetinden sonra aynı hedefe verilen hasarı artırır. E ve yetenek hızını öne al.	Signo do Dragão aumenta o dano no alvo atingido pelo E. Priorize E e aceleração de habilidade.
+Q çizgisi ve Rüzgâr Duruşu ile kalabalık gruplarda isabet etkilerini değerlendir.	Use a linha do Q e Postura do Vento para aproveitar efeitos ao acertar em grupos.
+Azami can ve her şeyden can çalma ile başla. Doymaz Biçim, E sonrası iyileşme sağlar.	Comece com vida máxima e vampirismo universal. Forma Insaciável cura depois do E.
+Sürekli temel saldırı için Çelik Duruşu. Kritik isabetlerle zırh azaltma yolunu destekle.	Postura do Aço para ataques básicos contínuos. Apoie a redução de armadura com acertos críticos.
+Kritik vuruşlara yatırım yap. Paralel Devre yakındaki dört canavara yayılabilir.	Invista em acertos críticos. Circuito Paralelo pode se espalhar para quatro monstros próximos.
+Can ve kalkanı birleştir. Jeneratör Modu hasarı azaltırken yakın grupları da vurur.	Junte vida e escudo. Modo Gerador reduz o dano e também acerta grupos próximos.
+Seri Devre aynı hedefte biriken hasar artışı sağlar. Saldırı hızı yükleri korumaya yardım eder.	Circuito em Série acumula dano no mesmo alvo. Velocidade de ataque ajuda a manter os acúmulos.
+{0} • Geçersiz rütbe.	{0} • Ranque inválido.
+{0} için aynı yolun alt sıralarında {1} puan gerekli.	{0} exige {1} pontos nas fileiras de baixo do mesmo caminho.
+{0} • Av şartını doğrula.	{0} • Confirme a façanha.
+{0} • Aynı yolda yalnız bir duruş ve bir zirve seçilebilir.	{0} • Só uma postura e um ápice por caminho.
+Toplam bütçeyi aşıyorsun. Boş puanı veya rütbeleri düzelt.	Você passou do total. Corrija os pontos livres ou os ranques.
+{0} harcanmış puanın yeri eksik. Dağılımı gir veya boş puanı düzelt.	Falta indicar onde estão {0} pontos usados. Preencha a distribuição ou corrija os pontos livres.
+Onur salonunda Güç sekmesini seç.	Escolha a aba Poder no Ranking.
+Güç sekmesinde bir şampiyon filtresi seç.	Escolha um filtro de campeão na aba Poder.
+{0} sıralaması yükleniyor…	Carregando o ranking de {0}…
+Sıralama okunamadı.	Não foi possível ler o ranking.
+Profil yükleniyor…	Carregando perfil…
+{0} kartı yükleniyor…	Carregando o cartão de {0}…
+{0} • Yedi eşya görünmüyor, kaydedilmedi.	{0} • Os sete itens não aparecem; não foi salvo.
+{0} • Güç okunamadı.	{0} • Poder não lido.
+Oyuncu adı okunamadı.	Nome do jogador não lido.
+Menü şu anda devre dışı.	O menu está desativado agora.
+Menü değişti.	O menu mudou.
+Legends Idle oyun penceresi bulunamadı.	Janela do Legends Idle não encontrada.
+Oyun ekranı henüz okunamıyor. Birkaç saniye bekle.	A tela do jogo ainda não pode ser lida. Espere alguns segundos.
+Oyun adresi doğrulanamadı.	Endereço do jogo não confirmado.
+Tarama çok uzun sürdü, durduruldu.	A leitura demorou demais e foi interrompida.
+İzin verilmeyen düğme: {0}	Botão não permitido: {0}
+{0} sıralaması yüklenmedi.	O ranking de {0} não carregou.
+Oyun ekranı kontrol ediliyor	Verificando a tela do jogo
+Oyunda açık bir oyuncu profili var. Kapatıp yeniden başlat.	Há um perfil de jogador aberto no jogo. Feche e comece de novo.
+Onur salonu açılıyor	Abrindo o Ranking
+Sıralama düğmesi bulunamadı.	Botão de ranking não encontrado.
+{0} sıralaması açılıyor	Abrindo o ranking de {0}
+Onur salonu yüklenmedi.	O Ranking não carregou.
+Şampiyon filtresi bulunamadı.	Filtro de campeão não encontrado.
+Sıralama sürekli değişiyor. Tekrar dene.	O ranking está mudando o tempo todo. Tente de novo.
+Sıralama geri yüklenmedi.	O ranking não voltou.
+Geri düğmesi bulunamadı.	Botão Voltar não encontrado.
+Kapat düğmesi bulunamadı.	Botão Fechar não encontrado.
+Profil yüklenmedi.	O perfil não carregou.
+Şampiyon kartı bulunamadı.	Cartão do campeão não encontrado.
+Sonraki şampiyonlar yüklenmedi.	Os próximos campeões não carregaram.
+Şampiyon, Güç veya yedi eşya okunamadı.	Campeão, Poder ou sete itens não lidos.
+Profil değişti.	O perfil mudou.
+Profil sabitlenmedi.	O perfil não estabilizou.
+Görsel bulunamadı	Imagem não encontrada
+Site klasörü bulunamadı. Uygulamanın yanında olmalı: {0}	Pasta do site não encontrada. Ela deve ficar ao lado do aplicativo: {0}
+Alt Koridor	Rota Inferior
+Orta Koridor	Rota do Meio
+Kayacıllar · Mavi	Krugs · Azul
+Alacakurtlar · Mavi	Lobos · Azul
+Keskingagalar · Mavi	Acuâminas · Azul
+Kırmızı Korkabuk · Mavi	Rubrivira · Azul
+Üst Koridor	Rota Superior
+Gromp · Mavi	Gromp · Azul
+Mavi Gözcü · Mavi	Azuporã · Azul
+Kırmızı Alt Koridor	Rota Inferior Vermelha
+Kayacıllar · Kırmızı	Krugs · Vermelho
+Alacakurtlar · Kırmızı	Lobos · Vermelho
+Kırmızı Orta Koridor	Rota do Meio Vermelha
+Keskingagalar · Kırmızı	Acuâminas · Vermelho
+Kırmızı Korkabuk · Kırmızı	Rubrivira · Vermelho
+Kırmızı Üst Koridor	Rota Superior Vermelha
+Gromp · Kırmızı	Gromp · Vermelho
+Mavi Gözcü · Kırmızı	Azuporã · Vermelho
+Sv. {0}	Nv. {0}
+Seviye {0}	Nível {0}
+{0} puan	{0} p.p.
+{0} p	{0} p
+{0} Oca {1}	{0} jan {1}
+{0} Şub {1}	{0} fev {1}
+{0} Mar {1}	{0} mar {1}
+{0} Nis {1}	{0} abr {1}
+{0} May {1}	{0} mai {1}
+{0} Haz {1}	{0} jun {1}
+{0} Tem {1}	{0} jul {1}
+{0} Ağu {1}	{0} ago {1}
+{0} Eyl {1}	{0} set {1}
+{0} Eki {1}	{0} out {1}
+{0} Kas {1}	{0} nov {1}
+{0} Ara {1}	{0} dez {1}
+≈ {0}	≈ {0}
+#{0} {1}	#{0} {1}
+Dev Kuşatma Minyonu	Tropa de Cerco gigante
+Dev Süper Minyon	Super Tropa gigante
+Yampiri Yengeç	Aronguejo
+Hiçlik Kurtçuğu × 3	Vastilarva × 3
+Ejder	Dragão
+Vadi'nin Alameti	Arauto do Vale
+Baron Nashor	Barão Nashor
+Kadim Ejder	Dragão Ancião

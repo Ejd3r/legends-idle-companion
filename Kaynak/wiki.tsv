@@ -1,0 +1,478 @@
+C	aurelion-sol	WEQR	Yıldızların Dansı	Kara Delik	Yıldız Tozu
+N	root	Gök tozu	0	10	1	
+N	x1	Yeni Doğan Yıldız	1	6	1	
+N	x2	Karşılıklı Çekim	1	6	1	
+N	x3	Gök Körüğü	2	6	1	
+N	x4	Gevşek Dönüş	2	6	1	
+N	x5	Dördüncü Yıldız	3	3	4	Pasifle 30.000 canavar kes
+N	x6	Yakıcı Genişleme	4	5	3	
+N	x7	Büyülü Yıldızlar	4	5	3	
+N	x8	Avcı Burcu	5	3	7	
+N	x9	Nehir Burcu	5	3	7	
+N	x10	Ejder Burcu	5	3	7	
+N	x11	Ters Yörünge	6	3	8	W'yi 10.000 kez kullan
+N	x12	Yoğun Yıldız	7	5	5	
+N	x13	Yıldız Beşiği	7	5	5	
+N	x14	Hizalanma	8	3	13	Pasifle tek seferde üçlü leş × 15.000 kez
+N	x15	Satürn Halkası	9	2	40	Pasifle tek seferde üçlü leş × 20.000 kez
+N	x16	Kayıp yörünge	9	2	40	W'yi 40.000 kez kullan
+N	x17	Düşen Gökyüzü	9	2	40	2.000 elit kes
+N	y1	Kritik Kütle	1	6	1	
+N	y2	Gök Cismi	1	6	1	
+N	y3	Yıldızın Ağırlığı	2	6	1	
+N	y4	Kurşun Pullar	2	6	1	
+N	y5	Kütle Çekim Kuyusu	3	3	4	Q ile 200 canavar kes
+N	y6	Ağır Gelgit	4	5	3	
+N	y7	İçteki Ocak	4	5	3	
+N	y8	Alçak Yörünge	5	3	7	
+N	y9	Soğuk Yörünge	5	3	7	
+N	y10	Aç Yörünge	5	3	7	
+N	y11	Yığılma Diski	6	3	8	6.000 canavarı sabitle, sersemlet ya da havaya fırlat
+N	y12	Nötron Kabuğu	7	5	5	
+N	y13	Yutulan Işık	7	5	5	
+N	y14	Çöküş	8	3	13	Pasifle 100.000 canavar kes
+N	y15	Süpernova	9	2	40	30.000 canavarı sabitle, sersemlet ya da havaya fırlat
+N	y16	Fosil ışıma	9	2	40	Q ile 15.000 canavar kes
+N	y17	Kara Delik	9	2	40	R ile 4.000 canavar kes
+N	z1	İlk Avuç	1	6	1	
+N	z2	Işık Haznesi	1	6	1	
+N	z3	Tersine Dilek	2	6	1	
+N	z4	Kuyruklu Yıldız İzi	2	6	1	
+N	z5	Işığın Nefesi	3	3	4	Q'yu 1.500 kez kullan
+N	z6	Gök Hasadı	4	5	3	
+N	z7	Sonsuzluk Kütüphanesi	4	5	3	
+N	z8	Sabırlı Gök	5	3	7	
+N	z9	Obur Gök	5	3	7	
+N	z10	Acımasız Gök	5	3	7	
+N	z11	Sipariş Üzerine Yıldız	6	3	8	Pasifle 40.000 canavar kes
+N	z12	Mana Gelgitleri	7	5	5	
+N	z13	Göklerin Kâtibi	7	5	5	
+N	z14	Gökler İniyor	8	3	13	Q ile 50.000 canavar kes
+N	z15	Genişleyen Evren	9	2	40	100.000 canavar kes
+N	z16	Bütün Bir Takımyıldız	9	2	40	Pasifle tek seferde üçlü leş × 1.000 kez
+N	z17	Yıldız Demirhanesi	9	2	40	200 bölge bossu kes
+C	lulu	QEWR	Takımyıldız	Dev Peri	Pix Sürüsü
+N	root	Peri Kıvılcımı	0	10	1	
+N	x1	Eğri Değnek	1	6	1	
+N	x2	İnce Sim	1	6	1	
+N	x3	Pix'in Dürtmesi	2	6	1	
+N	x4	Çay Saati	2	6	1	
+N	x5	Sim Yelpazesi	3	3	4	Q ile 3.000 canavar kes
+N	x6	Şekerleme Tozu	4	5	3	
+N	x7	Ebelemece	4	5	3	
+N	x8	Ejder Burcu	5	3	7	
+N	x9	Sürü Burcu	5	3	7	
+N	x10	Baykuş Burcu	5	3	7	
+N	x11	Sıçrayan Pix	6	3	8	E ile 6.000 canavar kes
+N	x12	Eski Yıldız Işığı	7	5	5	
+N	x13	Bulaşıcı Kahkaha	7	5	5	
+N	x14	Sim Yağmuru	8	3	13	Q'yu 60.000 kez kullan
+N	x15	Pix Takımyıldızı	9	2	40	Q ile 100.000 canavar kes
+N	x16	Kayan Yıldız	9	2	40	2.500 elit kes
+N	x17	Samanyolu	9	2	40	Eşya etkileriyle 7.500 canavar kes
+N	y1	Mantarlı Pasta	1	6	1	
+N	y2	Meşe Yüreği	1	6	1	
+N	y3	Nöbetçi Pix	2	6	1	
+N	y4	Çimdik	2	6	1	
+N	y5	Sabun Köpüğü	3	3	4	Canının 100 katı kadar kalkan kazan
+N	y6	Ceviz Kabuğu	4	5	3	
+N	y7	Büyü, Büyü!	4	5	3	
+N	y8	Tombul Peri	5	3	7	
+N	y9	Dikenli Peri	5	3	7	
+N	y10	Esnek Peri	5	3	7	
+N	y11	Balon Deri	6	3	8	W'yi 6.000 kez kullan
+N	y12	Baloncuğun İçinde	7	5	5	
+N	y13	Ana Kök	7	5	5	
+N	y14	Dev Ayağı	8	3	13	Pasifle 40.000 canavar kes
+N	y15	Cep Ormanı	9	2	40	2.500 canavarı sabitle, sersemlet ya da havaya fırlat
+N	y16	Kehribar Hasadı	9	2	40	Canının 60 katı kadar hasar al
+N	y17	Korunun Kraliçesi	9	2	40	Canının 10.000 katı kadar kalkan kazan
+N	z1	Çevik Parmakçıklar	1	6	1	
+N	z2	Pix'in İğnesi	1	6	1	
+N	z3	Uzun Kapris	2	6	1	
+N	z4	Minik Isırık	2	6	1	
+N	z5	Başıboş Işın	3	3	4	Temel saldırılarla 150 canavar kes
+N	z6	Gıdıklama	4	5	3	
+N	z7	Şeker Dolu Cep	4	5	3	
+N	z8	Kıpır Kıpır	5	3	7	
+N	z9	Öcü	5	3	7	
+N	z10	Tembel Hayvan	5	3	7	
+N	z11	Hayvancıklar Balosu	6	3	8	W'yi 6.000 kez kullan
+N	z12	Tekrarlanan Muziplik	7	5	5	
+N	z13	Kertenkele Derisi	7	5	5	
+N	z14	Pix Salvosu	8	3	13	Pasifle 25.000 canavar kes
+N	z15	Hayvancıklar Geçidi	9	2	40	W'yi 40.000 kez kullan
+N	z16	Tersine Geçit	9	2	40	Temel saldırılarla 30.000 canavar kes
+N	z17	Bin Minik Kanat	9	2	40	Eşya etkileriyle 40.000 canavar kes
+C	yone	QWER	İkiz Kılıçlar	Kızıl İplik	Akuma
+N	root	İkiye Bölen Kesik	0	10	1	
+N	x1	Aç Çelik	1	6	1	
+N	x2	Çifte Tempo	1	6	1	
+N	x3	Sivri Uç	2	6	1	
+N	x4	Demir Susuzluğu	2	6	1	
+N	x5	Dönüş Kesiği	3	3	4	Q ile 3.000 canavar kes
+N	x6	Jilet Gibi	4	5	3	
+N	x7	Hafif El	4	5	3	
+N	x8	Çelik Duruşu	5	3	7	
+N	x9	Rüzgâr Duruşu	5	3	7	
+N	x10	Cellat Duruşu	5	3	7	
+N	x11	Kızıl Yırtık	6	3	8	100.000 kritik isabet yap
+N	x12	Dilimlenmiş Zırh	7	5	5	
+N	x13	Sonsuz Dans	7	5	5	
+N	x14	İkizlerin Mührü	8	3	13	30.000 canavarı sabitle, sersemlet ya da havaya fırlat
+N	x15	Kırık Ay	9	2	40	Q ile 75.000 canavar kes
+N	x16	Çifte Tutulma	9	2	40	100.000 kritik isabet yap
+N	x17	Bin Kesik	9	2	40	Temel saldırılarla 75.000 canavar kes
+N	y1	Hafif Ruh	1	6	1	
+N	y2	Öte Yanın Derisi	1	6	1	
+N	y3	Sözleşme İzi	2	6	1	
+N	y4	Bir Yudum Kan	2	6	1	
+N	y5	Kızıl Yarık	3	3	4	E'yi 750 kez kullan
+N	y6	Oni Derisi	4	5	3	
+N	y7	İsabet Yankısı	4	5	3	
+N	y8	Doymaz Biçim	5	3	7	
+N	y9	Sarsılmaz Biçim	5	3	7	
+N	y10	İntikamcı Biçim	5	3	7	
+N	y11	Hatırlayan Kesik	6	3	8	W ile 300 canavar kes
+N	y12	Sıkı Düğüm	7	5	5	
+N	y13	Son Çizgi	7	5	5	
+N	y14	Bulaşıcı Kader	8	3	13	R ile 400 canavar kes
+N	y15	Ölülerin Kapısı	9	2	40	E'yi 40.000 kez kullan
+N	y16	Gölge Bağı	9	2	40	Canının 300 katı kadar hasar al
+N	y17	Ölümle Nikâh	9	2	40	Temel saldırılarla 60.000 canavar kes
+N	z1	Kızıl Maske	1	6	1	
+N	z2	Azakana Fısıltısı	1	6	1	
+N	z3	Oyuk Kılıç	2	6	1	
+N	z4	Kâğıttan Deri	2	6	1	
+N	z5	Bataklık Ateşi	3	3	4	Q ile 2.500 canavar kes
+N	z6	Aç Maskeler	4	5	3	
+N	z7	Hapsolmuş Kor	4	5	3	
+N	z8	Salgın Anlaşması	5	3	7	
+N	z9	Ay Anlaşması	5	3	7	
+N	z10	Hiçlik Anlaşması	5	3	7	
+N	z11	Maskeler Alayı	6	3	8	Süregelen hasarla 5.000 canavar kes
+N	z12	Mumdan Beden	7	5	5	
+N	z13	İblisin Kahkahası	7	5	5	
+N	z14	Alevler İçindeki Kader	8	3	13	R ile 1.000 canavar kes
+N	z15	Serbest Kalan Azakana	9	2	40	Pasifle 7.500 canavar kes
+N	z16	Yüz Mum	9	2	40	E'yi 40.000 kez kullan
+N	z17	Ölüler Diyarı	9	2	40	Süregelen hasarla 15.000 canavar kes
+C	zeri	QEWR	Zaun Akımı	Zırhlı Batarya	Yüklü Atış
+N	root	Alternatif Akım	0	10	1	
+N	x1	Hafif Tetik	1	6	1	
+N	x2	Yamalı Namlu	1	6	1	
+N	x3	Temiz Yaylım	2	6	1	
+N	x4	Entresol Şansı	2	6	1	
+N	x5	Sıçrayan Kıvılcım	3	3	4	Temel saldırılarla 3.000 canavar kes
+N	x6	Yüksek Voltaj	4	5	3	
+N	x7	Dipsiz Şarjör	4	5	3	
+N	x8	Seri Devre	5	3	7	
+N	x9	Paralel Devre	5	3	7	
+N	x10	Kısa Devre	5	3	7	
+N	x11	Yansıyan Lazer	6	3	8	W'yi 10.000 kez kullan
+N	x12	Kaçak Tesisat	7	5	5	
+N	x13	Bütün Zaun Benimle	7	5	5	
+N	x14	Şebeke Arızası	8	3	13	100.000 kritik isabet yap
+N	x15	Hızlı Tren	9	2	40	E'yi 40.000 kez kullan
+N	x16	Gece Ekspresi	9	2	40	Temel saldırılarla 100.000 canavar kes
+N	x17	Saniyede Bin Volt	9	2	40	100.000 kritik isabet yap
+N	y1	Bakır Bobin	1	6	1	
+N	y2	Manyetik Çizmeler	1	6	1	
+N	y3	Lastik Ceket	2	6	1	
+N	y4	Topraklama Kablosu	2	6	1	
+N	y5	Sırttaki Dinamo	3	3	4	Temel saldırılarla 4.000 canavar kes
+N	y6	Elektrikli Gövde	4	5	3	
+N	y7	Tramvay Hızı	4	5	3	
+N	y8	Tampon Modu	5	3	7	
+N	y9	Jeneratör Modu	5	3	7	
+N	y10	Sapan Modu	5	3	7	
+N	y11	Dolu Kondansatör	6	3	8	Pasifle 10.000 canavar kes
+N	y12	Ninenin Sefer Tası	7	5	5	
+N	y13	Kalın Deri	7	5	5	
+N	y14	Acil Deşarj	8	3	13	Canının 3.000 katı kadar kalkan kazan
+N	y15	Mahalle Santrali	9	2	40	Pasifle 25.000 canavar kes
+N	y16	Kontrolden Çıkan Tramvay	9	2	40	E'yi 30.000 kez kullan
+N	y17	Etten Kemikten Batarya	9	2	40	Temel saldırılarla 100.000 canavar kes
+N	z1	Büyülü Sigorta	1	6	1	
+N	z2	Gümüş İletken	1	6	1	
+N	z3	Plazma Yaylımı	2	6	1	
+N	z4	Yedek Pil	2	6	1	
+N	z5	Tesla Bobini	3	3	4	Pasifle 7.500 canavar kes
+N	z6	Aşırı Isınmış Lazer	4	5	3	
+N	z7	Aşırı Basınç	4	5	3	
+N	z8	Sabit Neon	5	3	7	
+N	z9	Yanıp Sönen Neon	5	3	7	
+N	z10	Yanık Neon	5	3	7	
+N	z11	İz Bırakan Kıvılcım	6	3	8	E'yi 6.000 kez kullan
+N	z12	Uyduruk Hextech	7	5	5	
+N	z13	Mahallede Karartma	7	5	5	
+N	z14	Güç Sıçraması	8	3	13	Temel saldırılarla 30.000 canavar kes
+N	z15	Zaun Fırtınası	9	2	40	R'yi 7.500 kez kullan
+N	z16	Ters Paratoner	9	2	40	R ile 7.500 canavar kes
+N	z17	Faraday Kafesi	9	2	40	W ile 25.000 canavar kes
+Z	Alt Koridor	1
+Z	Orta Koridor	13
+Z	Kayacıllar · Mavi	26
+Z	Alacakurtlar · Mavi	43
+Z	Keskingagalar · Mavi	68
+Z	Kırmızı Korkabuk · Mavi	95
+Z	Üst Koridor	125
+Z	Gromp · Mavi	155
+Z	Mavi Gözcü · Mavi	190
+Z	Kırmızı Alt Koridor	225
+Z	Kayacıllar · Kırmızı	250
+Z	Alacakurtlar · Kırmızı	280
+Z	Kırmızı Orta Koridor	310
+Z	Keskingagalar · Kırmızı	335
+Z	Kırmızı Korkabuk · Kırmızı	365
+Z	Kırmızı Üst Koridor	395
+Z	Gromp · Kırmızı	425
+Z	Mavi Gözcü · Kırmızı	450
+I	a-coletora	Tahsildar	100	Saldırı Gücü=92	Kritik vuruş ihtimali %=25	Zırh deşme=10
+I	abraco-demoniaco	Uğursuz Koruma	100	Yetenek Gücü=147	Can=1287
+I	acerto-de-contas-de-atma	Atma'nın Hesaplaşması	100	Can=1654	Kritik vuruş ihtimali %=20
+I	adaga-oscilante-navori	Navori Tezbıçağı	150	Saldırı hızı %=40	Kritik vuruş ihtimali %=25	Hareket hızı %=4
+I	alfanje-espectral	Hortlak Palası	20	Saldırı Gücü=66	Hareket hızı %=4	Zırh deşme=15
+I	ampulheta-de-zhonya	Zhonya'nın Kumsaati	150	Yetenek Gücü=271	Zırh=50
+I	anjo-guardiao	Koruyucu Melek	150	Saldırı Gücü=142	Zırh=45
+I	apice-da-tempestade	Yıldırım Asası	150	Yetenek Gücü=232	Hareket hızı %=6	Büyü nüfuzu=15
+I	aproximacao-invernal	Yaklaşan Kış	20	Can=609	Mana=500	Yetenek hızı=15
+I	arco-do-axioma	Aksiyom Akımı	100	Saldırı Gücü=101	Yetenek hızı=20	Zırh deşme=18
+I	arco-escudo-imortal	Ölümsüz Kalkanyay	20	Saldırı Gücü=61	Kritik vuruş ihtimali %=25
+I	armadura-de-espinhos	Çivili Zırh	100	Can=276	Zırh=75
+I	armadura-de-warmog	Warmog'un Zırhı	150	Can=2577	Taban can yenilenmesi %=100
+I	armadura-sangrenta-do-suserano	Savaş Beyinin Kanzırhı	150	Saldırı Gücü=103	Can=1417
+I	auronucleo	Şafağın Özü	150	Yetenek Gücü=116	İyileştirme ve kalkan gücü %=16	Taban mana yenilenmesi %=100
+I	aurora-e-crepusculo	Gündüz ve Gece	150	Yetenek Gücü=155	Can=773	Saldırı hızı %=20	Yetenek hızı=20
+I	bandocanos	Bandle Gaydası	20	Can=222	Zırh=20	Büyü direnci=20	Yetenek hızı=15
+I	bastao-das-eras	Asırlık Sopa	20	Yetenek Gücü=50	Can=388	Mana=500
+I	bencao-de-mikael	Mikael'in Lütfu	20	Can=277	Yetenek hızı=15	İyileştirme ve kalkan gücü %=12	Taban mana yenilenmesi %=100
+I	cajado-aquafluxo	Akan Su Asası	20	Yetenek Gücü=39	Yetenek hızı=10	İyileştirme ve kalkan gücü %=10	Taban mana yenilenmesi %=125
+I	cajado-do-arcanjo	Başmelek Asası	20	Yetenek Gücü=55	Mana=600	Yetenek hızı=10	Mana her 5 sn.=12.5
+I	cajado-do-vazio	Hiçlik Değneği	100	Yetenek Gücü=175	Büyü nüfuzu %=40
+I	canhao-fumegante	Bombardıman Topu	100	Saldırı hızı %=35	Kritik vuruş ihtimali %=25	Hareket hızı %=4
+I	capuz-da-morte-de-rabadon	Rabadon'un Şapkası	150	Yetenek Gücü=335
+I	centelha-ionica	İyon Kıvılcımı	20	Can=332	Saldırı hızı %=50
+I	cetro-de-cristal-de-rylai	Rylai'nin Kristal Asası	20	Yetenek Gücü=72	Can=443
+I	ceu-dividido	Yarık Gökyüzü	100	Saldırı Gücü=74	Can=735	Yetenek hızı=10
+I	chama-sombria	Gölgealev	150	Yetenek Gücü=283	Büyü nüfuzu=15
+I	chuva-de-canivete	Fırtınabiçen	100	Saldırı Gücü=92	Saldırı hızı %=25	Kritik vuruş ihtimali %=25
+I	cicloespada-voltaica	Elektrikli Devirkılıcı	100	Saldırı Gücü=101	Yetenek hızı=10	Zırh deşme=10
+I	cimitarra-mercurial	Cıva Yatağan	20	Saldırı Gücü=55	Büyü direnci=35	Can çalma %=10
+I	colhedor-de-essencia	Canbiçen	20	Saldırı Gücü=55	Kritik vuruş ihtimali %=25	Yetenek hızı=20
+I	colhedor-noturno	Gece Tırpanı	100	Yetenek Gücü=165	Can=551	Yetenek hızı=25
+I	colheita-do-ceifador	Orağın Bedeli	150	Saldırı hızı %=40	Hareket hızı %=5	Uyarlanabilir güç=103
+I	comecarne	Etyiyen	150	Can=1289	Yetenek hızı=20	Uyarlanabilir güç=180
+I	concretizador	Gerçekkılan	150	Yetenek Gücü=232	Mana=300	Yetenek hızı=10
+I	convergencia-de-zeke	Zeke'nin Ahengi	100	Can=551	Zırh=25	Büyü direnci=25	Yetenek hızı=10
+I	coracao-congelado	Donmuş Yürek	100	Mana=400	Zırh=75	Yetenek hızı=20
+I	coracao-de-aco	Çelikyürek	150	Can=2319	Taban can yenilenmesi %=100
+I	coroa-da-rainha-despedacada	Parçalanmış Kraliçe'nin Tacı	100	Yetenek Gücü=156	Can=643	Mana=600	Yetenek hızı=25
+I	correntes-de-anatema	Anathema'nın Zincirleri	20	Can=886	Yetenek hızı=20
+I	couraca-do-defunto	Ölü Adamın Zırhı	20	Can=388	Zırh=55	Hareket hızı %=4
+I	couraca-protoplasmatica	Protoplazma Teçhizatı	20	Can=831	Yetenek hızı=20
+I	crepusculo-de-draktharr	Draktharr'ın Gece Kılıcı	150	Saldırı Gücü=168	Yetenek hızı=20	Zırh deşme=20
+I	criafendas	Vadiyaran	100	Yetenek Gücü=110	Can=643	Yetenek hızı=10
+I	criarrunas	Rün Oyucu	150	Yetenek Gücü=206	Yetenek hızı=20	Hareket hızı %=4
+I	criptoflora	Makber Çiçeği	100	Yetenek Gücü=138	Yetenek hızı=20	Büyü nüfuzu %=30
+I	cutelo-negro	Kara Balta	100	Saldırı Gücü=83	Can=735	Yetenek hızı=20
+I	danca-da-morte	Ölümün Dansı	150	Saldırı Gücü=155	Zırh=50	Yetenek hızı=15
+I	dancarina-fantasma	Hayalet Dansçı	20	Saldırı hızı %=65	Kritik vuruş ihtimali %=25	Hareket hızı %=10
+I	dardos-de-caca-demonios	İblis Avcısı Oku	150	Saldırı hızı %=45	Kritik vuruş ihtimali %=25	Hareket hızı %=4
+I	dente-de-na-shor	Nashor'un Dişi	100	Yetenek Gücü=147	Saldırı hızı %=50	Yetenek hızı=15
+I	desbravador	Öncünün Çantası	20	Can=388	Zırh=45	Hareket hızı %=4
+I	desespero-eterno	Sonsuz Çaresizlik	150	Can=1031	Zırh=50	Yetenek hızı=15
+I	doenca	Melanet	20	Yetenek Gücü=44	Saldırı hızı %=50
+I	eclipse	Tutulma	100	Saldırı Gücü=129	Yetenek hızı=15
+I	eco-de-luden	Luden'in Feryadı	100	Yetenek Gücü=184	Mana=600	Yetenek hızı=10	Mana her 5 sn.=37.5
+I	ecos-de-helia	Helia'nın Yankıları	100	Yetenek Gücü=64	Can=368	Yetenek hızı=20	Taban mana yenilenmesi %=125
+I	egide-de-fogo-solar	Günateşi Kalkanı	20	Can=388	Zırh=50	Yetenek hızı=10
+I	elmo-adaptativo	Değişken Miğfer	100	Can=919	Büyü direnci=55	Yetenek hızı=10	Can her 5 sn.=13
+I	elmo-do-hemomante	Kan Büyücüsünün Miğferi	150	Saldırı Gücü=180	Yetenek hızı=30	Her şeyden can çalma %=15
+I	empalador-de-atma	Atma'nın Mızrağı	100	Can=368	Zırh=50	Kritik vuruş ihtimali %=20
+I	escudo-de-rocha-fundida	Magma Kalkanı	150	Can=773	Zırh=100
+I	espada-da-alvorada-florescente	Seher Kılıcı	150	Yetenek Gücü=116	Can=515	Yetenek hızı=15	İyileştirme ve kalkan gücü %=12
+I	espada-do-divino	İlahların Kılıcı	100	Kritik vuruş ihtimali %=50	Uyarlanabilir güç=202
+I	espada-do-rei-destruido	Mahvolmuş Kralın Kılıcı	100	Saldırı Gücü=74	Saldırı hızı %=25	Can çalma %=10
+I	espirito-do-golem-anciao	Antik Golem'in Ruhu	20	Can=443	Zırh=30	Yetenek hızı=10
+I	explocinturao-hextec	Hextech Füzekemer	20	Yetenek Gücü=66	Can=388	Yetenek hızı=10
+I	faca-de-statikk	Statikk Hançer	20	Saldırı Gücü=50	Yetenek Gücü=50	Saldırı hızı %=30	Hareket hızı %=4
+I	flechatroz-de-yun-tal	Yun Tal Yabanokları	20	Saldırı Gücü=55	Saldırı hızı %=45
+I	foco-do-horizonte	Ufukgetiren	100	Yetenek Gücü=165	Yetenek hızı=25
+I	fome-eterna	Ebedi Açlık	100	Saldırı Gücü=138	Her şeyden can çalma %=5	Sıvışma %=20
+I	forca-da-entropia	Entropi Kudreti	100	Can=1930	Kritik vuruş ihtimali %=25	Yetenek hızı=30
+I	forca-da-natureza	Doğanın Kudreti	100	Can=1103	Büyü direnci=55	Hareket hızı %=4
+I	forca-da-trindade	Üçlü Kuvvet	150	Saldırı Gücü=93	Can=858	Saldırı hızı %=30	Yetenek hızı=15
+I	forca-do-vendaval	Rüzgârın Hiddeti	150	Saldırı Gücü=142	Saldırı hızı %=20	Kritik vuruş ihtimali %=25	Hareket hızı %=6
+I	furacao-de-runaan	Runaan'ın Kasırgası	150	Saldırı hızı %=30	Kritik vuruş ihtimali %=25	Hareket hızı %=5
+I	garra-do-espreitador	Sinsi Pençe	100	Saldırı Gücü=101	Yetenek hızı=20	Zırh deşme=22
+I	garras-de-aco-sombrio	Karaçelik Pençe	100	Zırh=55	Saldırı hızı %=50	Hareket hızı %=5
+I	glacieterno	Hepbuz	20	Yetenek Gücü=89	Can=277	Mana=300	Yetenek hızı=15
+I	glaive-sombria	Umbra Mızrağı	20	Saldırı Gücü=66	Yetenek hızı=15	Zırh deşme=18
+I	graal-profano-de-athene	Athene'nin Uğursuz Kâsesi	100	Yetenek Gücü=55	Büyü direnci=30	Yetenek hızı=10	Mana her 5 sn.=25
+I	gume-do-infinito	Ebedi Kılıç	150	Saldırı Gücü=193	Kritik vuruş ihtimali %=25	Kritik vuruş hasarı %=30
+I	hemodrenario	Kaniçen	100	Saldırı Gücü=101	Can=735	Yetenek hızı=20	Her şeyden can çalma %=10
+I	hexoplaca-experimental	Deneysel Hexzırh	100	Saldırı Gücü=74	Can=827	Saldırı hızı %=20
+I	hexotica-c44	Hexgörü C44	100	Saldırı Gücü=101	Kritik vuruş ihtimali %=25
+I	hidra-profana	İtikatsız Hydra	150	Saldırı Gücü=142	Yetenek hızı=10	Zırh deşme=18
+I	hidra-raivosa	Vahşi Hydra	150	Saldırı Gücü=168	Yetenek hızı=15	Can çalma %=12
+I	hidra-titanica	Haşmetli Hydra	100	Saldırı Gücü=74	Can=1103
+I	hino-belico-de-shurelya	Shurelya'nın Savaş Şarkısı	20	Yetenek Gücü=55	Yetenek hızı=15	Hareket hızı %=4	Taban mana yenilenmesi %=125
+I	hubris	Kibir	100	Saldırı Gücü=101	Yetenek hızı=10	Zırh deşme=18
+I	impeto-cosmico	Kozmik Hızlandırıcı	20	Yetenek Gücü=78	Can=388	Yetenek hızı=25	Hareket hızı %=4
+I	jak-sho-o-inconstante	Şahbaz Jak'Sho	150	Can=902	Zırh=45	Büyü direnci=45
+I	jitte-kinkou	Kinkou Jittesi	150	Can=1031	Yetenek hızı=30	Uyarlanabilir güç=219
+I	juramento-do-cavaleiro	Şövalyenin Adağı	20	Can=222	Zırh=40	Yetenek hızı=10	Taban can yenilenmesi %=100
+I	ladrao-de-almas-de-mejai	Mejai'nin Ruhyiyeni	20	Yetenek Gücü=22	Can=111
+I	lamina-da-furia-de-guinsoo	Guinsoo'nun Hiddeti	150	Saldırı Gücü=77	Yetenek Gücü=77	Saldırı hızı %=25
+I	lamina-fantasma-de-youmuu	Youmuu'nun Hayaletkılıcı	100	Saldırı Gücü=101	Hareket hızı %=4	Zırh deşme=18
+I	lamina-sanguinaria	Kanlı Kılıç	20	Saldırı Gücü=55	Zırh deşme=10
+I	lanca-de-shojin	Shojin'in Mızrağı	100	Saldırı Gücü=83	Can=827
+I	lembrancas-do-lorde-dominik	Dominik Efendi'nin Hürmetleri	100	Saldırı Gücü=64	Kritik vuruş ihtimali %=25	Zırh delme %=35
+I	lembrete-mortal	Fani Hatıratı	100	Saldırı Gücü=64	Kritik vuruş ihtimali %=25	Zırh delme %=30
+I	limiar-da-noite	Gecenin Kıyısı	100	Saldırı Gücü=92	Can=460	Zırh deşme=15
+I	limite-da-razao	Aklın Sonu	100	Büyü direnci=45	Saldırı hızı %=50	Sıvışma %=20
+I	machadinha-infernal	Cehennem Ateşi Baltası	100	Saldırı Gücü=64	Zırh deşme=12
+I	maldicao-sanguessuga	Kandöken'in Laneti	20	Yetenek Gücü=72	Can=443	Yetenek hızı=15
+I	malevolencia	Habaset	100	Yetenek Gücü=165	Mana=600	Yetenek hızı=15
+I	malho-congelado	Donmuş Balyoz	100	Can=1103	Saldırı hızı %=60
+I	manamune	Manaveren	20	Saldırı Gücü=39	Mana=500	Yetenek hızı=15	Mana her 5 sn.=37.5
+I	mandato-imperial	İmparatorun Fermanı	150	Yetenek Gücü=155	Yetenek hızı=15	Taban mana yenilenmesi %=150
+I	mandibula-de-malmortius	Malmortius'un Ağzı	20	Saldırı Gücü=66	Büyü direnci=40	Yetenek hızı=15
+I	manopla-do-buraco-negro	Kara Delik Eldiveni	150	Can=2319	Yetenek hızı=25
+I	manopla-dos-glacinatas	Buzdoğan Eldiven	100	Can=551	Zırh=50	Yetenek hızı=20
+I	manto-da-noite-estrelada	Yıldızlı Gece Pelerini	150	Can=773	Büyü direnci=100
+I	mascara-abissal	Cehennem Maskesi	100	Can=643	Büyü direnci=45	Yetenek hızı=15
+I	mata-craquens	Kraken Katili	100	Saldırı Gücü=83	Saldırı hızı %=40	Hareket hızı %=4
+I	medalhao-dos-solari-de-ferro	Demir Solari'nin Broşu	20	Can=388	Zırh=30	Büyü direnci=30	Yetenek hızı=10
+I	medalhao-enervante	Zindelik Broşu	20	Yetenek Gücü=100	Can=222	Yetenek hızı=20
+I	morellonomicon	Morellonomikon	20	Yetenek Gücü=83	Can=388	Yetenek hızı=15
+I	navalha-sangrenta-de-madred	Madred'in Kanlı Pençesi	150	Saldırı Gücü=103	Zırh=25	Saldırı hızı %=40
+I	oportunidade	Fırsat	20	Saldırı Gücü=61	Zırh deşme=18
+I	orbe-de-detonacao	İnfilak Küresi	100	Yetenek Gücü=129	Mana=300	Yetenek hızı=10	Büyü nüfuzu=6
+I	perdicao-de-lich	Lich Boğan	20	Yetenek Gücü=111	Yetenek hızı=10	Hareket hızı %=6
+I	perplexidade	Çetrefil	150	Yetenek Gücü=155	Hareket hızı %=5	Zırh delme %=22	Büyü nüfuzu %=22
+I	pistola-laminar-hextec	Hextech Silahkılıç	100	Saldırı Gücü=74	Yetenek Gücü=147	Her şeyden can çalma %=10
+I	placa-gargolitica	Gargoyl Taşzırhı	150	Zırh=65	Büyü direnci=65	Yetenek hızı=15	Hareket hızı %=10
+I	presa-da-serpente	Yılan Dişi	20	Saldırı Gücü=61	Zırh deşme=15
+I	pressagio-de-randuin	Randuin'in Alameti	100	Can=643	Zırh=75
+I	promessa-silenciosa	Suskun Söz	150	Yetenek Gücü=219	Yetenek hızı=25	İyileştirme ve kalkan gücü %=25
+I	protecao-da-alma	Ruh Örtüsü	20	Can=665	Mana her 5 sn.=30
+I	protecao-imutavel	Denge Örtüsü	100	Can=368	Zırh=30	Büyü direnci=30	Yetenek hızı=20
+I	putrificador-quimtec	Kimyasal Çürütücü	100	Yetenek Gücü=64	Yetenek hızı=15	İyileştirme ve kalkan gücü %=10	Mana her 5 sn.=18.8
+I	quebra-bastiao	Hisaryıkan	150	Saldırı Gücü=168	Yetenek hızı=15	Zırh deşme=18
+I	quebracascos	Omurgakıran	150	Saldırı Gücü=103	Can=1289	Hareket hızı %=4
+I	quebrapassos	Hızkesen	20	Saldırı Gücü=44	Can=499	Saldırı hızı %=25
+I	quimiotanque-turbo	Turbo Kimyasal Tankı	20	Can=665	Uyarlanabilir güç=89
+I	rancor-de-serylda	Serylda'nın Garezi	150	Saldırı Gücü=142	Yetenek hızı=15	Zırh delme %=35
+I	redencao	Kefaret	100	Yetenek Gücü=55	Yetenek hızı=15	İyileştirme ve kalkan gücü %=10	Taban mana yenilenmesi %=100
+I	regenerador-de-pedra-lunar	Dinçleştirici Aytaşı	100	Yetenek Gücü=46	Can=368	Yetenek hızı=20	Taban mana yenilenmesi %=125
+I	resplendor-vazio	Donuk Işıltı	20	Can=443	Büyü direnci=40	Yetenek hızı=10	Taban can yenilenmesi %=100
+I	ritual-da-ruina	Yıkım Ayini	100	Yetenek Gücü=156	Kritik vuruş ihtimali %=25	Yetenek hızı=20
+I	rookern-lamurico	Kutluyas Rukern	100	Can=735	Büyü direnci=80	Taban can yenilenmesi %=100
+I	ruptor-divino	İlahsindiren	150	Saldırı Gücü=142	Can=902	Yetenek hızı=20
+I	sedenta-por-sangue	Kanasusamış	150	Saldırı Gücü=206	Can çalma %=15
+I	semblante-espiritual	Ruh Gömleği	20	Can=443	Büyü direnci=50	Yetenek hızı=10	Taban can yenilenmesi %=100
+I	serrespada-quimiopunk	Zaun Zincirkılıcı	20	Saldırı Gücü=50	Can=499	Yetenek hızı=15
+I	sinal-de-sterak	Sterak'ın Güvencesi	100	Can=735	Sıvışma %=20
+I	sombras-gemeas	İkiz Gölge	20	Yetenek Gücü=105	Yetenek hızı=20	Hareket hızı %=7
+I	sufocamento-igneo	Ölümateşi Pençesi	150	Yetenek Gücü=309	Yetenek hızı=10
+I	terminus	Son Durak	150	Saldırı Gücü=77	Saldırı hızı %=35
+I	tocha-de-chamas-negras	Siyahateş Meşalesi	100	Yetenek Gücü=147	Mana=600	Yetenek hızı=20
+I	tormento-de-liandry	Liandry'nin Eziyeti	150	Yetenek Gücü=193	Can=902
+I	turibulo-ardente	Kızgın Buhurdanlık	20	Yetenek Gücü=50	Hareket hızı %=4	İyileştirme ve kalkan gücü %=10	Taban mana yenilenmesi %=125
+I	veu-da-banshee	Banshee'nin Duvağı	100	Yetenek Gücü=193	Büyü direnci=40
+I	virtude-radiante	Erdem Işığı	150	Can=1031	Zırh=35	Büyü direnci=35	İyileştirme ve kalkan gücü %=12
+I	zefiro	Meltem	20	Saldırı hızı %=50	Yetenek hızı=30	Hareket hızı %=10	Sıvışma %=20
+I	aljava-vespertina	Doruk Sadağı	1	Saldırı Gücü=15	Kritik vuruş ihtimali %=20
+I	alternador-hextec	Hextech Alternatörü	1	Yetenek Gücü=45
+I	arco-recurvo	Nişancı Yayı	1	Saldırı hızı %=15
+I	armaguarda-da-cacadora	Maceracının Pazubendi	100	Yetenek Gücü=74	Zırh=25
+I	bandana-de-mercurio	Cıvalı Kuşak	100	Büyü direnci=30
+I	barreira-verdejante	Yeşil Bariyer	100	Yetenek Gücü=74	Büyü direnci=25
+I	bastao-desnecessariamente-grande	Aşırı Büyük Sopa	100	Yetenek Gücü=119
+I	bracadeira-cristalina	Kristal Kolluk	1	Can=200	Taban can yenilenmesi %=100
+I	brasa-de-bami	Bami'nin Alevi	1	Can=150	Yetenek hızı=5
+I	broquel-glacial	Buzul Kalkan	1	Mana=300	Zırh=25	Yetenek hızı=10
+I	brutalizador	Hırpalayan	1	Saldırı Gücü=25	Yetenek hızı=10	Zırh deşme=5
+I	bussola-runica	Rün Pusulası	1	Can=60	Taban can yenilenmesi %=75	Taban mana yenilenmesi %=50
+I	capa-negatron	Negatron Pelerini	1	Büyü direnci=45
+I	capitulo-perdido	Kayıp Cilt	1	Yetenek Gücü=40	Mana=300	Yetenek hızı=10	Mana her 5 sn.=25
+I	capuz-do-espectro	Hayalet Pelerini	100	Can=368	Büyü direnci=35	Taban can yenilenmesi %=100
+I	carapaca-do-vigia	Başgardiyanın Zırhı	1	Zırh=40
+I	catalisador-das-eras	Antik Dönüştürücü	100	Can=551	Mana=375
+I	cetro-vampirico	Vampirî Asa	1	Saldırı Gücü=15	Can çalma %=7
+I	chamado-do-carrasco	Celladın Çağrısı	1	Saldırı Gücü=15
+I	chicote-ferrifarpo	Demirdiş Kırbacı	1	Saldırı Gücü=30
+I	cintilacao-eterea	Ruh Yeli	1	Yetenek Gücü=30	Hareket hızı %=4
+I	cinto-do-gigante	Dev Kemeri	1	Can=350
+I	cinzas-do-destino	Feleğin Külleri	1	Yetenek Gücü=30
+I	codex-demoniaco	Şeytani Külliyat	1	Yetenek Gücü=25	Yetenek hızı=10
+I	colete-espinhoso	Dikenli Yelek	1	Zırh=30
+I	cota-de-malha	Zincir Yelek	1	Zırh=40
+I	couraca-lunar-alada	Kanatlı Ayzırhı	1	Can=200	Hareket hızı %=4
+I	egide-da-legiao	Ordu Kalkanı	1	Zırh=25	Büyü direnci=25	Yetenek hızı=10
+I	espelho-de-bandopolis	Bandle Camı Ayna	1	Yetenek Gücü=20	Yetenek hızı=10	Taban mana yenilenmesi %=100
+I	estilhaco-de-kircheis	Kircheis Parçacığı	1	Saldırı Gücü=15
+I	estilingue-do-patrulheiro	İzci Sapanı	1	Saldırı hızı %=20
+I	faca-da-furia	Hiddetbıçağı	100	Saldırı hızı %=25
+I	fago	Ağırkan	1	Saldırı Gücü=15	Can=200
+I	fulgor	Pırıltı	1	Yetenek hızı=10
+I	gema-ardente	Alazcevher	1	Can=200	Yetenek hızı=10
+I	hexdrinker	Sihiriçen	100	Saldırı Gücü=46	Büyü direnci=25
+I	idolo-proibido	Yasak İdol	1	İyileştirme ve kalkan gücü %=8	Taban mana yenilenmesi %=50
+I	joia-da-ruina	Felaket Mücevheri	100	Yetenek Gücü=46	Büyü nüfuzu %=13
+I	machado-termestre	Ocakbağlı Baltası	1	Saldırı Gücü=20	Saldırı hızı %=20
+I	martelo-de-guerra-de-caulfield	Caulfield'ın Savaş Çekici	1	Saldırı Gücü=20	Yetenek hızı=10
+I	mascara-assustadora	Lanetli Maske	100	Yetenek Gücü=55	Can=368
+I	olhar-sanguessuga	Sömüren Bakış	1	Yetenek Gücü=20	Can=250	Her şeyden can çalma %=5
+I	orbe-do-oblivio	Bilinmezlik Küresi	1	Yetenek Gücü=25
+I	punhal-serrilhado	Dişli Kama	1	Saldırı Gücü=20	Zırh deşme=10
+I	retriz	Kuyruk Tüyü	1	Saldırı Gücü=15	Hareket hızı %=4
+I	salva-vidas	Can Simidi	1	Saldırı Gücü=25	Hareket hızı %=4	Zırh deşme=5
+I	sigilo-de-aco	Çelik Mühür	1	Saldırı Gücü=15	Zırh=30
+I	tiamat	Tiamat	1	Saldırı Gücü=25
+I	tiara-sussurrante	Fısıldayan Taç	100	Can=368	Mana=300	İyileştirme ve kalkan gücü %=8	Taban mana yenilenmesi %=75
+I	tunelizador	Tünelci	1	Saldırı Gücü=15	Can=250
+I	ultimo-sussurro	Son Fısıltı	1	Saldırı Gücü=20	Zırh delme %=18
+I	zelo	Coşku	1	Saldırı hızı %=15	Kritik vuruş ihtimali %=15	Hareket hızı %=4
+I	abatedora	Tırpan	1	Saldırı Gücü=7
+I	adaga	Hançer	1	Saldırı hızı %=10
+I	amuleto-da-fada	Peri Tılsımı	1	Mana her 5 sn.=12.5
+I	anel-de-doran	Doran'ın Yüzüğü	1	Yetenek Gücü=18	Can=90
+I	arco-de-doran	Doran'ın Yayı	1	Saldırı Gücü=7	Saldırı hızı %=15
+I	botas	Çizme	1	Hareket hızı=25
+I	capa-da-agilidade	Çeviklik Pelerini	1	Kritik vuruş ihtimali %=15
+I	couraca-de-pano	Dokuma Zırh	1	Zırh=15
+I	cristal-de-rubi	Yakut Kristal	1	Can=150
+I	cristal-de-safira	Safir Kristal	1	Mana=300
+I	elmo-de-doran	Doran'ın Miğferi	1	Can=150	Zırh=8	Büyü direnci=8
+I	escudo-de-doran	Doran'ın Kalkanı	1	Can=110
+I	espada-g-p-c	TEK Kılıcı	1	Saldırı Gücü=40
+I	espada-longa	Uzun Kılıç	1	Saldırı Gücü=10
+I	lacre-sombrio	Kara Mühür	1	Yetenek Gücü=15	Can=50
+I	lagrima-da-deusa	Tanrıça'nın Gözyaşı	1	Mana=240	Mana her 5 sn.=25
+I	lamina-de-doran	Doran'ın Kılıcı	1	Saldırı Gücü=10	Can=80
+I	luvas-da-pancadaria	Dövüşçü Eldiveni	1	Kritik vuruş ihtimali %=10
+I	manto-anula-magia	Büyüsavar Pelerin	1	Büyü direnci=20
+I	particula-brilhante	Işık Partikülü	1	Yetenek hızı=5
+I	perola-do-rejuvenescimento	Yenilenme Boncuğu	1	Can her 5 sn.=7
+I	picareta	Kazma	1	Saldırı Gücü=25
+I	tomo-amplificador	Kuvvet Kitabı	1	Yetenek Gücü=20
+I	varinha-explosiva	İnfilak Değneği	1	Yetenek Gücü=45
+I	almas-sincronizadas	Senkronize Ruhlar	150	Can=902	Hareket hızı=45
+I	botas-da-mobilidade	Seyyah Çizmesi	1	Can=250	Hareket hızı=25
+I	botas-da-rapidez	Atiklik Çizmeleri	1	Can=250	Hareket hızı=55
+I	botas-galvanizadas-de-aco	Çelik Kaplamalı Çizme	1	Zırh=25	Hareket hızı=45
+I	botas-ionianas-da-lucidez	Ionia Çizmeleri	1	Yetenek hızı=10	Hareket hızı=45
+I	caminho-imortal	Ebedi Yol	150	Hareket hızı=45	Her şeyden can çalma %=4
+I	esmagadores-acorrentados	Zincirli Eziciler	150	Büyü direnci=25	Hareket hızı=45	Sıvışma %=30
+I	grevas-do-berserker	Savaşçı Çizmeleri	1	Saldırı hızı %=30	Hareket hızı=45
+I	grevas-vorazes	Açgözlü Çizmeleri	1	Hareket hızı=45	Her şeyden can çalma %=4
+I	lucidez-escarlate	Kızıl Ionia Çizmeleri	150	Yetenek hızı=20	Hareket hızı=45
+I	marcha-celere	Tezyürüyüş Çizmeleri	150	Can=902	Hareket hızı=65
+I	mobilizacao-blindada	Zırhlı Atılım	150	Zırh=35	Hareket hızı=45
+I	passos-de-mercurio	Merkür'ün Adımları	1	Büyü direnci=20	Hareket hızı=45	Sıvışma %=30
+I	sapatos-do-feiticeiro	Sihirbaz Pabuçları	1	Hareket hızı=45	Büyü nüfuzu=12
+I	sapatos-enfeiticados	Sahir Pabuçları	150	Hareket hızı=45	Büyü nüfuzu=20	Büyü nüfuzu %=8
+I	solas-simbioticas	Simbiyotik Pabuçlar	1	Can=250	Hareket hızı=40

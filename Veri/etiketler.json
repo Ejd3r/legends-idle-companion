@@ -1,0 +1,9135 @@
+{
+ "dugumler": {
+  "ahri/root": {
+   "ad": "Işık dikişi",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "ahri/x1": {
+   "ad": "Kuyruklarda Ay Işığı",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "ahri/x2": {
+   "ad": "Cilalı Küre",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "ahri/x3": {
+   "ad": "Kehribar Bakış",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "ahri/x4": {
+   "ad": "Vastaya Adımı",
+   "etiket": [
+    "ah",
+    "ms"
+   ]
+  },
+  "ahri/x5": {
+   "ad": "İki Ay",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "ahri/x6": {
+   "ad": "Dolanmış Kalp",
+   "etiket": [
+    "all"
+   ]
+  },
+  "ahri/x7": {
+   "ad": "Gümüş Yankı",
+   "etiket": [
+    "spell",
+    "itemfx",
+    "ah"
+   ]
+  },
+  "ahri/x8": {
+   "ad": "Yeni Ay",
+   "etiket": [
+    "cc",
+    "ah",
+    "all"
+   ]
+  },
+  "ahri/x9": {
+   "ad": "Dolunay",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "ahri/x10": {
+   "ad": "Küçülen Ay",
+   "etiket": [
+    "itemfx",
+    "kill",
+    "ah",
+    "all"
+   ]
+  },
+  "ahri/x11": {
+   "ad": "Bulaşıcı Tutku",
+   "etiket": [
+    "ap",
+    "spell",
+    "cc",
+    "aoe"
+   ]
+  },
+  "ahri/x12": {
+   "ad": "Yırtık Peçe",
+   "etiket": [
+    "shred"
+   ]
+  },
+  "ahri/x13": {
+   "ad": "Öpücükten Sonra",
+   "etiket": []
+  },
+  "ahri/x14": {
+   "ad": "Yükselen Gelgit",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "ahri/x15": {
+   "ad": "Dokuz Uç",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "ahri/x16": {
+   "ad": "Ay makarası",
+   "etiket": []
+  },
+  "ahri/x17": {
+   "ad": "Dokuzuncu Kuyruk",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "ahri/y1": {
+   "ad": "Ay Işığı Pençeleri",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk"
+   ]
+  },
+  "ahri/y2": {
+   "ad": "Tez Patiler",
+   "etiket": [
+    "as"
+   ]
+  },
+  "ahri/y3": {
+   "ad": "Evcil Alev",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "ahri/y4": {
+   "ad": "Dans Eden Kor",
+   "etiket": [
+    "ap",
+    "as"
+   ]
+  },
+  "ahri/y5": {
+   "ad": "Dişli Alevler",
+   "etiket": [
+    "ap",
+    "ad",
+    "onhit"
+   ]
+  },
+  "ahri/y6": {
+   "ad": "Kıpır Kıpır Kuyruk",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "ahri/y7": {
+   "ad": "Yara Kokusu",
+   "etiket": [
+    "atk",
+    "onhit",
+    "cc"
+   ]
+  },
+  "ahri/y8": {
+   "ad": "Ürkek Tilki",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "ahri/y9": {
+   "ad": "Şenlikçi Tilki",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "ahri/y10": {
+   "ad": "Düzenbaz Tilki",
+   "etiket": [
+    "atk",
+    "itemfx"
+   ]
+  },
+  "ahri/y11": {
+   "ad": "Yanan Üç Kuyruk",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "aoe"
+   ]
+  },
+  "ahri/y12": {
+   "ad": "Dokuz Ölçü",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "ahri/y13": {
+   "ad": "Dişlerdeki Kor",
+   "etiket": [
+    "ap",
+    "ad",
+    "itemfx"
+   ]
+  },
+  "ahri/y14": {
+   "ad": "Ateşli Dans",
+   "etiket": [
+    "ap",
+    "ad",
+    "as",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "ahri/y15": {
+   "ad": "Uyumayan Ateş",
+   "etiket": [
+    "ap",
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "ahri/y16": {
+   "ad": "Dokuz Gezgin Ateş",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "aoe"
+   ]
+  },
+  "ahri/y17": {
+   "ad": "Büyülenmiş Av",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit",
+    "ah",
+    "all"
+   ]
+  },
+  "ahri/z1": {
+   "ad": "Ödünç Beden",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "ahri/z2": {
+   "ad": "Çalınmış Nefes",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "ahri/z3": {
+   "ad": "Bir Yudum Öz",
+   "etiket": [
+    "hp",
+    "heal",
+    "kill",
+    "aoe"
+   ]
+  },
+  "ahri/z4": {
+   "ad": "Adak",
+   "etiket": [
+    "ah",
+    "mana"
+   ]
+  },
+  "ahri/z5": {
+   "ad": "Dökülen Öz",
+   "etiket": [
+    "ap",
+    "hp",
+    "heal",
+    "aoe"
+   ]
+  },
+  "ahri/z6": {
+   "ad": "Susamış Öpücük",
+   "etiket": [
+    "hp",
+    "heal"
+   ]
+  },
+  "ahri/z7": {
+   "ad": "Atalardan Post",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr"
+   ]
+  },
+  "ahri/z8": {
+   "ad": "Sürü Açlığı",
+   "etiket": [
+    "hp",
+    "kill",
+    "aoe",
+    "ms"
+   ]
+  },
+  "ahri/z9": {
+   "ad": "Sabırlı Açlık",
+   "etiket": [
+    "spell",
+    "hp"
+   ]
+  },
+  "ahri/z10": {
+   "ad": "Ürkek Açlık",
+   "etiket": [
+    "hp",
+    "shield",
+    "dr",
+    "aoe"
+   ]
+  },
+  "ahri/z11": {
+   "ad": "Emen Ateş",
+   "etiket": [
+    "hp",
+    "heal"
+   ]
+  },
+  "ahri/z12": {
+   "ad": "Tokluk",
+   "etiket": [
+    "heal",
+    "all"
+   ]
+  },
+  "ahri/z13": {
+   "ad": "Çalınmış Anılar",
+   "etiket": [
+    "hp",
+    "kill"
+   ]
+  },
+  "ahri/z14": {
+   "ad": "Ruhlar Kervanı",
+   "etiket": [
+    "ap",
+    "hp",
+    "heal",
+    "aoe"
+   ]
+  },
+  "ahri/z15": {
+   "ad": "Ruhlar Bahçesi",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "ahri/z16": {
+   "ad": "Geç gelen bahar",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "ahri/z17": {
+   "ad": "Ruh Çarkı",
+   "etiket": [
+    "hp",
+    "heal",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/root": {
+   "ad": "Gök tozu",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "aurelion-sol/x1": {
+   "ad": "Yeni Doğan Yıldız",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "aurelion-sol/x2": {
+   "ad": "Karşılıklı Çekim",
+   "etiket": [
+    "all"
+   ]
+  },
+  "aurelion-sol/x3": {
+   "ad": "Gök Körüğü",
+   "etiket": [
+    "ah",
+    "mana"
+   ]
+  },
+  "aurelion-sol/x4": {
+   "ad": "Gevşek Dönüş",
+   "etiket": [
+    "ah",
+    "ms"
+   ]
+  },
+  "aurelion-sol/x5": {
+   "ad": "Dördüncü Yıldız",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/x6": {
+   "ad": "Yakıcı Genişleme",
+   "etiket": [
+    "spell",
+    "aoe",
+    "all"
+   ]
+  },
+  "aurelion-sol/x7": {
+   "ad": "Büyülü Yıldızlar",
+   "etiket": [
+    "spell",
+    "itemfx",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/x8": {
+   "ad": "Avcı Burcu",
+   "etiket": [
+    "boss",
+    "all"
+   ]
+  },
+  "aurelion-sol/x9": {
+   "ad": "Nehir Burcu",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/x10": {
+   "ad": "Ejder Burcu",
+   "etiket": [
+    "dr",
+    "cc",
+    "aoe",
+    "all"
+   ]
+  },
+  "aurelion-sol/x11": {
+   "ad": "Ters Yörünge",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/x12": {
+   "ad": "Yoğun Yıldız",
+   "etiket": [
+    "itemfx",
+    "burn",
+    "aoe",
+    "shred"
+   ]
+  },
+  "aurelion-sol/x13": {
+   "ad": "Yıldız Beşiği",
+   "etiket": [
+    "ap",
+    "kill"
+   ]
+  },
+  "aurelion-sol/x14": {
+   "ad": "Hizalanma",
+   "etiket": [
+    "ap",
+    "spell"
+   ]
+  },
+  "aurelion-sol/x15": {
+   "ad": "Satürn Halkası",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "aurelion-sol/x16": {
+   "ad": "Kayıp yörünge",
+   "etiket": []
+  },
+  "aurelion-sol/x17": {
+   "ad": "Düşen Gökyüzü",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y1": {
+   "ad": "Kritik Kütle",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "aurelion-sol/y2": {
+   "ad": "Gök Cismi",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "aurelion-sol/y3": {
+   "ad": "Yıldızın Ağırlığı",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "aurelion-sol/y4": {
+   "ad": "Kurşun Pullar",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr"
+   ]
+  },
+  "aurelion-sol/y5": {
+   "ad": "Kütle Çekim Kuyusu",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y6": {
+   "ad": "Ağır Gelgit",
+   "etiket": [
+    "cc",
+    "aoe",
+    "all"
+   ]
+  },
+  "aurelion-sol/y7": {
+   "ad": "İçteki Ocak",
+   "etiket": [
+    "itemfx",
+    "hp",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y8": {
+   "ad": "Alçak Yörünge",
+   "etiket": [
+    "ms",
+    "all"
+   ]
+  },
+  "aurelion-sol/y9": {
+   "ad": "Soğuk Yörünge",
+   "etiket": [
+    "itemfx",
+    "cc",
+    "ah",
+    "all"
+   ]
+  },
+  "aurelion-sol/y10": {
+   "ad": "Aç Yörünge",
+   "etiket": [
+    "hp",
+    "kill",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y11": {
+   "ad": "Yığılma Diski",
+   "etiket": [
+    "spell",
+    "hp",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y12": {
+   "ad": "Nötron Kabuğu",
+   "etiket": [
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y13": {
+   "ad": "Yutulan Işık",
+   "etiket": [
+    "hp",
+    "heal",
+    "kill",
+    "all"
+   ]
+  },
+  "aurelion-sol/y14": {
+   "ad": "Çöküş",
+   "etiket": [
+    "spell",
+    "hp",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/y15": {
+   "ad": "Süpernova",
+   "etiket": []
+  },
+  "aurelion-sol/y16": {
+   "ad": "Fosil ışıma",
+   "etiket": []
+  },
+  "aurelion-sol/y17": {
+   "ad": "Kara Delik",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/z1": {
+   "ad": "İlk Avuç",
+   "etiket": [
+    "ap",
+    "kill"
+   ]
+  },
+  "aurelion-sol/z2": {
+   "ad": "Işık Haznesi",
+   "etiket": [
+    "ap",
+    "mana"
+   ]
+  },
+  "aurelion-sol/z3": {
+   "ad": "Tersine Dilek",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "aurelion-sol/z4": {
+   "ad": "Kuyruklu Yıldız İzi",
+   "etiket": [
+    "ah",
+    "ms"
+   ]
+  },
+  "aurelion-sol/z5": {
+   "ad": "Işığın Nefesi",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/z6": {
+   "ad": "Gök Hasadı",
+   "etiket": [
+    "kill",
+    "mana"
+   ]
+  },
+  "aurelion-sol/z7": {
+   "ad": "Sonsuzluk Kütüphanesi",
+   "etiket": [
+    "pen",
+    "kill",
+    "ah"
+   ]
+  },
+  "aurelion-sol/z8": {
+   "ad": "Sabırlı Gök",
+   "etiket": [
+    "kill",
+    "all"
+   ]
+  },
+  "aurelion-sol/z9": {
+   "ad": "Obur Gök",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "ms"
+   ]
+  },
+  "aurelion-sol/z10": {
+   "ad": "Acımasız Gök",
+   "etiket": [
+    "all"
+   ]
+  },
+  "aurelion-sol/z11": {
+   "ad": "Sipariş Üzerine Yıldız",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/z12": {
+   "ad": "Mana Gelgitleri",
+   "etiket": [
+    "ah",
+    "mana",
+    "skill"
+   ]
+  },
+  "aurelion-sol/z13": {
+   "ad": "Göklerin Kâtibi",
+   "etiket": [
+    "spell",
+    "itemfx",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "aurelion-sol/z14": {
+   "ad": "Gökler İniyor",
+   "etiket": [
+    "ap",
+    "cc",
+    "kill",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/z15": {
+   "ad": "Genişleyen Evren",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "all"
+   ]
+  },
+  "aurelion-sol/z16": {
+   "ad": "Bütün Bir Takımyıldız",
+   "etiket": [
+    "ap",
+    "spell",
+    "kill",
+    "aoe"
+   ]
+  },
+  "aurelion-sol/z17": {
+   "ad": "Yıldız Demirhanesi",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "braum/root": {
+   "ad": "Buzdan yürek",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "braum/x1": {
+   "ad": "El Sıkışma",
+   "etiket": [
+    "as"
+   ]
+  },
+  "braum/x2": {
+   "ad": "Nasırlı Eklemler",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "braum/x3": {
+   "ad": "Derin Isırık",
+   "etiket": [
+    "onhit",
+    "skill"
+   ]
+  },
+  "braum/x4": {
+   "ad": "Bir, İki, Üç",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "braum/x5": {
+   "ad": "Çifte Isırık",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "braum/x6": {
+   "ad": "Buza İnen Çekiç",
+   "etiket": [
+    "atk",
+    "cc"
+   ]
+  },
+  "braum/x7": {
+   "ad": "Cam Çene",
+   "etiket": [
+    "atk",
+    "cc",
+    "all"
+   ]
+  },
+  "braum/x8": {
+   "ad": "Boksör Braum",
+   "etiket": [
+    "as",
+    "atk",
+    "cc",
+    "all"
+   ]
+  },
+  "braum/x9": {
+   "ad": "Oduncu Braum",
+   "etiket": [
+    "ad",
+    "atk",
+    "itemfx",
+    "aoe"
+   ]
+  },
+  "braum/x10": {
+   "ad": "Çoban Braum",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "shield"
+   ]
+  },
+  "braum/x11": {
+   "ad": "Yer de Dayak Yer",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "braum/x12": {
+   "ad": "Bıyıktaki Kıvılcım",
+   "etiket": [
+    "onhit",
+    "itemfx",
+    "aoe",
+    "ah"
+   ]
+  },
+  "braum/x13": {
+   "ad": "Odun Kırma Ritmi",
+   "etiket": [
+    "as",
+    "atk",
+    "cc",
+    "kill",
+    "ms"
+   ]
+  },
+  "braum/x14": {
+   "ad": "Yumrukla Yarık",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "ah"
+   ]
+  },
+  "braum/x15": {
+   "ad": "Kırılan Kış",
+   "etiket": []
+  },
+  "braum/x16": {
+   "ad": "Beşinci Darbe",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "braum/x17": {
+   "ad": "Tipi Yumrukları",
+   "etiket": [
+    "ad",
+    "as",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "braum/y1": {
+   "ad": "Meşe Kapı",
+   "etiket": [
+    "ad",
+    "armor"
+   ]
+  },
+  "braum/y2": {
+   "ad": "Keçi Sütü",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "braum/y3": {
+   "ad": "Perçinler Dışarı",
+   "etiket": [
+    "hp",
+    "armor"
+   ]
+  },
+  "braum/y4": {
+   "ad": "Braum'un Arkasında",
+   "etiket": [
+    "dr",
+    "ah"
+   ]
+  },
+  "braum/y5": {
+   "ad": "Kapı Çarpması",
+   "etiket": [
+    "hp",
+    "armor",
+    "cc",
+    "aoe"
+   ]
+  },
+  "braum/y6": {
+   "ad": "Kalkandaki Ateş",
+   "etiket": [
+    "onhit",
+    "itemfx",
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "braum/y7": {
+   "ad": "Ayı Omzu",
+   "etiket": [
+    "ad",
+    "hp",
+    "armor"
+   ]
+  },
+  "braum/y8": {
+   "ad": "Kilitli Kapı",
+   "etiket": [
+    "hp",
+    "shield",
+    "dr",
+    "all"
+   ]
+  },
+  "braum/y9": {
+   "ad": "Döner Kapı",
+   "etiket": [
+    "atk",
+    "hp",
+    "armor",
+    "aoe",
+    "ah"
+   ]
+  },
+  "braum/y10": {
+   "ad": "Koçbaşı Kapı",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "armor",
+    "boss",
+    "all",
+    "skill"
+   ]
+  },
+  "braum/y11": {
+   "ad": "Kimse Geçemez",
+   "etiket": [
+    "atk",
+    "hp",
+    "armor"
+   ]
+  },
+  "braum/y12": {
+   "ad": "Kalkanın Yankısı",
+   "etiket": [
+    "armor",
+    "shield",
+    "aoe"
+   ]
+  },
+  "braum/y13": {
+   "ad": "Sıcak Menteşe",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "braum/y14": {
+   "ad": "Kapı Devriliyor",
+   "etiket": [
+    "hp",
+    "armor",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "braum/y15": {
+   "ad": "Çığ",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "braum/y16": {
+   "ad": "Son sığınak",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "braum/y17": {
+   "ad": "Dağın Yüreği",
+   "etiket": [
+    "hp",
+    "armor",
+    "shield",
+    "aoe"
+   ]
+  },
+  "braum/z1": {
+   "ad": "Buzdoğan Kanı",
+   "etiket": [
+    "ap",
+    "mana"
+   ]
+  },
+  "braum/z2": {
+   "ad": "Buz Dişi",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "braum/z3": {
+   "ad": "Kar Nefesi",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "braum/z4": {
+   "ad": "Kürk Manto",
+   "etiket": [
+    "ap",
+    "armor"
+   ]
+  },
+  "braum/z5": {
+   "ad": "Kar Topu",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe"
+   ]
+  },
+  "braum/z6": {
+   "ad": "Isıran Soğuk",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "braum/z7": {
+   "ad": "Göle Basış",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe"
+   ]
+  },
+  "braum/z8": {
+   "ad": "Kırağı Masalı",
+   "etiket": [
+    "cc",
+    "all"
+   ]
+  },
+  "braum/z9": {
+   "ad": "Trol Masalı",
+   "etiket": [
+    "ap",
+    "burn"
+   ]
+  },
+  "braum/z10": {
+   "ad": "Kızak Masalı",
+   "etiket": [
+    "ap",
+    "as",
+    "atk"
+   ]
+  },
+  "braum/z11": {
+   "ad": "Buz Kapı",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe"
+   ]
+  },
+  "braum/z12": {
+   "ad": "Göğüsteki Kıymık",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "braum/z13": {
+   "ad": "Kuzey Ayı",
+   "etiket": [
+    "itemfx",
+    "shred"
+   ]
+  },
+  "braum/z14": {
+   "ad": "Dipsiz Yarık",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "braum/z15": {
+   "ad": "Kutup kıymığı",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "braum/z16": {
+   "ad": "Poro Yağmuru",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe"
+   ]
+  },
+  "braum/z17": {
+   "ad": "Buz Çağı",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe",
+    "ah"
+   ]
+  },
+  "darius/root": {
+   "ad": "Kızgın demir",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "darius/x1": {
+   "ad": "Basilich'in Oğlu",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "darius/x2": {
+   "ad": "Dikişsiz Yara",
+   "etiket": [
+    "itemfx",
+    "burn"
+   ]
+  },
+  "darius/x3": {
+   "ad": "Kirişe Darbe",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "darius/x4": {
+   "ad": "Demir Kokusu",
+   "etiket": [
+    "burn",
+    "all"
+   ]
+  },
+  "darius/x5": {
+   "ad": "Kemiğe Kadar Kesik",
+   "etiket": [
+    "ad",
+    "burn",
+    "kill",
+    "aoe"
+   ]
+  },
+  "darius/x6": {
+   "ad": "Celladın Adımı",
+   "etiket": [
+    "as",
+    "kill",
+    "ms"
+   ]
+  },
+  "darius/x7": {
+   "ad": "Yarılmış Miğfer",
+   "etiket": [
+    "burn",
+    "shred"
+   ]
+  },
+  "darius/x8": {
+   "ad": "Alenî Hüküm",
+   "etiket": [
+    "ad",
+    "burn",
+    "kill",
+    "aoe"
+   ]
+  },
+  "darius/x9": {
+   "ad": "Çabuk Hüküm",
+   "etiket": [
+    "all"
+   ]
+  },
+  "darius/x10": {
+   "ad": "Uzatılan Hüküm",
+   "etiket": [
+    "atk",
+    "onhit",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "darius/x11": {
+   "ad": "Çift Elli Balta",
+   "etiket": [
+    "ad",
+    "onhit",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "darius/x12": {
+   "ad": "Gözü Kanlı",
+   "etiket": [
+    "ad",
+    "burn"
+   ]
+  },
+  "darius/x13": {
+   "ad": "Görülecek Hesap",
+   "etiket": [
+    "kill",
+    "ah",
+    "skill"
+   ]
+  },
+  "darius/x14": {
+   "ad": "Beşinci Yara",
+   "etiket": [
+    "ad",
+    "atk",
+    "aoe"
+   ]
+  },
+  "darius/x15": {
+   "ad": "İnfaz Meydanı",
+   "etiket": []
+  },
+  "darius/x16": {
+   "ad": "Karar",
+   "etiket": [
+    "aoe",
+    "ah"
+   ]
+  },
+  "darius/x17": {
+   "ad": "Trifarya Lejyonu",
+   "etiket": [
+    "ad",
+    "onhit",
+    "burn",
+    "aoe"
+   ]
+  },
+  "darius/y1": {
+   "ad": "Kuşatma Plakası",
+   "etiket": [
+    "ad",
+    "armor"
+   ]
+  },
+  "darius/y2": {
+   "ad": "Ejderan Derisi",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "darius/y3": {
+   "ad": "Yalnız Kenar Sayılır",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "darius/y4": {
+   "ad": "Zafer Yudumu",
+   "etiket": [
+    "heal",
+    "vamp"
+   ]
+  },
+  "darius/y5": {
+   "ad": "Tam Tur",
+   "etiket": [
+    "ad",
+    "armor",
+    "aoe"
+   ]
+  },
+  "darius/y6": {
+   "ad": "Demir Kan İçer",
+   "etiket": [
+    "armor",
+    "heal",
+    "aoe"
+   ]
+  },
+  "darius/y7": {
+   "ad": "Zincirin Halkaları",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "darius/y8": {
+   "ad": "Kapanan Kuşatma",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "darius/y9": {
+   "ad": "Aç Kuşatma",
+   "etiket": [
+    "atk",
+    "hp",
+    "heal",
+    "vamp"
+   ]
+  },
+  "darius/y10": {
+   "ad": "Plakalı Kuşatma",
+   "etiket": [
+    "armor",
+    "dr",
+    "aoe"
+   ]
+  },
+  "darius/y11": {
+   "ad": "Göğse Çizme",
+   "etiket": [
+    "hp",
+    "armor",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "darius/y12": {
+   "ad": "Pıhtılaşmış Kan",
+   "etiket": [
+    "ad",
+    "hp",
+    "heal",
+    "shield"
+   ]
+  },
+  "darius/y13": {
+   "ad": "Geri Adım Yok",
+   "etiket": [
+    "aoe",
+    "ah",
+    "shred"
+   ]
+  },
+  "darius/y14": {
+   "ad": "Kan Haracı",
+   "etiket": [
+    "onhit",
+    "hp",
+    "armor"
+   ]
+  },
+  "darius/y15": {
+   "ad": "Noxus Kuşatması",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "darius/y16": {
+   "ad": "Kan yemini",
+   "etiket": [
+    "hp",
+    "cc"
+   ]
+  },
+  "darius/y17": {
+   "ad": "Ölümsüz Hisar",
+   "etiket": [
+    "hp",
+    "armor",
+    "shield",
+    "aoe"
+   ]
+  },
+  "darius/z1": {
+   "ad": "Yakut Damarlar",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "darius/z2": {
+   "ad": "Sırılsıklam Büyü Kitabı",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "darius/z3": {
+   "ad": "Büyülü Ağız",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "darius/z4": {
+   "ad": "Başlangıç İçin Bir Damla",
+   "etiket": [
+    "all"
+   ]
+  },
+  "darius/z5": {
+   "ad": "Kaynayan Kan",
+   "etiket": [
+    "ap",
+    "spell",
+    "burn"
+   ]
+  },
+  "darius/z6": {
+   "ad": "Kara Gül'ün Dikeni",
+   "etiket": [
+    "burn",
+    "all"
+   ]
+  },
+  "darius/z7": {
+   "ad": "Ağır Ağır Kaynama",
+   "etiket": [
+    "itemfx",
+    "burn"
+   ]
+  },
+  "darius/z8": {
+   "ad": "Kadeh Ayini",
+   "etiket": [
+    "ap",
+    "heal",
+    "burn"
+   ]
+  },
+  "darius/z9": {
+   "ad": "Ateş Ayini",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe"
+   ]
+  },
+  "darius/z10": {
+   "ad": "Bıçak Ayini",
+   "etiket": [
+    "ap",
+    "atk",
+    "spell",
+    "hp"
+   ]
+  },
+  "darius/z11": {
+   "ad": "Kan Çeken El",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe",
+    "ah"
+   ]
+  },
+  "darius/z12": {
+   "ad": "Damar Hasadı",
+   "etiket": [
+    "hp",
+    "heal",
+    "burn",
+    "kill"
+   ]
+  },
+  "darius/z13": {
+   "ad": "Ödünç Beden",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "darius/z14": {
+   "ad": "Al Giyotin",
+   "etiket": [
+    "ap",
+    "onhit",
+    "spell",
+    "burn",
+    "aoe",
+    "ah"
+   ]
+  },
+  "darius/z15": {
+   "ad": "Kızıl Yağmur",
+   "etiket": [
+    "ap",
+    "hp",
+    "aoe"
+   ]
+  },
+  "darius/z16": {
+   "ad": "Bıçaktaki Yürek",
+   "etiket": [
+    "ap",
+    "hp",
+    "heal",
+    "aoe"
+   ]
+  },
+  "darius/z17": {
+   "ad": "Solgun Hanım'ın Anlaşması",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn",
+    "aoe"
+   ]
+  },
+  "draven/root": {
+   "ad": "Alkış yağmuru",
+   "etiket": [
+    "atk"
+   ]
+  },
+  "draven/x1": {
+   "ad": "Nasırlı Yumruk",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "draven/x2": {
+   "ad": "Hokkabaz Bileği",
+   "etiket": [
+    "as"
+   ]
+  },
+  "draven/x3": {
+   "ad": "Dönen Ağız",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "draven/x4": {
+   "ad": "Kumdaki Kan",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "draven/x5": {
+   "ad": "Seken Balta",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "draven/x6": {
+   "ad": "Kusursuz Bıyık",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "draven/x7": {
+   "ad": "Ritminde Yakala",
+   "etiket": [
+    "as",
+    "ms"
+   ]
+  },
+  "draven/x8": {
+   "ad": "Solo Gösteri",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "draven/x9": {
+   "ad": "Seyirci Gösterisi",
+   "etiket": [
+    "ad",
+    "crit",
+    "aoe"
+   ]
+  },
+  "draven/x10": {
+   "ad": "Ağsız Gösteri",
+   "etiket": [
+    "ad",
+    "atk",
+    "shield"
+   ]
+  },
+  "draven/x11": {
+   "ad": "Dördüncü Balta",
+   "etiket": [
+    "ad",
+    "aoe",
+    "ah"
+   ]
+  },
+  "draven/x12": {
+   "ad": "Eller Hep Dolu",
+   "etiket": [
+    "crit",
+    "mana"
+   ]
+  },
+  "draven/x13": {
+   "ad": "Tribün Çılgınlığı",
+   "etiket": [
+    "crit",
+    "kill"
+   ]
+  },
+  "draven/x14": {
+   "ad": "Çelik Yelpaze",
+   "etiket": [
+    "ad",
+    "crit",
+    "aoe"
+   ]
+  },
+  "draven/x15": {
+   "ad": "Üç Sahne",
+   "etiket": []
+  },
+  "draven/x16": {
+   "ad": "Ölümcül hokkabazlık",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "draven/x17": {
+   "ad": "Havada Yedi Bıçak",
+   "etiket": [
+    "ad",
+    "atk",
+    "crit",
+    "aoe"
+   ]
+  },
+  "draven/y1": {
+   "ad": "Sapta Barut",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "draven/y2": {
+   "ad": "Örgülü Fitil",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "draven/y3": {
+   "ad": "Alevli Balta",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "draven/y4": {
+   "ad": "Kumdaki Kor",
+   "etiket": [
+    "ap",
+    "atk",
+    "burn"
+   ]
+  },
+  "draven/y5": {
+   "ad": "Bomba Balta",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "draven/y6": {
+   "ad": "Çatapat",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "draven/y7": {
+   "ad": "Zaun Neftisi",
+   "etiket": [
+    "itemfx",
+    "burn",
+    "shred"
+   ]
+  },
+  "draven/y8": {
+   "ad": "Yer Fişekleri",
+   "etiket": [
+    "ap",
+    "burn"
+   ]
+  },
+  "draven/y9": {
+   "ad": "Gök Fişekleri",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "draven/y10": {
+   "ad": "El Fişekleri",
+   "etiket": [
+    "ap",
+    "as",
+    "atk",
+    "onhit"
+   ]
+  },
+  "draven/y11": {
+   "ad": "Kıvılcım Perdesi",
+   "etiket": [
+    "ap",
+    "aoe",
+    "all"
+   ]
+  },
+  "draven/y12": {
+   "ad": "Hextech Barut İzi",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "aoe",
+    "ah"
+   ]
+  },
+  "draven/y13": {
+   "ad": "Gözü Kamaşan Seyirci",
+   "etiket": [
+    "ap",
+    "burn",
+    "cc",
+    "kill",
+    "aoe"
+   ]
+  },
+  "draven/y14": {
+   "ad": "Fişek Bataryası",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "draven/y15": {
+   "ad": "İmparatorluk Çarkıfeleği",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "draven/y16": {
+   "ad": "Sayılı Fitil",
+   "etiket": [
+    "ap",
+    "atk",
+    "spell",
+    "aoe"
+   ]
+  },
+  "draven/y17": {
+   "ad": "Alevler İçinde Arena",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn",
+    "aoe"
+   ]
+  },
+  "draven/z1": {
+   "ad": "Darağacı Ağzı",
+   "etiket": [
+    "ad",
+    "armor",
+    "pen"
+   ]
+  },
+  "draven/z2": {
+   "ad": "Dillere Destan Ad",
+   "etiket": [
+    "ad",
+    "kill"
+   ]
+  },
+  "draven/z3": {
+   "ad": "Korku Kokusu",
+   "etiket": [
+    "all"
+   ]
+  },
+  "draven/z4": {
+   "ad": "Zarif Uçuş",
+   "etiket": [
+    "atk",
+    "ah"
+   ]
+  },
+  "draven/z5": {
+   "ad": "Yol Verin",
+   "etiket": [
+    "ad",
+    "aoe",
+    "all"
+   ]
+  },
+  "draven/z6": {
+   "ad": "Son Darbe",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "draven/z7": {
+   "ad": "Hükümlüler Listesi",
+   "etiket": [
+    "armor",
+    "pen",
+    "kill"
+   ]
+  },
+  "draven/z8": {
+   "ad": "Çabuk Hüküm",
+   "etiket": [
+    "all"
+   ]
+  },
+  "draven/z9": {
+   "ad": "Alenî Hüküm",
+   "etiket": [
+    "ad",
+    "kill",
+    "aoe",
+    "all"
+   ]
+  },
+  "draven/z10": {
+   "ad": "Ertelenen Hüküm",
+   "etiket": [
+    "ad",
+    "dr",
+    "cc"
+   ]
+  },
+  "draven/z11": {
+   "ad": "Gidiş Dönüş",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "draven/z12": {
+   "ad": "Darağacı Cephaneliği",
+   "etiket": [
+    "onhit",
+    "itemfx",
+    "ah"
+   ]
+  },
+  "draven/z13": {
+   "ad": "Kırmızı Kukuleta",
+   "etiket": [
+    "ad",
+    "heal",
+    "kill",
+    "all"
+   ]
+  },
+  "draven/z14": {
+   "ad": "Son Düzlük",
+   "etiket": [
+    "ad",
+    "onhit",
+    "spell",
+    "kill",
+    "aoe"
+   ]
+  },
+  "draven/z15": {
+   "ad": "Bis",
+   "etiket": []
+  },
+  "draven/z16": {
+   "ad": "Ayakta alkış",
+   "etiket": []
+  },
+  "draven/z17": {
+   "ad": "Başına Ödül",
+   "etiket": [
+    "ad",
+    "atk"
+   ]
+  },
+  "ezreal/root": {
+   "ad": "Gizemli pusula",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "ezreal/x1": {
+   "ad": "Ham Deri Eldiven",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "ezreal/x2": {
+   "ad": "Yağmacı Parmakları",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "ezreal/x3": {
+   "ad": "Cilalı Atış",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "ezreal/x4": {
+   "ad": "Bilekteki Büyü",
+   "etiket": [
+    "as"
+   ]
+  },
+  "ezreal/x5": {
+   "ad": "Üçlü Atış",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "ezreal/x6": {
+   "ad": "Yumruktaki Yadigâr",
+   "etiket": [
+    "onhit"
+   ]
+  },
+  "ezreal/x7": {
+   "ad": "Üçlemenin Yankısı",
+   "etiket": [
+    "itemfx"
+   ]
+  },
+  "ezreal/x8": {
+   "ad": "Keskin Nişancı Stili",
+   "etiket": [
+    "atk",
+    "skill"
+   ]
+  },
+  "ezreal/x9": {
+   "ad": "Silahşor Stili",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "ezreal/x10": {
+   "ad": "Koleksiyoncu Stili",
+   "etiket": [
+    "onhit",
+    "spell"
+   ]
+  },
+  "ezreal/x11": {
+   "ad": "Mezar Delen Atış",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "ezreal/x12": {
+   "ad": "Kaybedecek Vakit Yok",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "ezreal/x13": {
+   "ad": "Zayıf Nokta Not Edildi",
+   "etiket": [
+    "shred"
+   ]
+  },
+  "ezreal/x14": {
+   "ad": "Dördüncü Yadigâr",
+   "etiket": [
+    "ad",
+    "onhit"
+   ]
+  },
+  "ezreal/x15": {
+   "ad": "İmkânsız Atlas",
+   "etiket": []
+  },
+  "ezreal/x16": {
+   "ad": "Katlanmış harita",
+   "etiket": []
+  },
+  "ezreal/x17": {
+   "ad": "Ustalık Gösterisi",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "ezreal/y1": {
+   "ad": "Çevrilmiş Rünler",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "ezreal/y2": {
+   "ad": "Süzülmüş Öz",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "ezreal/y3": {
+   "ad": "Ne'Zuk'un Tozu",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "ezreal/y4": {
+   "ad": "Mana Matarası",
+   "etiket": [
+    "pen",
+    "mana"
+   ]
+  },
+  "ezreal/y5": {
+   "ad": "Taşan Akış",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "ezreal/y6": {
+   "ad": "Kırılan Mühür",
+   "etiket": [
+    "all"
+   ]
+  },
+  "ezreal/y7": {
+   "ad": "Hesaplı Atlayış",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "ezreal/y8": {
+   "ad": "Patlama Tezi",
+   "etiket": [
+    "ap",
+    "ah"
+   ]
+  },
+  "ezreal/y9": {
+   "ad": "Yankı Tezi",
+   "etiket": [
+    "spell",
+    "itemfx",
+    "aoe",
+    "ah"
+   ]
+  },
+  "ezreal/y10": {
+   "ad": "Sıcak Kum Tezi",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "ezreal/y11": {
+   "ad": "Mühürlü Oda",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "ezreal/y12": {
+   "ad": "Lymere Amcaya Mektup",
+   "etiket": [
+    "ap",
+    "kill"
+   ]
+  },
+  "ezreal/y13": {
+   "ad": "Shurima Camı",
+   "etiket": [
+    "ap",
+    "pen"
+   ]
+  },
+  "ezreal/y14": {
+   "ad": "Cep Barajı",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe",
+    "ah"
+   ]
+  },
+  "ezreal/y15": {
+   "ad": "Gizli Oda",
+   "etiket": []
+  },
+  "ezreal/y16": {
+   "ad": "Kazı",
+   "etiket": []
+  },
+  "ezreal/y17": {
+   "ad": "Domino Etkisi",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "ezreal/z1": {
+   "ad": "Yedek Kristal",
+   "etiket": [
+    "ad",
+    "mana"
+   ]
+  },
+  "ezreal/z2": {
+   "ad": "Kürklü Parka",
+   "etiket": [
+    "hp",
+    "mana"
+   ]
+  },
+  "ezreal/z3": {
+   "ad": "Buz Gibi Atış",
+   "etiket": [
+    "cc",
+    "mana"
+   ]
+  },
+  "ezreal/z4": {
+   "ad": "Astarlı Eldivenler",
+   "etiket": [
+    "as",
+    "armor",
+    "mr"
+   ]
+  },
+  "ezreal/z5": {
+   "ad": "Buz Zemin",
+   "etiket": [
+    "hp",
+    "cc",
+    "aoe",
+    "mana"
+   ]
+  },
+  "ezreal/z6": {
+   "ad": "Buzkıran",
+   "etiket": [
+    "all"
+   ]
+  },
+  "ezreal/z7": {
+   "ad": "Kamp Çorbası",
+   "etiket": [
+    "hp",
+    "shield",
+    "mana"
+   ]
+  },
+  "ezreal/z8": {
+   "ad": "Çığ Rotası",
+   "etiket": [
+    "hp",
+    "shield",
+    "aoe",
+    "mana"
+   ]
+  },
+  "ezreal/z9": {
+   "ad": "Kuzey Rüzgârı Rotası",
+   "etiket": [
+    "aoe",
+    "ah",
+    "mana"
+   ]
+  },
+  "ezreal/z10": {
+   "ad": "Kırağı Rotası",
+   "etiket": [
+    "atk",
+    "onhit",
+    "dr",
+    "cc",
+    "mana"
+   ]
+  },
+  "ezreal/z11": {
+   "ad": "Buz Heykeli",
+   "etiket": [
+    "hp",
+    "cc",
+    "aoe",
+    "mana"
+   ]
+  },
+  "ezreal/z12": {
+   "ad": "Kemiklerdeki Soğuk",
+   "etiket": [
+    "all"
+   ]
+  },
+  "ezreal/z13": {
+   "ad": "Donmuş Sakal",
+   "etiket": [
+    "ad",
+    "armor",
+    "heal",
+    "shield",
+    "dr",
+    "mana"
+   ]
+  },
+  "ezreal/z14": {
+   "ad": "Kardaki Ayak İzleri",
+   "etiket": [
+    "shield",
+    "cc",
+    "aoe",
+    "mana"
+   ]
+  },
+  "ezreal/z15": {
+   "ad": "Gerçek Buz Dikilitaşı",
+   "etiket": [
+    "hp",
+    "cc",
+    "aoe",
+    "mana"
+   ]
+  },
+  "ezreal/z16": {
+   "ad": "Avarosa'nın Kalkanı",
+   "etiket": [
+    "ad",
+    "hp",
+    "shield",
+    "cc",
+    "aoe",
+    "mana"
+   ]
+  },
+  "ezreal/z17": {
+   "ad": "Özel Tipi",
+   "etiket": [
+    "hp",
+    "dr",
+    "cc",
+    "aoe",
+    "mana"
+   ]
+  },
+  "galio/root": {
+   "ad": "Uyanan heykel",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "galio/x1": {
+   "ad": "Yutulan Büyü",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "galio/x2": {
+   "ad": "Kanatlardaki Rüzgâr",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "galio/x3": {
+   "ad": "Mermer Eklem",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit"
+   ]
+  },
+  "galio/x4": {
+   "ad": "Dev Adımı",
+   "etiket": [
+    "ah",
+    "ms"
+   ]
+  },
+  "galio/x5": {
+   "ad": "İz Bırakan Yumruk",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "galio/x6": {
+   "ad": "Mermer Tozu",
+   "etiket": [
+    "ap",
+    "shred"
+   ]
+  },
+  "galio/x7": {
+   "ad": "Durand'ın Rünleri",
+   "etiket": [
+    "itemfx",
+    "ah"
+   ]
+  },
+  "galio/x8": {
+   "ad": "Bora Pozu",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe",
+    "skill"
+   ]
+  },
+  "galio/x9": {
+   "ad": "Kahraman Pozu",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "galio/x10": {
+   "ad": "Muhafız Pozu",
+   "etiket": [
+    "ap",
+    "shield"
+   ]
+  },
+  "galio/x11": {
+   "ad": "Rüzgâr Hunisi",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "galio/x12": {
+   "ad": "İade Edilen Büyü",
+   "etiket": [
+    "spell",
+    "itemfx"
+   ]
+  },
+  "galio/x13": {
+   "ad": "Safir Gözler",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "galio/x14": {
+   "ad": "Gökten Düşüş",
+   "etiket": [
+    "ap",
+    "spell",
+    "kill"
+   ]
+  },
+  "galio/x15": {
+   "ad": "Şişelenmiş şimşek",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "galio/x16": {
+   "ad": "Her Yumrukta Bir İniş",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe",
+    "ah"
+   ]
+  },
+  "galio/x17": {
+   "ad": "Demacia Göğü",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "galio/y1": {
+   "ad": "Taş Göbek",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "galio/y2": {
+   "ad": "Kadim Granit",
+   "etiket": [
+    "atk",
+    "hp",
+    "mr"
+   ]
+  },
+  "galio/y3": {
+   "ad": "Büyü Açlığı",
+   "etiket": [
+    "ap",
+    "mr"
+   ]
+  },
+  "galio/y4": {
+   "ad": "Durand'ın Mührü",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "galio/y5": {
+   "ad": "Kalkanla Omuz",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "galio/y6": {
+   "ad": "Petrisit Koru",
+   "etiket": [
+    "itemfx",
+    "mr",
+    "burn",
+    "aoe"
+   ]
+  },
+  "galio/y7": {
+   "ad": "Geniş Sırt",
+   "etiket": [
+    "hp",
+    "mr",
+    "dr"
+   ]
+  },
+  "galio/y8": {
+   "ad": "Taş Nöbeti",
+   "etiket": [
+    "hp",
+    "shield",
+    "all"
+   ]
+  },
+  "galio/y9": {
+   "ad": "Kapı Nöbeti",
+   "etiket": [
+    "hp",
+    "mr",
+    "aoe",
+    "ah"
+   ]
+  },
+  "galio/y10": {
+   "ad": "Dev Nöbeti",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "boss",
+    "all"
+   ]
+  },
+  "galio/y11": {
+   "ad": "Büyü Yutan Yumruk",
+   "etiket": [
+    "atk",
+    "hp",
+    "mr",
+    "heal",
+    "aoe"
+   ]
+  },
+  "galio/y12": {
+   "ad": "Paramparça Kalkan",
+   "etiket": [
+    "mr",
+    "shield",
+    "aoe"
+   ]
+  },
+  "galio/y13": {
+   "ad": "Heykel Uykusu",
+   "etiket": [
+    "hp",
+    "heal",
+    "aoe"
+   ]
+  },
+  "galio/y14": {
+   "ad": "Durand Patlıyor",
+   "etiket": [
+    "hp",
+    "mr",
+    "shield",
+    "aoe"
+   ]
+  },
+  "galio/y15": {
+   "ad": "Petrisit Tapınağı",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "galio/y16": {
+   "ad": "Nöbetçi gargoyl",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "galio/y17": {
+   "ad": "Büyüyen Dev",
+   "etiket": [
+    "hp",
+    "mr",
+    "kill",
+    "aoe"
+   ]
+  },
+  "galio/z1": {
+   "ad": "Petrisit Yumruklar",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "galio/z2": {
+   "ad": "Heykeltıraş Elleri",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "galio/z3": {
+   "ad": "Yumruktaki Esinti",
+   "etiket": [
+    "as",
+    "onhit"
+   ]
+  },
+  "galio/z4": {
+   "ad": "Kıpır Kıpır Kanatlar",
+   "etiket": [
+    "as",
+    "ms"
+   ]
+  },
+  "galio/z5": {
+   "ad": "Taş Kroşe",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit"
+   ]
+  },
+  "galio/z6": {
+   "ad": "Kısa Esinti",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "galio/z7": {
+   "ad": "Mermerdeki Çatlak",
+   "etiket": [
+    "atk",
+    "shred"
+   ]
+  },
+  "galio/z8": {
+   "ad": "Kuzey Rüzgârı",
+   "etiket": [
+    "as",
+    "atk",
+    "all"
+   ]
+  },
+  "galio/z9": {
+   "ad": "Kesen Rüzgâr",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "galio/z10": {
+   "ad": "Uysal Rüzgâr",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "vamp",
+    "shield"
+   ]
+  },
+  "galio/z11": {
+   "ad": "Seri Ezme",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "galio/z12": {
+   "ad": "Tüylerdeki Statik",
+   "etiket": [
+    "onhit",
+    "itemfx",
+    "aoe",
+    "ah"
+   ]
+  },
+  "galio/z13": {
+   "ad": "Gövde Dönüşü",
+   "etiket": [
+    "as",
+    "kill",
+    "all"
+   ]
+  },
+  "galio/z14": {
+   "ad": "Yumruk Kasırgası",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "galio/z15": {
+   "ad": "Fırtınanın Gözü",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "galio/z16": {
+   "ad": "Şahmerdan",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit",
+    "cc",
+    "aoe"
+   ]
+  },
+  "galio/z17": {
+   "ad": "Kanatlı Dev",
+   "etiket": [
+    "ap",
+    "ad",
+    "as",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "garen/root": {
+   "ad": "Çelik yemini",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "garen/x1": {
+   "ad": "Demacia Çeliği",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "garen/x2": {
+   "ad": "Sağlam Bilek",
+   "etiket": [
+    "as"
+   ]
+  },
+  "garen/x3": {
+   "ad": "Yargının Ağzı",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "garen/x4": {
+   "ad": "Gözü Açıkta",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "garen/x5": {
+   "ad": "Ödünç Kılıç",
+   "etiket": [
+    "ad",
+    "onhit"
+   ]
+  },
+  "garen/x6": {
+   "ad": "Pelerinin Hızı",
+   "etiket": [
+    "crit",
+    "ms"
+   ]
+  },
+  "garen/x7": {
+   "ad": "Darbeden Dönüşe",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "garen/x8": {
+   "ad": "Geniş Dönüş",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "garen/x9": {
+   "ad": "Dar Dönüş",
+   "etiket": [
+    "boss",
+    "skill",
+    "shred"
+   ]
+  },
+  "garen/x10": {
+   "ad": "Dönüş ve Hamle",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "garen/x11": {
+   "ad": "Sus Bakalım, Kötü Adam",
+   "etiket": [
+    "ad",
+    "onhit",
+    "crit",
+    "aoe"
+   ]
+  },
+  "garen/x12": {
+   "ad": "Gevşek Perçinler",
+   "etiket": [
+    "crit",
+    "shred"
+   ]
+  },
+  "garen/x13": {
+   "ad": "Kılıç Ustasının Nefesi",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "garen/x14": {
+   "ad": "Kınsız Kılıç",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "garen/x15": {
+   "ad": "Çelik Yol",
+   "etiket": []
+  },
+  "garen/x16": {
+   "ad": "Gezgin Kılıç",
+   "etiket": []
+  },
+  "garen/x17": {
+   "ad": "Demacia İçin Bin Dönüş",
+   "etiket": [
+    "ad",
+    "crit",
+    "aoe"
+   ]
+  },
+  "garen/y1": {
+   "ad": "Petrisit Taşı",
+   "etiket": [
+    "ad",
+    "armor",
+    "mr"
+   ]
+  },
+  "garen/y2": {
+   "ad": "Yılmaz Öncü",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "garen/y3": {
+   "ad": "Safları Sıklaştır",
+   "etiket": [
+    "ah",
+    "all"
+   ]
+  },
+  "garen/y4": {
+   "ad": "Crownguard Kanı",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "garen/y5": {
+   "ad": "Isıran Kalkan",
+   "etiket": [
+    "armor",
+    "shield",
+    "aoe"
+   ]
+  },
+  "garen/y6": {
+   "ad": "Kışla Dinçliği",
+   "etiket": [
+    "hp",
+    "shield",
+    "all"
+   ]
+  },
+  "garen/y7": {
+   "ad": "Petrisit Ayna",
+   "etiket": [
+    "itemfx",
+    "armor",
+    "mr",
+    "aoe"
+   ]
+  },
+  "garen/y8": {
+   "ad": "Yüksek Gard",
+   "etiket": [
+    "armor",
+    "dr",
+    "ah"
+   ]
+  },
+  "garen/y9": {
+   "ad": "Dönen Gard",
+   "etiket": [
+    "armor",
+    "mr",
+    "ah"
+   ]
+  },
+  "garen/y10": {
+   "ad": "Kraliyet Muhafızı",
+   "etiket": [
+    "atk",
+    "onhit",
+    "armor"
+   ]
+  },
+  "garen/y11": {
+   "ad": "Öncünün Omuz Darbesi",
+   "etiket": [
+    "onhit",
+    "hp",
+    "armor",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "garen/y12": {
+   "ad": "Zırhın Ağırlığı",
+   "etiket": [
+    "shield",
+    "all"
+   ]
+  },
+  "garen/y13": {
+   "ad": "Geçit Yok",
+   "etiket": [
+    "all"
+   ]
+  },
+  "garen/y14": {
+   "ad": "Bulaşıcı Cesaret",
+   "etiket": [
+    "armor",
+    "shield",
+    "aoe",
+    "ah"
+   ]
+  },
+  "garen/y15": {
+   "ad": "Demacia Suru",
+   "etiket": [
+    "shield",
+    "aoe"
+   ]
+  },
+  "garen/y16": {
+   "ad": "Gezgin Kale",
+   "etiket": [
+    "shield",
+    "ms"
+   ]
+  },
+  "garen/y17": {
+   "ad": "Petrisit Dev",
+   "etiket": [
+    "ad",
+    "armor",
+    "mr",
+    "aoe"
+   ]
+  },
+  "garen/z1": {
+   "ad": "Aile Sırrı",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "garen/z2": {
+   "ad": "Luxanna'nın Mektupları",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "garen/z3": {
+   "ad": "Tutuşan Kılıç",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "garen/z4": {
+   "ad": "Gezici Mahkeme",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "garen/z5": {
+   "ad": "Kılıç Parıltısı",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "garen/z6": {
+   "ad": "Adaletin Gözleri",
+   "etiket": [
+    "all"
+   ]
+  },
+  "garen/z7": {
+   "ad": "Gizli Prizma",
+   "etiket": [
+    "itemfx",
+    "pen",
+    "ah"
+   ]
+  },
+  "garen/z8": {
+   "ad": "Kör Eden Işık",
+   "etiket": [
+    "cc",
+    "all"
+   ]
+  },
+  "garen/z9": {
+   "ad": "Mahkûm Eden Işık",
+   "etiket": [
+    "kill",
+    "skill"
+   ]
+  },
+  "garen/z10": {
+   "ad": "Paylaşılan Işık",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "garen/z11": {
+   "ad": "Gökten İnen Kılıç",
+   "etiket": [
+    "ap",
+    "spell",
+    "kill",
+    "aoe"
+   ]
+  },
+  "garen/z12": {
+   "ad": "Kılıç Halesi",
+   "etiket": [
+    "ap",
+    "onhit"
+   ]
+  },
+  "garen/z13": {
+   "ad": "Sessizlik Yemini",
+   "etiket": [
+    "all"
+   ]
+  },
+  "garen/z14": {
+   "ad": "Küçük Hükümler",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "garen/z15": {
+   "ad": "Kılıç Yağmuru",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe"
+   ]
+  },
+  "garen/z16": {
+   "ad": "Demacia'da Şafak",
+   "etiket": [
+    "ap",
+    "heal",
+    "aoe"
+   ]
+  },
+  "garen/z17": {
+   "ad": "Herkese Adalet",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "irelia/root": {
+   "ad": "Kurdele Dansı",
+   "etiket": [
+    "hp",
+    "heal",
+    "shield"
+   ]
+  },
+  "irelia/x1": {
+   "ad": "Kırık Arma",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "irelia/x2": {
+   "ad": "Büyükannenin Adımları",
+   "etiket": [
+    "as"
+   ]
+  },
+  "irelia/x3": {
+   "ad": "Uçarbıçağın Keskinliği",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "irelia/x4": {
+   "ad": "Placidium Çiçeği",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "irelia/x5": {
+   "ad": "Kurdele İzi",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "irelia/x6": {
+   "ad": "Soluksuz Azim",
+   "etiket": [
+    "as"
+   ]
+  },
+  "irelia/x7": {
+   "ad": "Bıçak Sürüsü",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "irelia/x8": {
+   "ad": "Kırlangıç Adımı",
+   "etiket": [
+    "ad",
+    "kill",
+    "aoe",
+    "skill"
+   ]
+  },
+  "irelia/x9": {
+   "ad": "Balıkçıl Adımı",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "irelia/x10": {
+   "ad": "Yusufçuk Adımı",
+   "etiket": [
+    "onhit",
+    "itemfx",
+    "ah"
+   ]
+  },
+  "irelia/x11": {
+   "ad": "Sözleşilmiş Buluşma",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "irelia/x12": {
+   "ad": "Çatlak Noxus Miğferi",
+   "etiket": [
+    "shred"
+   ]
+  },
+  "irelia/x13": {
+   "ad": "Generalin Kolu",
+   "etiket": [
+    "boss",
+    "all"
+   ]
+  },
+  "irelia/x14": {
+   "ad": "Placidium Ayaklanması",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "irelia/x15": {
+   "ad": "Ionia Üçgeni",
+   "etiket": []
+  },
+  "irelia/x16": {
+   "ad": "Son Köşe",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "irelia/x17": {
+   "ad": "Bıçak Ordusu",
+   "etiket": [
+    "ad",
+    "as",
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "irelia/y1": {
+   "ad": "Xan Hanesi'nin Çeliği",
+   "etiket": [
+    "ad",
+    "hp",
+    "armor"
+   ]
+  },
+  "irelia/y2": {
+   "ad": "Dansçı Bedeni",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "irelia/y3": {
+   "ad": "Tutulan Nefes",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "irelia/y4": {
+   "ad": "Örgülü İpek",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "irelia/y5": {
+   "ad": "Vurmaya Davet",
+   "etiket": [
+    "onhit",
+    "hp",
+    "armor",
+    "shield",
+    "aoe"
+   ]
+  },
+  "irelia/y6": {
+   "ad": "Para Üstü Bıçak",
+   "etiket": [
+    "hp",
+    "armor",
+    "aoe"
+   ]
+  },
+  "irelia/y7": {
+   "ad": "Direnişin Kanı",
+   "etiket": [
+    "ad",
+    "itemfx",
+    "hp",
+    "dr"
+   ]
+  },
+  "irelia/y8": {
+   "ad": "Kayalık Gardı",
+   "etiket": [
+    "hp",
+    "shield",
+    "dr",
+    "all"
+   ]
+  },
+  "irelia/y9": {
+   "ad": "Dikenlik Gardı",
+   "etiket": [
+    "onhit",
+    "hp",
+    "armor",
+    "aoe"
+   ]
+  },
+  "irelia/y10": {
+   "ad": "Akıntı Gardı",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "irelia/y11": {
+   "ad": "Bıçak Çarkı",
+   "etiket": [
+    "hp",
+    "armor",
+    "aoe"
+   ]
+  },
+  "irelia/y12": {
+   "ad": "Şaklayan İpek",
+   "etiket": [
+    "shield",
+    "aoe"
+   ]
+  },
+  "irelia/y13": {
+   "ad": "Başı Dik",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "irelia/y14": {
+   "ad": "Kimse Diz Çökmez",
+   "etiket": [
+    "hp",
+    "armor",
+    "aoe",
+    "ah"
+   ]
+  },
+  "irelia/y15": {
+   "ad": "Bin Ayna",
+   "etiket": []
+  },
+  "irelia/y16": {
+   "ad": "Kırılan Aynalar",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "irelia/y17": {
+   "ad": "Kılıç Bahçesi",
+   "etiket": [
+    "onhit",
+    "hp",
+    "armor",
+    "heal",
+    "aoe"
+   ]
+  },
+  "irelia/z1": {
+   "ad": "Yaşayan Toprağın Ruhu",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "irelia/z2": {
+   "ad": "Ionia Gök Haritası",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "irelia/z3": {
+   "ad": "Kusursuz Çizgi",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "irelia/z4": {
+   "ad": "Işık Dalgası",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "irelia/z5": {
+   "ad": "İkinci Çift",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "irelia/z6": {
+   "ad": "Yanlış Adım",
+   "etiket": [
+    "cc",
+    "all"
+   ]
+  },
+  "irelia/z7": {
+   "ad": "İki Uç, Tek Ağız",
+   "etiket": []
+  },
+  "irelia/z8": {
+   "ad": "Yelpaze Figürü",
+   "etiket": [
+    "ap",
+    "aoe",
+    "skill"
+   ]
+  },
+  "irelia/z9": {
+   "ad": "İğne Figürü",
+   "etiket": [
+    "pen",
+    "boss",
+    "all",
+    "skill"
+   ]
+  },
+  "irelia/z10": {
+   "ad": "İlmek Figürü",
+   "etiket": [
+    "ap",
+    "onhit",
+    "spell",
+    "itemfx",
+    "ah"
+   ]
+  },
+  "irelia/z11": {
+   "ad": "Kurdele Düğümü",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "irelia/z12": {
+   "ad": "Işıkta Dans",
+   "etiket": [
+    "spell",
+    "skill"
+   ]
+  },
+  "irelia/z13": {
+   "ad": "Yıldız Kıymığı",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe"
+   ]
+  },
+  "irelia/z14": {
+   "ad": "Yelpaze Hapis",
+   "etiket": [
+    "ap",
+    "spell",
+    "burn",
+    "aoe",
+    "ah"
+   ]
+  },
+  "irelia/z15": {
+   "ad": "Bıçaklardan Gökkubbe",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "irelia/z16": {
+   "ad": "Navori Kuşatması",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "irelia/z17": {
+   "ad": "Kuyrukluyıldız İzi",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "katarina/root": {
+   "ad": "İpek Ağız",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "katarina/x1": {
+   "ad": "Du Couteau Mirası",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "katarina/x2": {
+   "ad": "Yendeki Bıçak",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "katarina/x3": {
+   "ad": "Uğursuz Sol El",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "katarina/x4": {
+   "ad": "Sessiz Çizmeler",
+   "etiket": [
+    "ah",
+    "ms"
+   ]
+  },
+  "katarina/x5": {
+   "ad": "Prova Edilmiş Sekme",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "katarina/x6": {
+   "ad": "Saklı Bıçak",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "katarina/x7": {
+   "ad": "Tam Takım Bıçak",
+   "etiket": []
+  },
+  "katarina/x8": {
+   "ad": "Boğaz Dersi",
+   "etiket": [
+    "all"
+   ]
+  },
+  "katarina/x9": {
+   "ad": "Kalabalık Salon Dersi",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "skill"
+   ]
+  },
+  "katarina/x10": {
+   "ad": "Gizli Çıkış Dersi",
+   "etiket": [
+    "ap",
+    "shield",
+    "ah",
+    "all"
+   ]
+  },
+  "katarina/x11": {
+   "ad": "Havada Yedi Bıçak",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "katarina/x12": {
+   "ad": "Yılanın Öpücüğü",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "katarina/x13": {
+   "ad": "Listede Üstü Çizilen Ad",
+   "etiket": [
+    "ap",
+    "kill"
+   ]
+  },
+  "katarina/x14": {
+   "ad": "Üç Adım, Bir Ceset",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "katarina/x15": {
+   "ad": "Hançerden Gökyüzü",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe",
+    "ah"
+   ]
+  },
+  "katarina/x16": {
+   "ad": "Makas",
+   "etiket": []
+  },
+  "katarina/x17": {
+   "ad": "Ustura Döngüsü",
+   "etiket": []
+  },
+  "katarina/y1": {
+   "ad": "Gevşek Bilek",
+   "etiket": [
+    "as"
+   ]
+  },
+  "katarina/y2": {
+   "ad": "Değirmen Ritmi",
+   "etiket": [
+    "as",
+    "all"
+   ]
+  },
+  "katarina/y3": {
+   "ad": "İlk Yaprak",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "katarina/y4": {
+   "ad": "Keskin Ağızdaki Damla",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "katarina/y5": {
+   "ad": "Varışta İki Kesik",
+   "etiket": [
+    "ap",
+    "ad",
+    "onhit"
+   ]
+  },
+  "katarina/y6": {
+   "ad": "Alkış Açlığı",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "katarina/y7": {
+   "ad": "Pelerin Altı Cephanelik",
+   "etiket": [
+    "itemfx",
+    "ah"
+   ]
+  },
+  "katarina/y8": {
+   "ad": "Tomurcuk Çiçek",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "katarina/y9": {
+   "ad": "Açan Çiçek",
+   "etiket": [
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "katarina/y10": {
+   "ad": "Dikenli Çiçek",
+   "etiket": [
+    "onhit",
+    "heal",
+    "ah"
+   ]
+  },
+  "katarina/y11": {
+   "ad": "Çemberden Çıkış Yok",
+   "etiket": [
+    "onhit",
+    "cc",
+    "aoe"
+   ]
+  },
+  "katarina/y12": {
+   "ad": "Kesik Üstüne Kesik",
+   "etiket": [
+    "atk",
+    "all"
+   ]
+  },
+  "katarina/y13": {
+   "ad": "Ceset Sayımı",
+   "etiket": [
+    "as",
+    "kill"
+   ]
+  },
+  "katarina/y14": {
+   "ad": "Çiçeğin Bisi",
+   "etiket": [
+    "ap",
+    "ad",
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "katarina/y15": {
+   "ad": "Bıçak Bahçesi",
+   "etiket": []
+  },
+  "katarina/y16": {
+   "ad": "Demir Gül",
+   "etiket": []
+  },
+  "katarina/y17": {
+   "ad": "Her Darbede Bir Yaprak",
+   "etiket": [
+    "ap",
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "katarina/z1": {
+   "ad": "Noxus Çeliği",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "katarina/z2": {
+   "ad": "Gözdeki Yara İzi",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "katarina/z3": {
+   "ad": "Sırttan Darbe",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "katarina/z4": {
+   "ad": "Kızıl Deri",
+   "etiket": [
+    "ad",
+    "hp"
+   ]
+  },
+  "katarina/z5": {
+   "ad": "Döşemedeki Kan",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "katarina/z6": {
+   "ad": "Gülümseyen Yara",
+   "etiket": [
+    "ad",
+    "heal",
+    "aoe"
+   ]
+  },
+  "katarina/z7": {
+   "ad": "Kaptan Gururu",
+   "etiket": [
+    "boss",
+    "all"
+   ]
+  },
+  "katarina/z8": {
+   "ad": "Kan Andı",
+   "etiket": [
+    "all"
+   ]
+  },
+  "katarina/z9": {
+   "ad": "Çelik Andı",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "katarina/z10": {
+   "ad": "Sessizlik Andı",
+   "etiket": [
+    "atk",
+    "boss",
+    "all"
+   ]
+  },
+  "katarina/z11": {
+   "ad": "Kızıl Kadeh",
+   "etiket": [
+    "ad",
+    "onhit",
+    "vamp",
+    "aoe",
+    "ah"
+   ]
+  },
+  "katarina/z12": {
+   "ad": "Acı Sayılmaz",
+   "etiket": [
+    "ad",
+    "dr"
+   ]
+  },
+  "katarina/z13": {
+   "ad": "Galiplerin Marşı",
+   "etiket": [
+    "as",
+    "hp",
+    "heal",
+    "kill",
+    "all"
+   ]
+  },
+  "katarina/z14": {
+   "ad": "Kanlı Çiçek",
+   "etiket": [
+    "ad",
+    "hp",
+    "shield",
+    "ah"
+   ]
+  },
+  "katarina/z15": {
+   "ad": "Rakibe Not",
+   "etiket": [
+    "ad",
+    "cc",
+    "all"
+   ]
+  },
+  "katarina/z16": {
+   "ad": "Kızıl Gelgit",
+   "etiket": [
+    "ad",
+    "onhit",
+    "hp",
+    "heal",
+    "kill",
+    "aoe"
+   ]
+  },
+  "katarina/z17": {
+   "ad": "Ayakta Kalan Son Kişi",
+   "etiket": [
+    "as",
+    "dr",
+    "kill",
+    "all"
+   ]
+  },
+  "locke/root": {
+   "ad": "Son Çiviler",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "locke/x1": {
+   "ad": "Yasa Levhası",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "locke/x2": {
+   "ad": "Marangoz Gözü",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "locke/x3": {
+   "ad": "Çivi Kutusu",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "locke/x4": {
+   "ad": "Kül Adımı",
+   "etiket": [
+    "ah",
+    "ms"
+   ]
+  },
+  "locke/x5": {
+   "ad": "Seken Çivi",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "locke/x6": {
+   "ad": "Son Dua",
+   "etiket": [
+    "all"
+   ]
+  },
+  "locke/x7": {
+   "ad": "Sert Çekiç Darbesi",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "locke/x8": {
+   "ad": "Çivi Zanaatı",
+   "etiket": [
+    "boss",
+    "skill"
+   ]
+  },
+  "locke/x9": {
+   "ad": "Tabut Zanaatı",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "locke/x10": {
+   "ad": "Kazık Zanaatı",
+   "etiket": [
+    "ap",
+    "as",
+    "atk",
+    "onhit"
+   ]
+  },
+  "locke/x11": {
+   "ad": "Çivi Haçı",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "locke/x12": {
+   "ad": "Erimiş Gümüş",
+   "etiket": [
+    "atk",
+    "shred"
+   ]
+  },
+  "locke/x13": {
+   "ad": "Çifte Sipariş",
+   "etiket": [
+    "kill",
+    "ah"
+   ]
+  },
+  "locke/x14": {
+   "ad": "Tabuta Üç Çivi",
+   "etiket": [
+    "ap",
+    "atk",
+    "spell",
+    "aoe"
+   ]
+  },
+  "locke/x15": {
+   "ad": "Yedi Kilitli Tabut",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "locke/x16": {
+   "ad": "Çifte Defin",
+   "etiket": []
+  },
+  "locke/x17": {
+   "ad": "Toplu Mezar",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "locke/y1": {
+   "ad": "Kutsanmış Kurum",
+   "etiket": [
+    "itemfx",
+    "burn"
+   ]
+  },
+  "locke/y2": {
+   "ad": "Yanan Buhurdan",
+   "etiket": [
+    "as"
+   ]
+  },
+  "locke/y3": {
+   "ad": "Gözlerdeki Kül",
+   "etiket": [
+    "ap",
+    "burn"
+   ]
+  },
+  "locke/y4": {
+   "ad": "Aceleci Dua",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "locke/y5": {
+   "ad": "Kor İzi",
+   "etiket": [
+    "ap",
+    "burn"
+   ]
+  },
+  "locke/y6": {
+   "ad": "Mangala Üfleyiş",
+   "etiket": [
+    "itemfx",
+    "burn"
+   ]
+  },
+  "locke/y7": {
+   "ad": "Yakıcı İtiraf",
+   "etiket": [
+    "burn",
+    "all"
+   ]
+  },
+  "locke/y8": {
+   "ad": "Mum Ayini",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "burn"
+   ]
+  },
+  "locke/y9": {
+   "ad": "Yangın Ayini",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn",
+    "kill",
+    "aoe"
+   ]
+  },
+  "locke/y10": {
+   "ad": "Tütsü Ayini",
+   "etiket": [
+    "heal",
+    "dr",
+    "burn",
+    "ah",
+    "skill"
+   ]
+  },
+  "locke/y11": {
+   "ad": "Tam Tutuşma",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "locke/y12": {
+   "ad": "Kavrulmuş Deri",
+   "etiket": [
+    "burn",
+    "shred"
+   ]
+  },
+  "locke/y13": {
+   "ad": "Sabırlı Kor",
+   "etiket": [
+    "burn"
+   ]
+  },
+  "locke/y14": {
+   "ad": "Küllerin Yargısı",
+   "etiket": [
+    "ap",
+    "spell",
+    "burn"
+   ]
+  },
+  "locke/y15": {
+   "ad": "Yaşayan Küller",
+   "etiket": []
+  },
+  "locke/y16": {
+   "ad": "Kâfirin Ateşi",
+   "etiket": [
+    "ap",
+    "atk",
+    "burn",
+    "aoe"
+   ]
+  },
+  "locke/y17": {
+   "ad": "Kurum Yağmuru",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe",
+    "ah"
+   ]
+  },
+  "locke/z1": {
+   "ad": "Tövbekâr Beden",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "locke/z2": {
+   "ad": "Kana İman",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "locke/z3": {
+   "ad": "Çile Gömleği",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "locke/z4": {
+   "ad": "Kısa Mum",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "locke/z5": {
+   "ad": "Kan Haracı",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "locke/z6": {
+   "ad": "Yara İzinden Zırh",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr"
+   ]
+  },
+  "locke/z7": {
+   "ad": "Çivideki Kan",
+   "etiket": [
+    "hp",
+    "skill"
+   ]
+  },
+  "locke/z8": {
+   "ad": "Acı Yemini",
+   "etiket": [
+    "all"
+   ]
+  },
+  "locke/z9": {
+   "ad": "Sessizlik Yemini",
+   "etiket": [
+    "hp",
+    "dr",
+    "aoe"
+   ]
+  },
+  "locke/z10": {
+   "ad": "Nöbet Yemini",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "all"
+   ]
+  },
+  "locke/z11": {
+   "ad": "Kutsal Yaralar",
+   "etiket": [
+    "hp",
+    "heal",
+    "aoe"
+   ]
+  },
+  "locke/z12": {
+   "ad": "Kemik Yadigâr",
+   "etiket": [
+    "hp",
+    "heal"
+   ]
+  },
+  "locke/z13": {
+   "ad": "Sırttaki Haç",
+   "etiket": [
+    "atk",
+    "hp"
+   ]
+  },
+  "locke/z14": {
+   "ad": "Haç Yolu",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "locke/z15": {
+   "ad": "Kordan Beden",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "locke/z16": {
+   "ad": "İçi Boş Aziz",
+   "etiket": [
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "locke/z17": {
+   "ad": "Şehitlik",
+   "etiket": [
+    "hp",
+    "aoe"
+   ]
+  },
+  "lulu/root": {
+   "ad": "Peri Kıvılcımı",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "lulu/x1": {
+   "ad": "Eğri Değnek",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "lulu/x2": {
+   "ad": "İnce Sim",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "lulu/x3": {
+   "ad": "Pix'in Dürtmesi",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "lulu/x4": {
+   "ad": "Çay Saati",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "lulu/x5": {
+   "ad": "Sim Yelpazesi",
+   "etiket": [
+    "aoe"
+   ]
+  },
+  "lulu/x6": {
+   "ad": "Şekerleme Tozu",
+   "etiket": [
+    "all"
+   ]
+  },
+  "lulu/x7": {
+   "ad": "Ebelemece",
+   "etiket": []
+  },
+  "lulu/x8": {
+   "ad": "Ejder Burcu",
+   "etiket": [
+    "all",
+    "skill"
+   ]
+  },
+  "lulu/x9": {
+   "ad": "Sürü Burcu",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "lulu/x10": {
+   "ad": "Baykuş Burcu",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "ah"
+   ]
+  },
+  "lulu/x11": {
+   "ad": "Sıçrayan Pix",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "lulu/x12": {
+   "ad": "Eski Yıldız Işığı",
+   "etiket": [
+    "pen"
+   ]
+  },
+  "lulu/x13": {
+   "ad": "Bulaşıcı Kahkaha",
+   "etiket": [
+    "ap",
+    "kill"
+   ]
+  },
+  "lulu/x14": {
+   "ad": "Sim Yağmuru",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "lulu/x15": {
+   "ad": "Pix Takımyıldızı",
+   "etiket": []
+  },
+  "lulu/x16": {
+   "ad": "Kayan Yıldız",
+   "etiket": []
+  },
+  "lulu/x17": {
+   "ad": "Samanyolu",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "lulu/y1": {
+   "ad": "Mantarlı Pasta",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "lulu/y2": {
+   "ad": "Meşe Yüreği",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "lulu/y3": {
+   "ad": "Nöbetçi Pix",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "lulu/y4": {
+   "ad": "Çimdik",
+   "etiket": [
+    "atk",
+    "hp"
+   ]
+  },
+  "lulu/y5": {
+   "ad": "Sabun Köpüğü",
+   "etiket": [
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lulu/y6": {
+   "ad": "Ceviz Kabuğu",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr",
+    "shield"
+   ]
+  },
+  "lulu/y7": {
+   "ad": "Büyü, Büyü!",
+   "etiket": [
+    "hp",
+    "aoe",
+    "ah"
+   ]
+  },
+  "lulu/y8": {
+   "ad": "Tombul Peri",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "aoe"
+   ]
+  },
+  "lulu/y9": {
+   "ad": "Dikenli Peri",
+   "etiket": [
+    "hp",
+    "dr",
+    "aoe"
+   ]
+  },
+  "lulu/y10": {
+   "ad": "Esnek Peri",
+   "etiket": [
+    "ah",
+    "all"
+   ]
+  },
+  "lulu/y11": {
+   "ad": "Balon Deri",
+   "etiket": [
+    "hp",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "lulu/y12": {
+   "ad": "Baloncuğun İçinde",
+   "etiket": [
+    "shield",
+    "all"
+   ]
+  },
+  "lulu/y13": {
+   "ad": "Ana Kök",
+   "etiket": [
+    "hp",
+    "heal",
+    "shield",
+    "ah"
+   ]
+  },
+  "lulu/y14": {
+   "ad": "Dev Ayağı",
+   "etiket": [
+    "atk",
+    "hp",
+    "cc",
+    "aoe"
+   ]
+  },
+  "lulu/y15": {
+   "ad": "Cep Ormanı",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "lulu/y16": {
+   "ad": "Kehribar Hasadı",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "lulu/y17": {
+   "ad": "Korunun Kraliçesi",
+   "etiket": [
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lulu/z1": {
+   "ad": "Çevik Parmakçıklar",
+   "etiket": [
+    "as"
+   ]
+  },
+  "lulu/z2": {
+   "ad": "Pix'in İğnesi",
+   "etiket": [
+    "ap",
+    "atk"
+   ]
+  },
+  "lulu/z3": {
+   "ad": "Uzun Kapris",
+   "etiket": [
+    "as",
+    "ah"
+   ]
+  },
+  "lulu/z4": {
+   "ad": "Minik Isırık",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "lulu/z5": {
+   "ad": "Başıboş Işın",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "lulu/z6": {
+   "ad": "Gıdıklama",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "lulu/z7": {
+   "ad": "Şeker Dolu Cep",
+   "etiket": [
+    "onhit",
+    "itemfx"
+   ]
+  },
+  "lulu/z8": {
+   "ad": "Kıpır Kıpır",
+   "etiket": [
+    "as",
+    "atk"
+   ]
+  },
+  "lulu/z9": {
+   "ad": "Öcü",
+   "etiket": [
+    "atk",
+    "onhit",
+    "boss",
+    "all"
+   ]
+  },
+  "lulu/z10": {
+   "ad": "Tembel Hayvan",
+   "etiket": [
+    "atk",
+    "dr",
+    "cc",
+    "all"
+   ]
+  },
+  "lulu/z11": {
+   "ad": "Hayvancıklar Balosu",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "lulu/z12": {
+   "ad": "Tekrarlanan Muziplik",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "lulu/z13": {
+   "ad": "Kertenkele Derisi",
+   "etiket": [
+    "atk",
+    "mr",
+    "aoe",
+    "shred"
+   ]
+  },
+  "lulu/z14": {
+   "ad": "Pix Salvosu",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "lulu/z15": {
+   "ad": "Hayvancıklar Geçidi",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "lulu/z16": {
+   "ad": "Tersine Geçit",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "lulu/z17": {
+   "ad": "Bin Minik Kanat",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "lux/root": {
+   "ad": "Şafak Işığı",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "lux/x1": {
+   "ad": "Yoğun Işık",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "lux/x2": {
+   "ad": "Dışbükey Mercek",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "lux/x3": {
+   "ad": "Cilalı Pranga",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "lux/x4": {
+   "ad": "Optik Dersi",
+   "etiket": [
+    "ah",
+    "mana"
+   ]
+  },
+  "lux/x5": {
+   "ad": "Deneme Işını",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "lux/x6": {
+   "ad": "Güvenli Mesafe",
+   "etiket": [
+    "all"
+   ]
+  },
+  "lux/x7": {
+   "ad": "Birikmiş Yük",
+   "etiket": [
+    "spell"
+   ]
+  },
+  "lux/x8": {
+   "ad": "Dar Odak",
+   "etiket": [
+    "cc",
+    "ah",
+    "all"
+   ]
+  },
+  "lux/x9": {
+   "ad": "Geniş Odak",
+   "etiket": [
+    "ap",
+    "aoe",
+    "skill"
+   ]
+  },
+  "lux/x10": {
+   "ad": "Amansız Odak",
+   "etiket": [
+    "pen"
+   ]
+  },
+  "lux/x11": {
+   "ad": "Patlayan Pranga",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "lux/x12": {
+   "ad": "Koyu Cam",
+   "etiket": [
+    "shred"
+   ]
+  },
+  "lux/x13": {
+   "ad": "Demacia Seyircisi",
+   "etiket": [
+    "kill",
+    "ah",
+    "mana"
+   ]
+  },
+  "lux/x14": {
+   "ad": "Çifte Gökkuşağı",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "lux/x15": {
+   "ad": "Güneş Tayfı",
+   "etiket": []
+  },
+  "lux/x16": {
+   "ad": "Tam Kırılma",
+   "etiket": []
+  },
+  "lux/x17": {
+   "ad": "Yedi Renk",
+   "etiket": [
+    "ap",
+    "spell",
+    "aoe"
+   ]
+  },
+  "lux/y1": {
+   "ad": "Petrisit Zırh",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr"
+   ]
+  },
+  "lux/y2": {
+   "ad": "Kalın Kristal",
+   "etiket": [
+    "hp",
+    "armor",
+    "mr"
+   ]
+  },
+  "lux/y3": {
+   "ad": "Dönen Işık",
+   "etiket": [
+    "heal",
+    "shield",
+    "ah"
+   ]
+  },
+  "lux/y4": {
+   "ad": "Yanan Cam",
+   "etiket": [
+    "shield",
+    "all"
+   ]
+  },
+  "lux/y5": {
+   "ad": "Kıymıklar",
+   "etiket": [
+    "ap",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lux/y6": {
+   "ad": "Cam Pranga",
+   "etiket": [
+    "ap",
+    "onhit",
+    "hp",
+    "shield",
+    "skill"
+   ]
+  },
+  "lux/y7": {
+   "ad": "Kristal Mana",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "ah",
+    "mana"
+   ]
+  },
+  "lux/y8": {
+   "ad": "Keskin Yüz",
+   "etiket": [
+    "ap",
+    "as",
+    "atk",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lux/y9": {
+   "ad": "Aynalı Yüz",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr",
+    "dr",
+    "aoe"
+   ]
+  },
+  "lux/y10": {
+   "ad": "Vakur Yüz",
+   "etiket": [
+    "ap",
+    "hp",
+    "shield",
+    "all"
+   ]
+  },
+  "lux/y11": {
+   "ad": "Bariyer Patlaması",
+   "etiket": [
+    "ap",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lux/y12": {
+   "ad": "Şafak Duası",
+   "etiket": [
+    "heal",
+    "shield",
+    "all"
+   ]
+  },
+  "lux/y13": {
+   "ad": "Demacia Kuvarsı",
+   "etiket": [
+    "armor",
+    "mr",
+    "all"
+   ]
+  },
+  "lux/y14": {
+   "ad": "Alev Alan Vitray",
+   "etiket": [
+    "armor",
+    "mr",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lux/y15": {
+   "ad": "Cam Şafağı",
+   "etiket": [
+    "shield",
+    "aoe"
+   ]
+  },
+  "lux/y16": {
+   "ad": "Volkanik Cam",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "lux/y17": {
+   "ad": "Aydınlık Duvar",
+   "etiket": [
+    "ap",
+    "hp",
+    "armor",
+    "shield",
+    "aoe"
+   ]
+  },
+  "lux/z1": {
+   "ad": "Işık Fitili",
+   "etiket": [
+    "ap",
+    "atk",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "lux/z2": {
+   "ad": "Çevik Baton",
+   "etiket": [
+    "as"
+   ]
+  },
+  "lux/z3": {
+   "ad": "Büyüteç",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "lux/z4": {
+   "ad": "Bronz Ten",
+   "etiket": [
+    "burn",
+    "all"
+   ]
+  },
+  "lux/z5": {
+   "ad": "Kor Zemin",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe"
+   ]
+  },
+  "lux/z6": {
+   "ad": "Asadaki Kıvılcım",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "burn"
+   ]
+  },
+  "lux/z7": {
+   "ad": "Tarihi Geçmiş Güneş Kremi",
+   "etiket": [
+    "burn",
+    "shred"
+   ]
+  },
+  "lux/z8": {
+   "ad": "Ateş Böceği",
+   "etiket": [
+    "ap",
+    "as",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "lux/z9": {
+   "ad": "Deniz Feneri",
+   "etiket": [
+    "onhit",
+    "cc",
+    "ah"
+   ]
+  },
+  "lux/z10": {
+   "ad": "Gaz Lambası",
+   "etiket": [
+    "itemfx",
+    "burn",
+    "ah"
+   ]
+  },
+  "lux/z11": {
+   "ad": "Bulaşıcı Aydınlanma",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "burn",
+    "aoe"
+   ]
+  },
+  "lux/z12": {
+   "ad": "Güneş Çarpması",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "lux/z13": {
+   "ad": "Yeniden Tutuştur",
+   "etiket": [
+    "atk",
+    "burn"
+   ]
+  },
+  "lux/z14": {
+   "ad": "Aç Işık Patlaması",
+   "etiket": [
+    "ap",
+    "onhit",
+    "burn",
+    "aoe"
+   ]
+  },
+  "lux/z15": {
+   "ad": "İkinci Güneş",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe"
+   ]
+  },
+  "lux/z16": {
+   "ad": "Asa Hazırda",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "lux/z17": {
+   "ad": "Yaz Ateşi",
+   "etiket": [
+    "ap",
+    "atk",
+    "burn",
+    "kill",
+    "aoe"
+   ]
+  },
+  "singed/root": {
+   "ad": "Uçucu Kimya",
+   "etiket": [
+    "ad",
+    "burn"
+   ]
+  },
+  "singed/x1": {
+   "ad": "Dolu Şişe",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "singed/x2": {
+   "ad": "Lastik Eldivenler",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "singed/x3": {
+   "ad": "Kuru Öksürük",
+   "etiket": [
+    "shred"
+   ]
+  },
+  "singed/x4": {
+   "ad": "Bol Reaktif",
+   "etiket": [
+    "ah",
+    "mana"
+   ]
+  },
+  "singed/x5": {
+   "ad": "Kaynar Zehir",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe"
+   ]
+  },
+  "singed/x6": {
+   "ad": "Yoğun Buhar",
+   "etiket": [
+    "itemfx",
+    "burn",
+    "cc"
+   ]
+  },
+  "singed/x7": {
+   "ad": "Zincirleme Reaksiyon",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe"
+   ]
+  },
+  "singed/x8": {
+   "ad": "Yavaş Doz",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "singed/x9": {
+   "ad": "Yoğun Doz",
+   "etiket": [
+    "all"
+   ]
+  },
+  "singed/x10": {
+   "ad": "Uçucu Doz",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "skill"
+   ]
+  },
+  "singed/x11": {
+   "ad": "Nefes Alan Bulut",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "singed/x12": {
+   "ad": "Çalkalanmış, Karıştırılmamış",
+   "etiket": [
+    "ap",
+    "spell"
+   ]
+  },
+  "singed/x13": {
+   "ad": "Aşınmış Gümüş",
+   "etiket": [
+    "pen",
+    "burn",
+    "skill"
+   ]
+  },
+  "singed/x14": {
+   "ad": "Zaun Sisi",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "singed/x15": {
+   "ad": "Yeşil Fitil",
+   "etiket": []
+  },
+  "singed/x16": {
+   "ad": "Kuru Damıtma",
+   "etiket": []
+  },
+  "singed/x17": {
+   "ad": "Güneşsiz Gün",
+   "etiket": [
+    "ap",
+    "burn",
+    "aoe"
+   ]
+  },
+  "singed/y1": {
+   "ad": "Kobay Derisi",
+   "etiket": [
+    "ap",
+    "hp"
+   ]
+  },
+  "singed/y2": {
+   "ad": "Demir Karaciğer",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "singed/y3": {
+   "ad": "Asitli Ter",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "singed/y4": {
+   "ad": "Bir Yudum Cesaret",
+   "etiket": [
+    "hp",
+    "heal"
+   ]
+  },
+  "singed/y5": {
+   "ad": "Gülle Atma",
+   "etiket": [
+    "spell",
+    "hp",
+    "aoe"
+   ]
+  },
+  "singed/y6": {
+   "ad": "Titreyen İbre",
+   "etiket": [
+    "all"
+   ]
+  },
+  "singed/y7": {
+   "ad": "Yanan Kazan",
+   "etiket": [
+    "itemfx",
+    "burn",
+    "skill"
+   ]
+  },
+  "singed/y8": {
+   "ad": "Kapalı Kapak",
+   "etiket": [
+    "hp",
+    "shield",
+    "dr",
+    "all"
+   ]
+  },
+  "singed/y9": {
+   "ad": "Açık Kapak",
+   "etiket": [
+    "hp",
+    "aoe",
+    "ah"
+   ]
+  },
+  "singed/y10": {
+   "ad": "Çatlak Kapak",
+   "etiket": [
+    "hp",
+    "aoe",
+    "all"
+   ]
+  },
+  "singed/y11": {
+   "ad": "Ciğerdeki Pas",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "singed/y12": {
+   "ad": "Bakır Plaka",
+   "etiket": [
+    "ap",
+    "armor",
+    "mr",
+    "shield"
+   ]
+  },
+  "singed/y13": {
+   "ad": "Değişen Kan",
+   "etiket": [
+    "hp",
+    "heal",
+    "vamp",
+    "aoe"
+   ]
+  },
+  "singed/y14": {
+   "ad": "Kazan Patlıyor",
+   "etiket": [
+    "hp",
+    "cc",
+    "aoe"
+   ]
+  },
+  "singed/y15": {
+   "ad": "Tahliye Vanası",
+   "etiket": [
+    "shield",
+    "burn"
+   ]
+  },
+  "singed/y16": {
+   "ad": "Otoklav",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "singed/y17": {
+   "ad": "Bir Numaralı Kobay",
+   "etiket": [
+    "hp",
+    "burn",
+    "aoe"
+   ]
+  },
+  "singed/z1": {
+   "ad": "Islak Çizme",
+   "etiket": [
+    "ms"
+   ]
+  },
+  "singed/z2": {
+   "ad": "Acele Güce Dönüşür",
+   "etiket": [
+    "ms",
+    "all"
+   ]
+  },
+  "singed/z3": {
+   "ad": "Hamal Eli",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "singed/z4": {
+   "ad": "Bilekteki İğne",
+   "etiket": [
+    "as"
+   ]
+  },
+  "singed/z5": {
+   "ad": "Prova Edilmiş Düşüş",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit"
+   ]
+  },
+  "singed/z6": {
+   "ad": "Zehirli Dirsek",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "burn"
+   ]
+  },
+  "singed/z7": {
+   "ad": "Kaygan İz",
+   "etiket": [
+    "onhit",
+    "ms"
+   ]
+  },
+  "singed/z8": {
+   "ad": "Çiğneme Taktiği",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "singed/z9": {
+   "ad": "Ring Taktiği",
+   "etiket": [
+    "ap",
+    "as",
+    "atk"
+   ]
+  },
+  "singed/z10": {
+   "ad": "Kaçış Taktiği",
+   "etiket": [
+    "ap",
+    "shield",
+    "ms",
+    "all"
+   ]
+  },
+  "singed/z11": {
+   "ad": "Hava Koridoru",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "singed/z12": {
+   "ad": "Ara Sokaktan Kestirme",
+   "etiket": [
+    "as",
+    "ms"
+   ]
+  },
+  "singed/z13": {
+   "ad": "Laboratuvar Şoku",
+   "etiket": [
+    "onhit",
+    "itemfx",
+    "aoe",
+    "ah"
+   ]
+  },
+  "singed/z14": {
+   "ad": "Canavar Bovlingi",
+   "etiket": [
+    "ap",
+    "onhit",
+    "kill",
+    "aoe"
+   ]
+  },
+  "singed/z15": {
+   "ad": "Kaçış Virajı",
+   "etiket": [
+    "burn",
+    "cc"
+   ]
+  },
+  "singed/z16": {
+   "ad": "Zehirli Kestirme",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "singed/z17": {
+   "ad": "Zafer Turu",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "aoe",
+    "ms"
+   ]
+  },
+  "sion/root": {
+   "ad": "Savaş Hatırası",
+   "etiket": []
+  },
+  "sion/x1": {
+   "ad": "Yamalı Et",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "sion/x2": {
+   "ad": "Ölü Ağırlık",
+   "etiket": [
+    "ad",
+    "hp"
+   ]
+  },
+  "sion/x3": {
+   "ad": "Dolu Kazan",
+   "etiket": [
+    "ah",
+    "skill"
+   ]
+  },
+  "sion/x4": {
+   "ad": "Plaka Üstüne Plaka",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "sion/x5": {
+   "ad": "Kömürdeki Ruhlar",
+   "etiket": [
+    "hp",
+    "kill"
+   ]
+  },
+  "sion/x6": {
+   "ad": "Kurşun Ayaklar",
+   "etiket": [
+    "hp",
+    "aoe",
+    "ms"
+   ]
+  },
+  "sion/x7": {
+   "ad": "Egzoz Buharı",
+   "etiket": [
+    "hp",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "sion/x8": {
+   "ad": "Duvar Beden",
+   "etiket": [
+    "hp",
+    "dr",
+    "aoe",
+    "ah"
+   ]
+  },
+  "sion/x9": {
+   "ad": "Kor Beden",
+   "etiket": [
+    "itemfx",
+    "hp",
+    "aoe",
+    "skill"
+   ]
+  },
+  "sion/x10": {
+   "ad": "Koçbaşı Beden",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "aoe",
+    "skill"
+   ]
+  },
+  "sion/x11": {
+   "ad": "Yarılmış Ocak",
+   "etiket": [
+    "hp",
+    "cc",
+    "aoe",
+    "ah"
+   ]
+  },
+  "sion/x12": {
+   "ad": "Ruh Açlığı",
+   "etiket": [
+    "hp",
+    "heal",
+    "kill",
+    "mana"
+   ]
+  },
+  "sion/x13": {
+   "ad": "Yüz Ton",
+   "etiket": [
+    "itemfx",
+    "all"
+   ]
+  },
+  "sion/x14": {
+   "ad": "Kontrolden Çıkan Tren",
+   "etiket": [
+    "hp",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "sion/x15": {
+   "ad": "Demir Lokomotif",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "sion/x16": {
+   "ad": "Zırhlı Kazan",
+   "etiket": [
+    "shield",
+    "aoe"
+   ]
+  },
+  "sion/x17": {
+   "ad": "Etten Anıt",
+   "etiket": [
+    "atk",
+    "hp",
+    "kill",
+    "aoe"
+   ]
+  },
+  "sion/y1": {
+   "ad": "Paslı Ağız",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "sion/y2": {
+   "ad": "Açıktaki Kaburga",
+   "etiket": [
+    "armor",
+    "pen"
+   ]
+  },
+  "sion/y3": {
+   "ad": "Kalkan Kol",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "sion/y4": {
+   "ad": "Baltanın İvmesi",
+   "etiket": [
+    "itemfx",
+    "ah"
+   ]
+  },
+  "sion/y5": {
+   "ad": "Yer Yaran",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "sion/y6": {
+   "ad": "Çatlak Kafatası",
+   "etiket": [
+    "cc",
+    "all"
+   ]
+  },
+  "sion/y7": {
+   "ad": "Yüze Kükreme",
+   "etiket": [
+    "armor",
+    "aoe",
+    "shred"
+   ]
+  },
+  "sion/y8": {
+   "ad": "Sabırsız Balta",
+   "etiket": [
+    "ad",
+    "as",
+    "atk",
+    "aoe"
+   ]
+  },
+  "sion/y9": {
+   "ad": "Seçici Balta",
+   "etiket": [
+    "boss",
+    "skill"
+   ]
+  },
+  "sion/y10": {
+   "ad": "Obur Balta",
+   "etiket": [
+    "ad",
+    "crit",
+    "heal"
+   ]
+  },
+  "sion/y11": {
+   "ad": "Kemik Patlaması",
+   "etiket": [
+    "ad",
+    "kill",
+    "aoe"
+   ]
+  },
+  "sion/y12": {
+   "ad": "Saplanmış Ağız",
+   "etiket": [
+    "ad",
+    "spell",
+    "burn"
+   ]
+  },
+  "sion/y13": {
+   "ad": "Katil Madalyası",
+   "etiket": [
+    "ad",
+    "kill"
+   ]
+  },
+  "sion/y14": {
+   "ad": "Jarvan I'in Tacı",
+   "etiket": [
+    "ad",
+    "onhit"
+   ]
+  },
+  "sion/y15": {
+   "ad": "Deprem",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "sion/y16": {
+   "ad": "Fay Hattı",
+   "etiket": []
+  },
+  "sion/y17": {
+   "ad": "Noxus Darağacı",
+   "etiket": [
+    "ad",
+    "aoe",
+    "ah",
+    "all"
+   ]
+  },
+  "sion/z1": {
+   "ad": "Atmayan Nabız",
+   "etiket": [
+    "as"
+   ]
+  },
+  "sion/z2": {
+   "ad": "Demir Çene",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "sion/z3": {
+   "ad": "Sahipsiz Öfke",
+   "etiket": [
+    "as",
+    "ah"
+   ]
+  },
+  "sion/z4": {
+   "ad": "Ayin Çivileri",
+   "etiket": [
+    "ad",
+    "atk"
+   ]
+  },
+  "sion/z5": {
+   "ad": "Cesedin Uluması",
+   "etiket": [
+    "atk",
+    "onhit",
+    "all"
+   ]
+  },
+  "sion/z6": {
+   "ad": "Mezarcı Tırnakları",
+   "etiket": [
+    "atk",
+    "itemfx"
+   ]
+  },
+  "sion/z7": {
+   "ad": "Sinirlerin Hafızası",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "sion/z8": {
+   "ad": "Açlıktan Ölü",
+   "etiket": [
+    "ad",
+    "atk",
+    "hp",
+    "heal",
+    "vamp"
+   ]
+  },
+  "sion/z9": {
+   "ad": "Öfkeden Ölü",
+   "etiket": [
+    "as",
+    "atk",
+    "all"
+   ]
+  },
+  "sion/z10": {
+   "ad": "Ayakta Ölü",
+   "etiket": [
+    "as",
+    "atk",
+    "onhit",
+    "shield",
+    "dr",
+    "aoe"
+   ]
+  },
+  "sion/z11": {
+   "ad": "Görkemin Tadı",
+   "etiket": [
+    "ad",
+    "as",
+    "atk",
+    "kill"
+   ]
+  },
+  "sion/z12": {
+   "ad": "Ruh Mumu",
+   "etiket": [
+    "ad",
+    "atk",
+    "heal",
+    "burn"
+   ]
+  },
+  "sion/z13": {
+   "ad": "Yumruk Üstüne Yumruk",
+   "etiket": [
+    "as",
+    "all"
+   ]
+  },
+  "sion/z14": {
+   "ad": "Fazla Kol",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "sion/z15": {
+   "ad": "Ölümden Önce Görkem",
+   "etiket": [
+    "ad",
+    "atk",
+    "hp",
+    "vamp",
+    "aoe"
+   ]
+  },
+  "sion/z16": {
+   "ad": "Toplu Mezar",
+   "etiket": [
+    "ad",
+    "kill",
+    "aoe"
+   ]
+  },
+  "sion/z17": {
+   "ad": "Bölünen Şekerleme",
+   "etiket": [
+    "as",
+    "atk",
+    "dr",
+    "all"
+   ]
+  },
+  "twitch/root": {
+   "ad": "Ölümcül Zehir",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "twitch/x1": {
+   "ad": "Sağlam Atış",
+   "etiket": []
+  },
+  "twitch/x2": {
+   "ad": "Tırtıklı Uç",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "twitch/x3": {
+   "ad": "Can Alıcı Nokta",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "twitch/x4": {
+   "ad": "Atış Temposu",
+   "etiket": [
+    "as"
+   ]
+  },
+  "twitch/x5": {
+   "ad": "Şaşmaz Atış",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "twitch/x6": {
+   "ad": "Hızlı Çekiş",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "twitch/x7": {
+   "ad": "Uzun Nişan",
+   "etiket": []
+  },
+  "twitch/x8": {
+   "ad": "İz Sürücü",
+   "etiket": []
+  },
+  "twitch/x9": {
+   "ad": "Ritim",
+   "etiket": [
+    "as"
+   ]
+  },
+  "twitch/x10": {
+   "ad": "Rögar Nişancısı",
+   "etiket": [
+    "atk",
+    "onhit",
+    "crit"
+   ]
+  },
+  "twitch/x11": {
+   "ad": "Derin Kesik",
+   "etiket": [
+    "ad",
+    "atk",
+    "aoe"
+   ]
+  },
+  "twitch/x12": {
+   "ad": "Delip Geçme",
+   "etiket": []
+  },
+  "twitch/x13": {
+   "ad": "Ateş Hattı",
+   "etiket": []
+  },
+  "twitch/x14": {
+   "ad": "Serseri Kurşunlar",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "twitch/x15": {
+   "ad": "Kasa Hırsızı",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "twitch/x16": {
+   "ad": "Hayalet Ateşi",
+   "etiket": [
+    "burn"
+   ]
+  },
+  "twitch/x17": {
+   "ad": "Ok Yağmuru",
+   "etiket": [
+    "ad",
+    "atk",
+    "crit",
+    "aoe"
+   ]
+  },
+  "twitch/y1": {
+   "ad": "Salgın Hastalık",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y2": {
+   "ad": "Kuluçka",
+   "etiket": []
+  },
+  "twitch/y3": {
+   "ad": "Enjeksiyon",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y4": {
+   "ad": "Ağı",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y5": {
+   "ad": "Fünye",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y6": {
+   "ad": "Demleme",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y7": {
+   "ad": "Kritik Reaksiyon",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "twitch/y8": {
+   "ad": "Metastaz",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "twitch/y9": {
+   "ad": "Reaktif",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "twitch/y10": {
+   "ad": "Yavaş Mayalanma",
+   "etiket": [
+    "itemfx",
+    "heal",
+    "burn"
+   ]
+  },
+  "twitch/y11": {
+   "ad": "Mutasyon",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y12": {
+   "ad": "Reflü",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "twitch/y13": {
+   "ad": "Çözücü",
+   "etiket": [
+    "ap",
+    "mr"
+   ]
+  },
+  "twitch/y14": {
+   "ad": "Asit Bombası",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y15": {
+   "ad": "Sıfır Numaralı Hasta",
+   "etiket": [
+    "ap",
+    "ad",
+    "burn"
+   ]
+  },
+  "twitch/y16": {
+   "ad": "Ölüm Saati",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "twitch/y17": {
+   "ad": "Epidemi",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn",
+    "kill",
+    "aoe"
+   ]
+  },
+  "twitch/z1": {
+   "ad": "Çöplük Midesi",
+   "etiket": [
+    "ad",
+    "hp"
+   ]
+  },
+  "twitch/z2": {
+   "ad": "Kemirgen Dişleri",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "twitch/z3": {
+   "ad": "Peynir Burnu",
+   "etiket": [
+    "as",
+    "ah"
+   ]
+  },
+  "twitch/z4": {
+   "ad": "Yara Yalayan",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "twitch/z5": {
+   "ad": "Temas Vebası",
+   "etiket": [
+    "ad",
+    "onhit"
+   ]
+  },
+  "twitch/z6": {
+   "ad": "Rögar Hamlesi",
+   "etiket": [
+    "as",
+    "atk",
+    "hp",
+    "shield"
+   ]
+  },
+  "twitch/z7": {
+   "ad": "Rögar Kapağı",
+   "etiket": [
+    "ad",
+    "armor"
+   ]
+  },
+  "twitch/z8": {
+   "ad": "Kavgacı Fare",
+   "etiket": [
+    "atk",
+    "onhit",
+    "dr"
+   ]
+  },
+  "twitch/z9": {
+   "ad": "Aç Yavrular",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "twitch/z10": {
+   "ad": "Laboratuvar Faresi",
+   "etiket": [
+    "onhit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "twitch/z11": {
+   "ad": "Fare Fıçısı",
+   "etiket": [
+    "ad",
+    "hp",
+    "aoe"
+   ]
+  },
+  "twitch/z12": {
+   "ad": "Küflü Peynir",
+   "etiket": [
+    "hp",
+    "heal",
+    "kill",
+    "all"
+   ]
+  },
+  "twitch/z13": {
+   "ad": "Kemiğe Kadar Kemir",
+   "etiket": [
+    "atk",
+    "burn",
+    "shred"
+   ]
+  },
+  "twitch/z14": {
+   "ad": "Yavruların Patlaması",
+   "etiket": [
+    "ad",
+    "onhit",
+    "spell",
+    "hp",
+    "aoe",
+    "ah"
+   ]
+  },
+  "twitch/z15": {
+   "ad": "Çöplüğün Kralı",
+   "etiket": [
+    "ad",
+    "onhit",
+    "hp",
+    "aoe"
+   ]
+  },
+  "twitch/z16": {
+   "ad": "Karanlıkta Bin Göz",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "twitch/z17": {
+   "ad": "Bodrum Salgını",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "aoe",
+    "ah",
+    "all"
+   ]
+  },
+  "yasuo/root": {
+   "ad": "Rüzgârdaki Mürekkep",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "yasuo/x1": {
+   "ad": "Aşınmış Kabza",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "yasuo/x2": {
+   "ad": "Yoldaki Flüt",
+   "etiket": [
+    "as"
+   ]
+  },
+  "yasuo/x3": {
+   "ad": "Hasagi!",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "yasuo/x4": {
+   "ad": "Bir Yudum Sake",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "yasuo/x5": {
+   "ad": "Art Arda İki Çekiş",
+   "etiket": [
+    "atk"
+   ]
+  },
+  "yasuo/x6": {
+   "ad": "Şüphesiz Niyet",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "yasuo/x7": {
+   "ad": "Arkadan Esen Rüzgâr",
+   "etiket": [
+    "as"
+   ]
+  },
+  "yasuo/x8": {
+   "ad": "Yalın Kılıç Stili",
+   "etiket": [
+    "atk",
+    "onhit",
+    "crit"
+   ]
+  },
+  "yasuo/x9": {
+   "ad": "Girdap Stili",
+   "etiket": [
+    "ad",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "yasuo/x10": {
+   "ad": "Serbest Adım Stili",
+   "etiket": [
+    "all"
+   ]
+  },
+  "yasuo/x11": {
+   "ad": "Yerden Kalkan Yaprak",
+   "etiket": [
+    "ad",
+    "crit",
+    "cc",
+    "aoe",
+    "all"
+   ]
+  },
+  "yasuo/x12": {
+   "ad": "Delip Geçen Nefes",
+   "etiket": [
+    "armor",
+    "pen"
+   ]
+  },
+  "yasuo/x13": {
+   "ad": "Affetmek Yok",
+   "etiket": [
+    "crit",
+    "kill"
+   ]
+  },
+  "yasuo/x14": {
+   "ad": "Sorye ge Ton!",
+   "etiket": [
+    "ad",
+    "onhit",
+    "crit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "yasuo/x15": {
+   "ad": "Rüzgârın İmzası",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "yasuo/x16": {
+   "ad": "Kesintisiz Çizgi",
+   "etiket": [
+    "ms"
+   ]
+  },
+  "yasuo/x17": {
+   "ad": "Sıfıra On",
+   "etiket": [
+    "ad",
+    "as",
+    "kill",
+    "aoe",
+    "ah",
+    "all"
+   ]
+  },
+  "yasuo/y1": {
+   "ad": "Yoldaki Taş",
+   "etiket": [
+    "ad",
+    "hp"
+   ]
+  },
+  "yasuo/y2": {
+   "ad": "Açık Göğüs",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "yasuo/y3": {
+   "ad": "İnatçı Duvar",
+   "etiket": [
+    "hp",
+    "shield",
+    "ah"
+   ]
+  },
+  "yasuo/y4": {
+   "ad": "Demir Omuzluk",
+   "etiket": [
+    "ad",
+    "atk",
+    "hp",
+    "armor"
+   ]
+  },
+  "yasuo/y5": {
+   "ad": "İten Duvar",
+   "etiket": [
+    "ad",
+    "hp",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "yasuo/y6": {
+   "ad": "Patlayan Akış",
+   "etiket": [
+    "ad",
+    "shield",
+    "aoe"
+   ]
+  },
+  "yasuo/y7": {
+   "ad": "Kılıçtaki Ağırlık",
+   "etiket": [
+    "crit",
+    "hp",
+    "skill"
+   ]
+  },
+  "yasuo/y8": {
+   "ad": "Durgun Rüzgâr",
+   "etiket": [
+    "hp",
+    "shield",
+    "all"
+   ]
+  },
+  "yasuo/y9": {
+   "ad": "Karşı Rüzgâr",
+   "etiket": [
+    "onhit",
+    "hp",
+    "armor",
+    "shield",
+    "dr",
+    "aoe",
+    "all"
+   ]
+  },
+  "yasuo/y10": {
+   "ad": "Yan Rüzgâr",
+   "etiket": [
+    "hp",
+    "shield",
+    "skill"
+   ]
+  },
+  "yasuo/y11": {
+   "ad": "Kılıcın Ağzındaki Kalkan",
+   "etiket": [
+    "ad",
+    "hp",
+    "shield"
+   ]
+  },
+  "yasuo/y12": {
+   "ad": "Dağ Eğilmez",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "yasuo/y13": {
+   "ad": "Ağır Kasırga",
+   "etiket": [
+    "ad",
+    "hp",
+    "cc",
+    "aoe"
+   ]
+  },
+  "yasuo/y14": {
+   "ad": "Dağın Düşüşü",
+   "etiket": [
+    "ad",
+    "hp",
+    "shield",
+    "aoe",
+    "ah"
+   ]
+  },
+  "yasuo/y15": {
+   "ad": "Boranın Gözü",
+   "etiket": [
+    "cc"
+   ]
+  },
+  "yasuo/y16": {
+   "ad": "Rüzgâr Odası",
+   "etiket": []
+  },
+  "yasuo/y17": {
+   "ad": "Sakin Göz",
+   "etiket": [
+    "ad",
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "yasuo/z1": {
+   "ad": "İhtiyar Souma'nın Dersi",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "yasuo/z2": {
+   "ad": "Dağ Havası",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "yasuo/z3": {
+   "ad": "Havadan Kılıç",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "yasuo/z4": {
+   "ad": "Ağırlıksız Kesik",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "yasuo/z5": {
+   "ad": "Havadaki Yırtık",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "yasuo/z6": {
+   "ad": "Akıntının Hızı",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "yasuo/z7": {
+   "ad": "Sayan Rüzgârlar",
+   "etiket": [
+    "ap",
+    "spell"
+   ]
+  },
+  "yasuo/z8": {
+   "ad": "Güneyin Sıcak Rüzgârı",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "yasuo/z9": {
+   "ad": "Kuzeyin Keskin Rüzgârı",
+   "etiket": [
+    "pen",
+    "skill"
+   ]
+  },
+  "yasuo/z10": {
+   "ad": "Denizin Aç Rüzgârı",
+   "etiket": [
+    "ap",
+    "onhit",
+    "aoe"
+   ]
+  },
+  "yasuo/z11": {
+   "ad": "Hortumun Ağzı",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "yasuo/z12": {
+   "ad": "Serçe Adımı",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "ms"
+   ]
+  },
+  "yasuo/z13": {
+   "ad": "Kapalı Gökyüzü",
+   "etiket": [
+    "cc",
+    "all"
+   ]
+  },
+  "yasuo/z14": {
+   "ad": "Fırtınanın Çocuğu",
+   "etiket": [
+    "ap",
+    "onhit",
+    "spell",
+    "aoe",
+    "ah"
+   ]
+  },
+  "yasuo/z15": {
+   "ad": "Kesilmiş Bin Yaprak",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "yasuo/z16": {
+   "ad": "Yürüyen Tayfun",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe"
+   ]
+  },
+  "yasuo/z17": {
+   "ad": "Souma'nın Son Nefesi",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "yone/root": {
+   "ad": "İkiye Bölen Kesik",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "yone/x1": {
+   "ad": "Aç Çelik",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "yone/x2": {
+   "ad": "Çifte Tempo",
+   "etiket": [
+    "as"
+   ]
+  },
+  "yone/x3": {
+   "ad": "Sivri Uç",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "yone/x4": {
+   "ad": "Demir Susuzluğu",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "yone/x5": {
+   "ad": "Dönüş Kesiği",
+   "etiket": [
+    "ad",
+    "aoe"
+   ]
+  },
+  "yone/x6": {
+   "ad": "Jilet Gibi",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "yone/x7": {
+   "ad": "Hafif El",
+   "etiket": [
+    "as",
+    "ah"
+   ]
+  },
+  "yone/x8": {
+   "ad": "Çelik Duruşu",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "yone/x9": {
+   "ad": "Rüzgâr Duruşu",
+   "etiket": [
+    "onhit",
+    "skill"
+   ]
+  },
+  "yone/x10": {
+   "ad": "Cellat Duruşu",
+   "etiket": [
+    "crit",
+    "all"
+   ]
+  },
+  "yone/x11": {
+   "ad": "Kızıl Yırtık",
+   "etiket": [
+    "ad",
+    "crit",
+    "burn"
+   ]
+  },
+  "yone/x12": {
+   "ad": "Dilimlenmiş Zırh",
+   "etiket": [
+    "crit",
+    "shred"
+   ]
+  },
+  "yone/x13": {
+   "ad": "Sonsuz Dans",
+   "etiket": [
+    "as",
+    "kill"
+   ]
+  },
+  "yone/x14": {
+   "ad": "İkizlerin Mührü",
+   "etiket": [
+    "ad",
+    "ah"
+   ]
+  },
+  "yone/x15": {
+   "ad": "Kırık Ay",
+   "etiket": []
+  },
+  "yone/x16": {
+   "ad": "Çifte Tutulma",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "yone/x17": {
+   "ad": "Bin Kesik",
+   "etiket": [
+    "ad",
+    "atk",
+    "crit",
+    "aoe"
+   ]
+  },
+  "yone/y1": {
+   "ad": "Hafif Ruh",
+   "etiket": [
+    "ah"
+   ]
+  },
+  "yone/y2": {
+   "ad": "Öte Yanın Derisi",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "yone/y3": {
+   "ad": "Sözleşme İzi",
+   "etiket": [
+    "atk",
+    "all"
+   ]
+  },
+  "yone/y4": {
+   "ad": "Bir Yudum Kan",
+   "etiket": [
+    "vamp"
+   ]
+  },
+  "yone/y5": {
+   "ad": "Kızıl Yarık",
+   "etiket": [
+    "ad",
+    "hp",
+    "all"
+   ]
+  },
+  "yone/y6": {
+   "ad": "Oni Derisi",
+   "etiket": [
+    "armor",
+    "mr"
+   ]
+  },
+  "yone/y7": {
+   "ad": "İsabet Yankısı",
+   "etiket": [
+    "atk",
+    "onhit"
+   ]
+  },
+  "yone/y8": {
+   "ad": "Doymaz Biçim",
+   "etiket": [
+    "as",
+    "heal",
+    "all"
+   ]
+  },
+  "yone/y9": {
+   "ad": "Sarsılmaz Biçim",
+   "etiket": [
+    "hp",
+    "shield",
+    "dr"
+   ]
+  },
+  "yone/y10": {
+   "ad": "İntikamcı Biçim",
+   "etiket": [
+    "as",
+    "hp",
+    "heal",
+    "all"
+   ]
+  },
+  "yone/y11": {
+   "ad": "Hatırlayan Kesik",
+   "etiket": [
+    "ad",
+    "onhit"
+   ]
+  },
+  "yone/y12": {
+   "ad": "Sıkı Düğüm",
+   "etiket": [
+    "atk",
+    "cc",
+    "all"
+   ]
+  },
+  "yone/y13": {
+   "ad": "Son Çizgi",
+   "etiket": [
+    "hp",
+    "shield"
+   ]
+  },
+  "yone/y14": {
+   "ad": "Bulaşıcı Kader",
+   "etiket": [
+    "onhit",
+    "spell",
+    "vamp",
+    "cc"
+   ]
+  },
+  "yone/y15": {
+   "ad": "Ölülerin Kapısı",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "yone/y16": {
+   "ad": "Gölge Bağı",
+   "etiket": [
+    "shield"
+   ]
+  },
+  "yone/y17": {
+   "ad": "Ölümle Nikâh",
+   "etiket": [
+    "ad",
+    "atk",
+    "onhit",
+    "kill",
+    "aoe",
+    "ah"
+   ]
+  },
+  "yone/z1": {
+   "ad": "Kızıl Maske",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "yone/z2": {
+   "ad": "Azakana Fısıltısı",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "yone/z3": {
+   "ad": "Oyuk Kılıç",
+   "etiket": [
+    "skill"
+   ]
+  },
+  "yone/z4": {
+   "ad": "Kâğıttan Deri",
+   "etiket": [
+    "dr"
+   ]
+  },
+  "yone/z5": {
+   "ad": "Bataklık Ateşi",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "yone/z6": {
+   "ad": "Aç Maskeler",
+   "etiket": [
+    "ap",
+    "ah"
+   ]
+  },
+  "yone/z7": {
+   "ad": "Hapsolmuş Kor",
+   "etiket": [
+    "itemfx",
+    "burn"
+   ]
+  },
+  "yone/z8": {
+   "ad": "Salgın Anlaşması",
+   "etiket": [
+    "ap",
+    "burn"
+   ]
+  },
+  "yone/z9": {
+   "ad": "Ay Anlaşması",
+   "etiket": [
+    "ap",
+    "as",
+    "atk",
+    "aoe"
+   ]
+  },
+  "yone/z10": {
+   "ad": "Hiçlik Anlaşması",
+   "etiket": [
+    "pen",
+    "skill"
+   ]
+  },
+  "yone/z11": {
+   "ad": "Maskeler Alayı",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "yone/z12": {
+   "ad": "Mumdan Beden",
+   "etiket": [
+    "heal",
+    "burn",
+    "shred"
+   ]
+  },
+  "yone/z13": {
+   "ad": "İblisin Kahkahası",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe",
+    "ms"
+   ]
+  },
+  "yone/z14": {
+   "ad": "Alevler İçindeki Kader",
+   "etiket": [
+    "ap",
+    "onhit",
+    "spell",
+    "burn",
+    "ah"
+   ]
+  },
+  "yone/z15": {
+   "ad": "Serbest Kalan Azakana",
+   "etiket": [
+    "ap",
+    "atk",
+    "aoe"
+   ]
+  },
+  "yone/z16": {
+   "ad": "Yüz Mum",
+   "etiket": [
+    "ap",
+    "shield",
+    "aoe",
+    "ah"
+   ]
+  },
+  "yone/z17": {
+   "ad": "Ölüler Diyarı",
+   "etiket": [
+    "ap",
+    "kill",
+    "aoe"
+   ]
+  },
+  "zeri/root": {
+   "ad": "Alternatif Akım",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "zeri/x1": {
+   "ad": "Hafif Tetik",
+   "etiket": [
+    "as"
+   ]
+  },
+  "zeri/x2": {
+   "ad": "Yamalı Namlu",
+   "etiket": [
+    "ad"
+   ]
+  },
+  "zeri/x3": {
+   "ad": "Temiz Yaylım",
+   "etiket": [
+    "atk"
+   ]
+  },
+  "zeri/x4": {
+   "ad": "Entresol Şansı",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "zeri/x5": {
+   "ad": "Sıçrayan Kıvılcım",
+   "etiket": [
+    "ad",
+    "atk",
+    "aoe"
+   ]
+  },
+  "zeri/x6": {
+   "ad": "Yüksek Voltaj",
+   "etiket": [
+    "crit"
+   ]
+  },
+  "zeri/x7": {
+   "ad": "Dipsiz Şarjör",
+   "etiket": [
+    "as",
+    "crit"
+   ]
+  },
+  "zeri/x8": {
+   "ad": "Seri Devre",
+   "etiket": [
+    "atk",
+    "all"
+   ]
+  },
+  "zeri/x9": {
+   "ad": "Paralel Devre",
+   "etiket": [
+    "ad",
+    "crit",
+    "aoe"
+   ]
+  },
+  "zeri/x10": {
+   "ad": "Kısa Devre",
+   "etiket": [
+    "ad",
+    "atk",
+    "shield",
+    "ah"
+   ]
+  },
+  "zeri/x11": {
+   "ad": "Yansıyan Lazer",
+   "etiket": [
+    "ad",
+    "crit",
+    "aoe"
+   ]
+  },
+  "zeri/x12": {
+   "ad": "Kaçak Tesisat",
+   "etiket": [
+    "onhit",
+    "crit",
+    "aoe"
+   ]
+  },
+  "zeri/x13": {
+   "ad": "Bütün Zaun Benimle",
+   "etiket": [
+    "as",
+    "kill"
+   ]
+  },
+  "zeri/x14": {
+   "ad": "Şebeke Arızası",
+   "etiket": [
+    "ad",
+    "as",
+    "crit",
+    "aoe",
+    "ah"
+   ]
+  },
+  "zeri/x15": {
+   "ad": "Hızlı Tren",
+   "etiket": []
+  },
+  "zeri/x16": {
+   "ad": "Gece Ekspresi",
+   "etiket": []
+  },
+  "zeri/x17": {
+   "ad": "Saniyede Bin Volt",
+   "etiket": [
+    "ad",
+    "atk",
+    "crit",
+    "aoe"
+   ]
+  },
+  "zeri/y1": {
+   "ad": "Bakır Bobin",
+   "etiket": [
+    "ad",
+    "hp"
+   ]
+  },
+  "zeri/y2": {
+   "ad": "Manyetik Çizmeler",
+   "etiket": [
+    "as",
+    "ms"
+   ]
+  },
+  "zeri/y3": {
+   "ad": "Lastik Ceket",
+   "etiket": [
+    "hp"
+   ]
+  },
+  "zeri/y4": {
+   "ad": "Topraklama Kablosu",
+   "etiket": [
+    "atk",
+    "hp"
+   ]
+  },
+  "zeri/y5": {
+   "ad": "Sırttaki Dinamo",
+   "etiket": [
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "zeri/y6": {
+   "ad": "Elektrikli Gövde",
+   "etiket": [
+    "atk",
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "zeri/y7": {
+   "ad": "Tramvay Hızı",
+   "etiket": [
+    "hp",
+    "shield",
+    "ah",
+    "ms"
+   ]
+  },
+  "zeri/y8": {
+   "ad": "Tampon Modu",
+   "etiket": [
+    "atk",
+    "hp",
+    "cc",
+    "aoe"
+   ]
+  },
+  "zeri/y9": {
+   "ad": "Jeneratör Modu",
+   "etiket": [
+    "hp",
+    "dr",
+    "aoe"
+   ]
+  },
+  "zeri/y10": {
+   "ad": "Sapan Modu",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp"
+   ]
+  },
+  "zeri/y11": {
+   "ad": "Dolu Kondansatör",
+   "etiket": [
+    "atk",
+    "hp",
+    "shield",
+    "aoe"
+   ]
+  },
+  "zeri/y12": {
+   "ad": "Ninenin Sefer Tası",
+   "etiket": [
+    "hp",
+    "heal",
+    "kill"
+   ]
+  },
+  "zeri/y13": {
+   "ad": "Kalın Deri",
+   "etiket": [
+    "ad",
+    "armor",
+    "shield"
+   ]
+  },
+  "zeri/y14": {
+   "ad": "Acil Deşarj",
+   "etiket": [
+    "as",
+    "hp",
+    "shield",
+    "aoe",
+    "ah"
+   ]
+  },
+  "zeri/y15": {
+   "ad": "Mahalle Santrali",
+   "etiket": [
+    "atk",
+    "hp",
+    "shield",
+    "cc",
+    "aoe"
+   ]
+  },
+  "zeri/y16": {
+   "ad": "Kontrolden Çıkan Tramvay",
+   "etiket": [
+    "atk",
+    "hp",
+    "aoe",
+    "ms"
+   ]
+  },
+  "zeri/y17": {
+   "ad": "Etten Kemikten Batarya",
+   "etiket": [
+    "atk",
+    "onhit",
+    "hp",
+    "dr",
+    "aoe"
+   ]
+  },
+  "zeri/z1": {
+   "ad": "Büyülü Sigorta",
+   "etiket": [
+    "ap",
+    "ad"
+   ]
+  },
+  "zeri/z2": {
+   "ad": "Gümüş İletken",
+   "etiket": [
+    "ap"
+   ]
+  },
+  "zeri/z3": {
+   "ad": "Plazma Yaylımı",
+   "etiket": [
+    "atk"
+   ]
+  },
+  "zeri/z4": {
+   "ad": "Yedek Pil",
+   "etiket": [
+    "ms",
+    "all"
+   ]
+  },
+  "zeri/z5": {
+   "ad": "Tesla Bobini",
+   "etiket": [
+    "ap",
+    "atk",
+    "aoe"
+   ]
+  },
+  "zeri/z6": {
+   "ad": "Aşırı Isınmış Lazer",
+   "etiket": [
+    "ap",
+    "aoe",
+    "ah"
+   ]
+  },
+  "zeri/z7": {
+   "ad": "Aşırı Basınç",
+   "etiket": [
+    "itemfx",
+    "pen"
+   ]
+  },
+  "zeri/z8": {
+   "ad": "Sabit Neon",
+   "etiket": [
+    "ap",
+    "atk",
+    "spell"
+   ]
+  },
+  "zeri/z9": {
+   "ad": "Yanıp Sönen Neon",
+   "etiket": [
+    "ap",
+    "aoe"
+   ]
+  },
+  "zeri/z10": {
+   "ad": "Yanık Neon",
+   "etiket": [
+    "ap",
+    "atk",
+    "itemfx",
+    "burn"
+   ]
+  },
+  "zeri/z11": {
+   "ad": "İz Bırakan Kıvılcım",
+   "etiket": [
+    "ap",
+    "atk"
+   ]
+  },
+  "zeri/z12": {
+   "ad": "Uyduruk Hextech",
+   "etiket": [
+    "ap",
+    "itemfx",
+    "aoe",
+    "ah"
+   ]
+  },
+  "zeri/z13": {
+   "ad": "Mahallede Karartma",
+   "etiket": [
+    "ap",
+    "pen",
+    "kill",
+    "aoe"
+   ]
+  },
+  "zeri/z14": {
+   "ad": "Güç Sıçraması",
+   "etiket": [
+    "ap",
+    "atk",
+    "onhit",
+    "spell",
+    "aoe",
+    "ah"
+   ]
+  },
+  "zeri/z15": {
+   "ad": "Zaun Fırtınası",
+   "etiket": []
+  },
+  "zeri/z16": {
+   "ad": "Ters Paratoner",
+   "etiket": []
+  },
+  "zeri/z17": {
+   "ad": "Faraday Kafesi",
+   "etiket": [
+    "ap",
+    "cc",
+    "aoe"
+   ]
+  }
+ },
+ "esyalar": {
+  "Tahsildar": {
+   "tetik": "any",
+   "neyle_buyur": "",
+   "ne_verir": "exec,gold",
+   "etki": 1,
+   "elle": true
+  },
+  "Tırpan": {
+   "tetik": "attack",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Seraph'ın Şefkati": {
+   "tetik": "auto,lowhp",
+   "neyle_buyur": "mana",
+   "ne_verir": "ap,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Uğursuz Koruma": {
+   "tetik": "auto",
+   "neyle_buyur": "ap,hp",
+   "ne_verir": "ap",
+   "etki": 2,
+   "elle": true
+  },
+  "Atma'nın Hesaplaşması": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "crit",
+   "etki": 2,
+   "elle": true
+  },
+  "Hançer": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Navori Tezbıçağı": {
+   "tetik": "attack",
+   "neyle_buyur": "as",
+   "ne_verir": "haste",
+   "etki": 3,
+   "elle": true
+  },
+  "Hortlak Palası": {
+   "tetik": "start",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Doruk Sadağı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Senkronize Ruhlar": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Hextech Alternatörü": {
+   "tetik": "any",
+   "neyle_buyur": "",
+   "ne_verir": "boss,dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "Zhonya'nın Kumsaati": {
+   "tetik": "lowhp",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Peri Tılsımı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Doran'ın Yüzüğü": {
+   "tetik": "",
+   "neyle_buyur": "mana",
+   "ne_verir": "",
+   "etki": 1,
+   "elle": false
+  },
+  "Koruyucu Melek": {
+   "tetik": "lowhp",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Yıldırım Asası": {
+   "tetik": "any",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,boss,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Yaklaşan Kış": {
+   "tetik": "attack,spell",
+   "neyle_buyur": "mana",
+   "ne_verir": "hp",
+   "etki": 2,
+   "elle": true
+  },
+  "Doran'ın Yayı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Aksiyom Akımı": {
+   "tetik": "kill,ekill",
+   "neyle_buyur": "leth",
+   "ne_verir": "haste",
+   "etki": 2,
+   "elle": true
+  },
+  "Ölümsüz Kalkanyay": {
+   "tetik": "lowhp",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 1,
+   "elle": true
+  },
+  "Nişancı Yayı": {
+   "tetik": "onhit",
+   "neyle_buyur": "",
+   "ne_verir": "dmg,heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Çivili Zırh": {
+   "tetik": "hurt",
+   "neyle_buyur": "armor",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": true
+  },
+  "Warmog'un Zırhı": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "hp,heal",
+   "etki": 3,
+   "elle": true
+  },
+  "Savaş Beyinin Kanzırhı": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "ad",
+   "etki": 3,
+   "elle": true
+  },
+  "Maceracının Pazubendi": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 1,
+   "elle": false
+  },
+  "Şafağın Özü": {
+   "tetik": "auto",
+   "neyle_buyur": "mreg",
+   "ne_verir": "ap,hsp",
+   "etki": 2,
+   "elle": true
+  },
+  "Gündüz ve Gece": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ap,hp",
+   "ne_verir": "dmg,heal,onhit",
+   "etki": 2,
+   "elle": true
+  },
+  "Cıvalı Kuşak": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 1,
+   "elle": false
+  },
+  "Bandle Gaydası": {
+   "tetik": "cc",
+   "neyle_buyur": "",
+   "ne_verir": "as,ms",
+   "etki": 2,
+   "elle": true
+  },
+  "Yeşil Bariyer": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "boss,surv",
+   "etki": 1,
+   "elle": false
+  },
+  "Asırlık Sopa": {
+   "tetik": "auto,manacast",
+   "neyle_buyur": "mana",
+   "ne_verir": "ap,hp,heal,stack",
+   "etki": 2,
+   "elle": true
+  },
+  "Aşırı Büyük Sopa": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Mikael'in Lütfu": {
+   "tetik": "lowhp",
+   "neyle_buyur": "hsp",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": true
+  },
+  "Çizme": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Seyyah Çizmesi": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Atiklik Çizmeleri": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Çelik Kaplamalı Çizme": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 1,
+   "elle": true
+  },
+  "Ionia Çizmeleri": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": true
+  },
+  "Kristal Kolluk": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Bami'nin Alevi": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "aoe,burn,dmg,exec",
+   "etki": 1,
+   "elle": false
+  },
+  "Buzul Kalkan": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Hırpalayan": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Rün Pusulası": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "boss,stack",
+   "etki": 1,
+   "elle": false
+  },
+  "Akan Su Asası": {
+   "tetik": "heal",
+   "neyle_buyur": "",
+   "ne_verir": "ap,haste",
+   "etki": 2,
+   "elle": true
+  },
+  "Başmelek Asası": {
+   "tetik": "spell",
+   "neyle_buyur": "mana",
+   "ne_verir": "ap",
+   "etki": 2,
+   "elle": true
+  },
+  "Hiçlik Değneği": {
+   "tetik": "magic",
+   "neyle_buyur": "",
+   "ne_verir": "amp",
+   "etki": 1,
+   "elle": true
+  },
+  "Ebedi Yol": {
+   "tetik": "kill",
+   "neyle_buyur": "",
+   "ne_verir": "heal,amp",
+   "etki": 1,
+   "elle": true
+  },
+  "Kan Şarkısı": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,amp",
+   "etki": 2,
+   "elle": true
+  },
+  "Bombardıman Topu": {
+   "tetik": "energy,onhit",
+   "neyle_buyur": "",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": true
+  },
+  "Çeviklik Pelerini": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Negatron Pelerini": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kayıp Cilt": {
+   "tetik": "",
+   "neyle_buyur": "mana",
+   "ne_verir": "",
+   "etki": 1,
+   "elle": false
+  },
+  "Rabadon'un Şapkası": {
+   "tetik": "auto",
+   "neyle_buyur": "ap",
+   "ne_verir": "ap",
+   "etki": 3,
+   "elle": true
+  },
+  "Hayalet Pelerini": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Başgardiyanın Zırhı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 1,
+   "elle": false
+  },
+  "Antik Dönüştürücü": {
+   "tetik": "manacast",
+   "neyle_buyur": "ap,ad,mana,leth",
+   "ne_verir": "haste,heal",
+   "etki": 1,
+   "elle": false
+  },
+  "İyon Kıvılcımı": {
+   "tetik": "attack",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Rylai'nin Kristal Asası": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "slow",
+   "etki": 2,
+   "elle": true
+  },
+  "Vampirî Asa": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Yarık Gökyüzü": {
+   "tetik": "attack",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Gölgealev": {
+   "tetik": "magic",
+   "neyle_buyur": "ap",
+   "ne_verir": "amp",
+   "etki": 2,
+   "elle": true
+  },
+  "Celladın Çağrısı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "amp,heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Demirdiş Kırbacı": {
+   "tetik": "",
+   "neyle_buyur": "ad",
+   "ne_verir": "aoe,dmg,haste",
+   "etki": 1,
+   "elle": false
+  },
+  "Fırtınabiçen": {
+   "tetik": "energy,onhit",
+   "neyle_buyur": "",
+   "ne_verir": "dmg,ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Elektrikli Devirkılıcı": {
+   "tetik": "energy,onhit",
+   "neyle_buyur": "leth",
+   "ne_verir": "dmg,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Cıva Yatağan": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 0,
+   "elle": true
+  },
+  "Ruh Yeli": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Dev Kemeri": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Feleğin Külleri": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "burn,dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "Şeytani Külliyat": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Dikenli Yelek": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Canbiçen": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "crit,ad",
+   "ne_verir": "dmg,mana",
+   "etki": 2,
+   "elle": true
+  },
+  "Gece Tırpanı": {
+   "tetik": "any",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,ms",
+   "etki": 2,
+   "elle": true
+  },
+  "Orağın Bedeli": {
+   "tetik": "onhit",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,as,boss",
+   "etki": 3,
+   "elle": true
+  },
+  "Etyiyen": {
+   "tetik": "any",
+   "neyle_buyur": "",
+   "ne_verir": "shred,heal",
+   "etki": 3,
+   "elle": true
+  },
+  "Gerçekkılan": {
+   "tetik": "manacast",
+   "neyle_buyur": "mana",
+   "ne_verir": "amp,haste,heal",
+   "etki": 3,
+   "elle": true
+  },
+  "Zeke'nin Ahengi": {
+   "tetik": "ult",
+   "neyle_buyur": "",
+   "ne_verir": "dmg,aoe,slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Donmuş Yürek": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "surv,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Çelikyürek": {
+   "tetik": "attack",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,hp,stack,boss",
+   "etki": 3,
+   "elle": true
+  },
+  "Parçalanmış Kraliçe'nin Tacı": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Anathema'nın Zincirleri": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "surv,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Zincir Yelek": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Dokuma Zırh": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Ölü Adamın Zırhı": {
+   "tetik": "onhit",
+   "neyle_buyur": "",
+   "ne_verir": "dmg,ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Kanatlı Ayzırhı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Protoplazma Teçhizatı": {
+   "tetik": "lowhp",
+   "neyle_buyur": "armor,mr",
+   "ne_verir": "surv,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Draktharr'ın Gece Kılıcı": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "amp,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Vadiyaran": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "ap,amp,heal",
+   "etki": 3,
+   "elle": true
+  },
+  "Rün Oyucu": {
+   "tetik": "energy,onhit",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Düşgetiren": {
+   "tetik": "heal",
+   "neyle_buyur": "",
+   "ne_verir": "surv,dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Makber Çiçeği": {
+   "tetik": "ekill",
+   "neyle_buyur": "ap",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": true
+  },
+  "Yakut Kristal": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Safir Kristal": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kara Balta": {
+   "tetik": "phys",
+   "neyle_buyur": "",
+   "ne_verir": "shred",
+   "etki": 3,
+   "elle": true
+  },
+  "Dünyaların Ganimeti": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": true
+  },
+  "Ölümün Dansı": {
+   "tetik": "hurt,ekill",
+   "neyle_buyur": "ad",
+   "ne_verir": "surv,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Hayalet Dansçı": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "İblis Avcısı Oku": {
+   "tetik": "ult,attack",
+   "neyle_buyur": "crit",
+   "ne_verir": "as,dmg,haste",
+   "etki": 2,
+   "elle": true
+  },
+  "Nashor'un Dişi": {
+   "tetik": "onhit",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg",
+   "etki": 3,
+   "elle": true
+  },
+  "Öncünün Çantası": {
+   "tetik": "start,onhit",
+   "neyle_buyur": "hp",
+   "ne_verir": "surv,ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Sonsuz Çaresizlik": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,aoe,heal",
+   "etki": 3,
+   "elle": true
+  },
+  "Ezgi Diyademi": {
+   "tetik": "auto",
+   "neyle_buyur": "mana",
+   "ne_verir": "hsp,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Melanet": {
+   "tetik": "onhit",
+   "neyle_buyur": "ap,as",
+   "ne_verir": "dmg,shred",
+   "etki": 3,
+   "elle": true
+  },
+  "Tutulma": {
+   "tetik": "any,cc",
+   "neyle_buyur": "hp,ad",
+   "ne_verir": "dmg,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Luden'in Feryadı": {
+   "tetik": "spell",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,aoe",
+   "etki": 3,
+   "elle": true
+  },
+  "Helia'nın Yankıları": {
+   "tetik": "heal",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Ordu Kalkanı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Günateşi Kalkanı": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,aoe,burn",
+   "etki": 2,
+   "elle": true
+  },
+  "Değişken Miğfer": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Doran'ın Miğferi": {
+   "tetik": "onhit",
+   "neyle_buyur": "",
+   "ne_verir": "amp,dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "Kan Büyücüsünün Miğferi": {
+   "tetik": "auto",
+   "neyle_buyur": "vamp",
+   "ne_verir": "hp,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Atma'nın Mızrağı": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "ad",
+   "etki": 2,
+   "elle": true
+  },
+  "Doran'ın Kalkanı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Magma Kalkanı": {
+   "tetik": "hurt",
+   "neyle_buyur": "armor",
+   "ne_verir": "surv",
+   "etki": 3,
+   "elle": true
+  },
+  "Zincirli Eziciler": {
+   "tetik": "hurt",
+   "neyle_buyur": "hp",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Seher Kılıcı": {
+   "tetik": "attack",
+   "neyle_buyur": "hsp,ad,ap",
+   "ne_verir": "as,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "İlahların Kılıcı": {
+   "tetik": "crit",
+   "neyle_buyur": "crit",
+   "ne_verir": "amp",
+   "etki": 2,
+   "elle": true
+  },
+  "Mahvolmuş Kralın Kılıcı": {
+   "tetik": "onhit",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,boss,slow",
+   "etki": 3,
+   "elle": true
+  },
+  "TEK Kılıcı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Uzun Kılıç": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Bandle Camı Ayna": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Antik Golem'in Ruhu": {
+   "tetik": "hurt",
+   "neyle_buyur": "hp",
+   "ne_verir": "hp,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Kircheis Parçacığı": {
+   "tetik": "energy,onhit",
+   "neyle_buyur": "",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "İzci Sapanı": {
+   "tetik": "any",
+   "neyle_buyur": "",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "Hextech Füzekemer": {
+   "tetik": "auto",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,aoe",
+   "etki": 1,
+   "elle": true
+  },
+  "Hiddetbıçağı": {
+   "tetik": "onhit,attack",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Statikk Hançer": {
+   "tetik": "energy,onhit",
+   "neyle_buyur": "",
+   "ne_verir": "dmg,aoe,onhit",
+   "etki": 2,
+   "elle": true
+  },
+  "Ağırkan": {
+   "tetik": "attack",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": false
+  },
+  "Son Kış": {
+   "tetik": "auto,root",
+   "neyle_buyur": "mana",
+   "ne_verir": "hp,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Yun Tal Yabanokları": {
+   "tetik": "attack",
+   "neyle_buyur": "as",
+   "ne_verir": "crit,as,stack",
+   "etki": 2,
+   "elle": true
+  },
+  "Ufukgetiren": {
+   "tetik": "far",
+   "neyle_buyur": "",
+   "ne_verir": "amp,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Ebedi Açlık": {
+   "tetik": "auto,ekill",
+   "neyle_buyur": "ad",
+   "ne_verir": "haste,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Entropi Kudreti": {
+   "tetik": "root",
+   "neyle_buyur": "crit",
+   "ne_verir": "slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Doğanın Kudreti": {
+   "tetik": "hurt",
+   "neyle_buyur": "mr",
+   "ne_verir": "surv,ms",
+   "etki": 2,
+   "elle": true
+  },
+  "Üçlü Kuvvet": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,ms",
+   "etki": 3,
+   "elle": true
+  },
+  "Rüzgârın Hiddeti": {
+   "tetik": "auto",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Pırıltı": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Runaan'ın Kasırgası": {
+   "tetik": "attack",
+   "neyle_buyur": "as,ad",
+   "ne_verir": "aoe,onhit",
+   "etki": 3,
+   "elle": true
+  },
+  "Sinsi Pençe": {
+   "tetik": "auto",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,amp,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Karaçelik Pençe": {
+   "tetik": "onhit",
+   "neyle_buyur": "armor",
+   "ne_verir": "dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Alazcevher": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Hepbuz": {
+   "tetik": "auto",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,aoe,slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Umbra Mızrağı": {
+   "tetik": "start,attack",
+   "neyle_buyur": "leth",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": true
+  },
+  "Athene'nin Uğursuz Kâsesi": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Savaşçı Çizmeleri": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Açgözlü Çizmeleri": {
+   "tetik": "kill",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": true
+  },
+  "Ebedi Kılıç": {
+   "tetik": "crit",
+   "neyle_buyur": "crit",
+   "ne_verir": "amp",
+   "etki": 3,
+   "elle": true
+  },
+  "Kaniçen": {
+   "tetik": "auto",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,heal,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Sihiriçen": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 1,
+   "elle": false
+  },
+  "Deneysel Hexzırh": {
+   "tetik": "ult",
+   "neyle_buyur": "",
+   "ne_verir": "haste,as,ms",
+   "etki": 2,
+   "elle": true
+  },
+  "Hexgörü C44": {
+   "tetik": "attack",
+   "neyle_buyur": "",
+   "ne_verir": "amp",
+   "etki": 1,
+   "elle": true
+  },
+  "İtikatsız Hydra": {
+   "tetik": "onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Vahşi Hydra": {
+   "tetik": "onhit",
+   "neyle_buyur": "ad,vamp",
+   "ne_verir": "dmg,aoe,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Haşmetli Hydra": {
+   "tetik": "onhit",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Shurelya'nın Savaş Şarkısı": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Kibir": {
+   "tetik": "ekill",
+   "neyle_buyur": "",
+   "ne_verir": "ad,stack",
+   "etki": 1,
+   "elle": true
+  },
+  "Yasak İdol": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kozmik Hızlandırıcı": {
+   "tetik": "magic",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Zaz'Zak'ın Taşkını": {
+   "tetik": "spell",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,aoe,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Şahbaz Jak'Sho": {
+   "tetik": "auto",
+   "neyle_buyur": "armor,mr",
+   "ne_verir": "surv",
+   "etki": 3,
+   "elle": true
+  },
+  "Kinkou Jittesi": {
+   "tetik": "any",
+   "neyle_buyur": "hp,ad,ap",
+   "ne_verir": "dmg,boss,ms",
+   "etki": 3,
+   "elle": true
+  },
+  "Felaket Mücevheri": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Şövalyenin Adağı": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 3,
+   "elle": true
+  },
+  "Kara Mühür": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "stack",
+   "etki": 1,
+   "elle": false
+  },
+  "Mejai'nin Ruhyiyeni": {
+   "tetik": "kill,ekill",
+   "neyle_buyur": "",
+   "ne_verir": "ap,stack,ms",
+   "etki": 2,
+   "elle": true
+  },
+  "Tanrıça'nın Gözyaşı": {
+   "tetik": "spell,onhit",
+   "neyle_buyur": "mana",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "Guinsoo'nun Hiddeti": {
+   "tetik": "onhit,attack",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,as,onhit",
+   "etki": 3,
+   "elle": true
+  },
+  "Doran'ın Kılıcı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Youmuu'nun Hayaletkılıcı": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Kanlı Kılıç": {
+   "tetik": "auto",
+   "neyle_buyur": "leth",
+   "ne_verir": "as,leth",
+   "etki": 2,
+   "elle": true
+  },
+  "Shojin'in Mızrağı": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "amp,haste",
+   "etki": 3,
+   "elle": true
+  },
+  "Dominik Efendi'nin Hürmetleri": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "amp,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Fani Hatıratı": {
+   "tetik": "crit",
+   "neyle_buyur": "crit",
+   "ne_verir": "dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Gecenin Kıyısı": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 1,
+   "elle": true
+  },
+  "Aklın Sonu": {
+   "tetik": "onhit",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Kızıl Ionia Çizmeleri": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Dövüşçü Eldiveni": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Cehennem Ateşi Baltası": {
+   "tetik": "spell",
+   "neyle_buyur": "leth",
+   "ne_verir": "burn,dmg,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Ocakbağlı Baltası": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kandöken'in Laneti": {
+   "tetik": "magic",
+   "neyle_buyur": "",
+   "ne_verir": "shred",
+   "etki": 3,
+   "elle": true
+  },
+  "Habaset": {
+   "tetik": "ult",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,aoe,shred,haste",
+   "etki": 2,
+   "elle": true
+  },
+  "Donmuş Balyoz": {
+   "tetik": "onhit",
+   "neyle_buyur": "",
+   "ne_verir": "slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Manaveren": {
+   "tetik": "attack,spell",
+   "neyle_buyur": "mana",
+   "ne_verir": "ad",
+   "etki": 2,
+   "elle": true
+  },
+  "İmparatorun Fermanı": {
+   "tetik": "root",
+   "neyle_buyur": "",
+   "ne_verir": "amp,haste,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Malmortius'un Ağzı": {
+   "tetik": "lowhp",
+   "neyle_buyur": "ad",
+   "ne_verir": "surv,heal",
+   "etki": 1,
+   "elle": true
+  },
+  "Kara Delik Eldiveni": {
+   "tetik": "auto,root",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,aoe,hp,slow",
+   "etki": 2,
+   "elle": true
+  },
+  "Buzdoğan Eldiven": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,aoe,slow",
+   "etki": 2,
+   "elle": true
+  },
+  "Büyüsavar Pelerin": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Yıldızlı Gece Pelerini": {
+   "tetik": "hurt",
+   "neyle_buyur": "mr",
+   "ne_verir": "surv",
+   "etki": 3,
+   "elle": true
+  },
+  "Tezyürüyüş Çizmeleri": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ap,ad",
+   "etki": 1,
+   "elle": true
+  },
+  "Caulfield'ın Savaş Çekici": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Cehennem Maskesi": {
+   "tetik": "magic",
+   "neyle_buyur": "",
+   "ne_verir": "amp",
+   "etki": 2,
+   "elle": true
+  },
+  "Lanetli Maske": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "boss",
+   "etki": 1,
+   "elle": false
+  },
+  "Kraken Katili": {
+   "tetik": "onhit",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,boss",
+   "etki": 3,
+   "elle": true
+  },
+  "Demir Solari'nin Broşu": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv",
+   "etki": 1,
+   "elle": true
+  },
+  "Zindelik Broşu": {
+   "tetik": "cast",
+   "neyle_buyur": "",
+   "ne_verir": "ap,surv,ms",
+   "etki": 2,
+   "elle": true
+  },
+  "Zırhlı Atılım": {
+   "tetik": "hurt",
+   "neyle_buyur": "hp",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Morellonomikon": {
+   "tetik": "spell",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Muramana": {
+   "tetik": "onhit,spell",
+   "neyle_buyur": "mana",
+   "ne_verir": "ad,dmg",
+   "etki": 3,
+   "elle": true
+  },
+  "Madred'in Kanlı Pençesi": {
+   "tetik": "onhit",
+   "neyle_buyur": "as",
+   "ne_verir": "dmg,boss",
+   "etki": 3,
+   "elle": true
+  },
+  "Sömüren Bakış": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Fırsat": {
+   "tetik": "start",
+   "neyle_buyur": "leth",
+   "ne_verir": "leth,ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Semavi Muhalefet": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "İnfilak Küresi": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "amp",
+   "etki": 2,
+   "elle": true
+  },
+  "Bilinmezlik Küresi": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Işık Partikülü": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Merkür'ün Adımları": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Lich Boğan": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,as",
+   "etki": 3,
+   "elle": true
+  },
+  "Yenilenme Boncuğu": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Çetrefil": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "amp,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Kazma": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Hextech Silahkılıç": {
+   "tetik": "auto",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Gargoyl Taşzırhı": {
+   "tetik": "hurt",
+   "neyle_buyur": "hp",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Yılan Dişi": {
+   "tetik": "attack",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg",
+   "etki": 1,
+   "elle": true
+  },
+  "Randuin'in Alameti": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Suskun Söz": {
+   "tetik": "heal",
+   "neyle_buyur": "ap",
+   "ne_verir": "heal,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Ruh Örtüsü": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "haste",
+   "etki": 2,
+   "elle": true
+  },
+  "Denge Örtüsü": {
+   "tetik": "root",
+   "neyle_buyur": "",
+   "ne_verir": "amp,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Dişli Kama": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kimyasal Çürütücü": {
+   "tetik": "heal",
+   "neyle_buyur": "",
+   "ne_verir": "amp",
+   "etki": 2,
+   "elle": true
+  },
+  "Hisaryıkan": {
+   "tetik": "spell,attack",
+   "neyle_buyur": "leth",
+   "ne_verir": "dmg,boss,stack",
+   "etki": 2,
+   "elle": true
+  },
+  "Omurgakıran": {
+   "tetik": "onhit",
+   "neyle_buyur": "hp,ad",
+   "ne_verir": "dmg,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Hızkesen": {
+   "tetik": "onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,aoe",
+   "etki": 2,
+   "elle": true
+  },
+  "Turbo Kimyasal Tankı": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,aoe,slow",
+   "etki": 2,
+   "elle": true
+  },
+  "Serylda'nın Garezi": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "amp,slow",
+   "etki": 2,
+   "elle": true
+  },
+  "Kefaret": {
+   "tetik": "lowhp",
+   "neyle_buyur": "hsp",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": true
+  },
+  "Dinçleştirici Aytaşı": {
+   "tetik": "heal",
+   "neyle_buyur": "hsp",
+   "ne_verir": "heal,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Donuk Işıltı": {
+   "tetik": "auto",
+   "neyle_buyur": "hp",
+   "ne_verir": "dmg,aoe,burn",
+   "etki": 2,
+   "elle": true
+  },
+  "Kuyruk Tüyü": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Yıkım Ayini": {
+   "tetik": "cast",
+   "neyle_buyur": "crit,ap",
+   "ne_verir": "crit,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Kutluyas Rukern": {
+   "tetik": "hurt",
+   "neyle_buyur": "hp",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "İlahsindiren": {
+   "tetik": "cast,onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "dmg,heal,boss",
+   "etki": 3,
+   "elle": true
+  },
+  "Can Simidi": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Sihirbaz Pabuçları": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Sahir Pabuçları": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kanasusamış": {
+   "tetik": "attack",
+   "neyle_buyur": "vamp",
+   "ne_verir": "surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Ruh Gömleği": {
+   "tetik": "auto",
+   "neyle_buyur": "hsp,vamp",
+   "ne_verir": "heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Zaun Zincirkılıcı": {
+   "tetik": "phys",
+   "neyle_buyur": "",
+   "ne_verir": "amp",
+   "etki": 1,
+   "elle": true
+  },
+  "Çelik Mühür": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Sterak'ın Güvencesi": {
+   "tetik": "auto,lowhp",
+   "neyle_buyur": "hp",
+   "ne_verir": "ad,surv",
+   "etki": 2,
+   "elle": true
+  },
+  "Simbiyotik Pabuçlar": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "İkiz Gölge": {
+   "tetik": "auto",
+   "neyle_buyur": "",
+   "ne_verir": "slow",
+   "etki": 1,
+   "elle": true
+  },
+  "Ölümateşi Pençesi": {
+   "tetik": "magic",
+   "neyle_buyur": "ap",
+   "ne_verir": "dmg,amp,boss",
+   "etki": 2,
+   "elle": true
+  },
+  "Son Durak": {
+   "tetik": "onhit",
+   "neyle_buyur": "ad,ap,as",
+   "ne_verir": "dmg,surv,shred",
+   "etki": 3,
+   "elle": true
+  },
+  "Tiamat": {
+   "tetik": "onhit",
+   "neyle_buyur": "ad",
+   "ne_verir": "aoe,dmg",
+   "etki": 1,
+   "elle": false
+  },
+  "Fısıldayan Taç": {
+   "tetik": "attack,spell",
+   "neyle_buyur": "mana,hsp",
+   "ne_verir": "heal",
+   "etki": 1,
+   "elle": false
+  },
+  "Siyahateş Meşalesi": {
+   "tetik": "spell",
+   "neyle_buyur": "ap",
+   "ne_verir": "burn,dmg,ap",
+   "etki": 2,
+   "elle": true
+  },
+  "Kuvvet Kitabı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Liandry'nin Eziyeti": {
+   "tetik": "spell",
+   "neyle_buyur": "",
+   "ne_verir": "burn,dmg,amp,boss",
+   "etki": 3,
+   "elle": true
+  },
+  "Gündönümü Kızağı": {
+   "tetik": "cc",
+   "neyle_buyur": "",
+   "ne_verir": "heal,ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Tünelci": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Kızgın Buhurdanlık": {
+   "tetik": "heal,onhit",
+   "neyle_buyur": "as",
+   "ne_verir": "as,dmg",
+   "etki": 2,
+   "elle": true
+  },
+  "Son Fısıltı": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "İnfilak Değneği": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  },
+  "Banshee'nin Duvağı": {
+   "tetik": "hurt",
+   "neyle_buyur": "",
+   "ne_verir": "surv,ap",
+   "etki": 1,
+   "elle": true
+  },
+  "Erdem Işığı": {
+   "tetik": "ult",
+   "neyle_buyur": "hp",
+   "ne_verir": "hp,heal",
+   "etki": 2,
+   "elle": true
+  },
+  "Meltem": {
+   "tetik": "onhit",
+   "neyle_buyur": "",
+   "ne_verir": "ms",
+   "etki": 1,
+   "elle": true
+  },
+  "Coşku": {
+   "tetik": "",
+   "neyle_buyur": "",
+   "ne_verir": "",
+   "etki": 0,
+   "elle": false
+  }
+ },
+ "tetik_farki": [
+  [
+   "Helia'nın Yankıları",
+   "any",
+   "heal"
+  ],
+  [
+   "Ufukgetiren",
+   "spell",
+   "far"
+  ],
+  [
+   "Üçlü Kuvvet",
+   "attack",
+   "cast,onhit"
+  ],
+  [
+   "Kara Delik Eldiveni",
+   "onhit",
+   "auto,root"
+  ]
+ ]
+}

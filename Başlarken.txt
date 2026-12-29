@@ -1,0 +1,178 @@
+﻿LEGENDS IDLE COMPANION   /   v1.7.3   /   Windows x64
+Resmî olmayan Türkçe yardımcı uygulama
+Temel katalog 28 Aralık 2026
+
+BAŞLATMA
+Önce açık olan eski sürümü kapat. Sonra masaüstündeki Legends Idle Companion
+kısayolunu aç ya da bu klasördeki Legends Idle Companion v1.7.3.exe dosyasına çift
+tıkla. Kısayol bu dosyanın konumuna bağlı. Uygulamayı taşırsan kısayolu yenile.
+Bu yardımcı uygulama .NET Framework ve WPF ile çalışır. Codex, API anahtarı
+veya ek oturum açma gerekmez. Oyunun kendi oturumu tarama için açık olmalıdır.
+
+DANIŞMAN
+Benim build'im: 7 eşyanı seç ya da Top 15'ten, kendi ekipmanından veya resmî
+setten al. Uyum puanı, güçlü ve zayıf yönler, eşya önerileri, yetenek rotası ve
+sonraki adımlar çıkar. Build'de dene, öneriyi yalnız uygulamadaki build'e yazar.
+Top 15 analizi: ortak build türleri. İncele ile oyuncunun 7 eşyası açılır.
+Yetenek ağacı: hangi düğüme hangi sırayla kaç puan verileceği ve nedeni.
+Bilgi bankası: şampiyonlar, ağaçlar, eşyalar, eksik ve çelişen bilgiler.
+Bütün sonuçlar ÖNERİDİR, oyunda ölçülmedi. Takmadan önce Güç farkına bak.
+Dil: sağ üstte TR ve PT-BR düğmeleri. Ekrandan okuma Türkçe oyunla çalışır.
+Build'lerin danisman.xml dosyasında, diğer kayıtlarından ayrı saklanır.
+
+İLK 15   /   OYUNCU EKİPMANLARI
+Tarama yalnız sen başlatınca çalışır. Onur salonu, Güç, şampiyon ve ilk 15
+herkese açık profil dışında bir menüye basmaz. Pazarı okumaz.
+DİKKAT: Otomatik tarama oyunda kendisi tıklar ve henüz onaylı değildir. Ekip,
+son kararı bir geliştiricinin vereceğini yazdı. O zamana kadar Elle takip'i
+kullan. Elle takip oyunda hiçbir yere tıklamaz.
+1. Türkçe Legends Idle oyununu kendi Chrome uygulama penceresinde açık tut.
+2. İlk 15 sekmesinde şampiyonu seç ve İlk 15'i tara'ya bas.
+3. Bitene kadar oyun menülerini kullanma. Taramayı durdur hemen keser.
+4. Okunan her profil kaydedilir. Okunamayanlar sonuç satırında adıyla yazar.
+5. Her basışta sayım sıfırdan başlar, 15 oyuncunun hepsi yeniden okunur.
+Başlamadan önce oyunda açık kalan oyuncu profilini kapat.
+Artısı (+) olmayan bazı eşyaların kalite harfini oyun uygulamaya vermiyor. Bu
+eşyalarda kalite boş kalır, tahmin yazılmaz.
+Elle takip, oyunda hiçbir yere tıklamadan senin açtığın profilleri okur.
+Eski satırlar kendi tarihiyle kalır. Günün ilk değişikliğinden önceki kayıt
+Ilk15\Arsiv klasöründe saklanır.
+15'li karşılaştırma: oyuncuları sıra, Güç, seviye veya sana benzerliğe göre
+dizer. Kendi setini Ekrandan oku ile al. Kıyasla, eşya farkını ve eşit
+koşuldaki (A +0, aynı seviye) nitelik farkını gösterir. Bu fark tahmindir.
+Görünümler: Eşya kullanımı, Ortak dizilimler (2, 3 veya 4 eşyalık çekirdek),
+Yol eğilimi, profiller ve Benim setim. Yol eğilimi bir tahmindir. Oyun başka
+oyuncuların kabiliyet puanlarını göstermez.
+
+VERİ ETİKETLERİ
+GERÇEK   Ekrandan okunan veya senin ölçtüğün değer
+RESMÎ    Wiki tablosunda doğrudan yazan değer
+TAHMİN   Resmî formülle hesaplanan değer
+NOTUN    Pazarda görüp elle yazdığın fiyat
+
+EKRANDAN DOLDURMA
+Gelişim ve Farm formlarındaki düğmeler kendi ekranındaki seviye, XP, puan, Güç
+ve av analizini (H) forma yazar. Kontrol edip kaydetmek sana kalır. Av
+analizindeki süre ve saatlik XP yuvarlanmış olduğundan kazanç yaklaşıktır.
+
+FİYATLAR
+Satıcı fiyatları 28.12.2026 tarihli resmî wiki sayfalarından gelir. Oyuncu
+pazarı için herkese açık bir veri kaynağı bulunamadı ve pazar otomatik okunmaz.
+Eşya kıyasında Pazar fiyatı yaz ile kendi gördüğün fiyatı saklayabilirsin.
+Notlar fiyatlar.xml, son okunan ekipmanın ekipman.xml dosyasındadır.
+
+WİKİ SETLERİ
+Üstteki listede 19 şampiyon var. Her şampiyon için üç yol ve her yolda
+yedi eşya gösterilir. Bir karakterin wiki setlerinde ortak olan eşyalar
+kaç yolda kullanıldıklarıyla görünür. Bu sayılar oyuncu tercihlerini ölçmez.
+Ayrıntı düğmesi varsa sabit katalog değerlerini ve eşyanın wiki adresini
+gösterir. Seti kopyala ve Adı kopyala yalnızca seçtiğin metni panoya yazar.
+
+Bu sekme açıldığında seçilen şampiyonun herkese açık Türkçe wiki sayfası
+otomatik kontrol edilir. Son başarılı kontrol bir saatten yeniyse yerel kopya
+kullanılır. Sekme açık kaldığında saatlik kontrol sürer. Yenile, süreyi
+beklemeden denetler. Bağlantı kesildiğinde veya sayfa yapısı tanınmadığında
+son geçerli liste gösterilir. WikiSets klasörü kayıt dosyasının yanındadır.
+434 eşya görseli Türkçe wiki kataloğundan gelir ve exe içinde saklanır.
+Yeni bir ad katalogda yoksa görsel yerine boş bir simge gösterilebilir.
+Wiki içerikleri ile İlk 15 oyuncularının ekipmanları ayrı tutulur.
+
+İLK KULLANIM
+• Gelişim sekmesinde karakterini seç. Kayıt ekle ile
+  seviyeni gir. İstersen boş puan, güç ve birikimli XP de ekle.
+  Bilinmeyenleri boş bırak. Tarihi ve kaynağı seç. İkinci ölçümle
+  grafikteki değişimi gör. Nokta binlik, virgül ondalık ayırıcıdır.
+• Yalnızca istediğin değerleri yaz veya Ctrl+V ile ilgili alana yapıştır.
+  Av raporundan alınan veriler için kaynak listesinden av raporunu seç.
+  Ham rapor dosyası veya pano okunmaz. Ekrandan doldurma yalnız düğmeye basınca çalışır.
+
+BUILD PLANI
+1. Son kaydı al veya seviyeni ve boş puanını yaz. Hedefi seçip Rota oluştur'a bas.
+2. Harcanmış puan varsa Dağılımı düzenle'de oyundaki K ekranına bakarak
+   rütbeleri eşleştir. Yol listesinden üç dalı da düzenleyebilirsin.
+   Kök bir kez sayılır. Puanı hesapla, yazdığın rütbelere göre boş puanı bulur.
+3. Av şartlarını yalnızca oyunda tamamladıysan işaretle. Şart onayı elle yapılır.
+   Eşikleri, puan bütçesini ve birbirini kapatan seçenekleri uygulama denetler.
+   Planı kaydet. +1 rütbe yalnız yerel taslağı ilerletir.
+4. Öneriler, tam yol ve ardından kökü bitiren birer tercihtir. Daha hızlı zirve
+   rotası veya en yüksek hasar garantisi yok. Aynı anda bir hedef gösterilir.
+   Alternatif dalı elle düzenleyebilirsin. Kayıt kartı ile taslak ayrıdır.
+   Wiki'de tekil fiyatı verilmeyen eş rütbeler için toplam bedel rütbe sayısına
+   bölünür. Zirve 40 ve 60 puandır. Son kontrolü oyunun önizlemesinde yap.
+
+FARM KIYASI
+Aynı karakter için iki bölgede ayrı ayrı Av ekle. Mümkünse aynı ekipmanla ölç.
+Başlangıç ve bitiş sayaçlarını gir. Raporda yalnız kazanılan XP ve altın varsa
+ilk değeri 0, son değeri kazanım olarak yaz. Seviye atlayınca sıfırlanan XP
+çubuğunun iki değerini çıkarma. Takım toplamını tek karaktere mal etme.
+İksir maliyetini toplam altın olarak yaz. Zaten düşülmüşse veya iksir yoksa
+0 gir. Bilinmiyorsa boş bırak. Bu durumda net altın hesaplanmaz.
+Saatlik oran = ilgili kazanç × 60 / dakika. Net kazançtan iksir gideri düşülür.
+Bölge özeti, her ölçütü o ölçütün tam olduğu oturumların toplam süresine böler.
+EŞYA KIYASI
+Seviyeyi kontrol et. A ve B tarafında adla ara, eşyayı listeden seç.
+Kaliteyi, etkin kademeyi ve yükseltmeyi seç. Farklar B eksi A'dır.
+Başlangıç seçimleri karşılaştırma örneğidir, hesabının ekipmanı değildir.
+248 eşyanın A +0 referansları kullanılır. Referans kademesi veya niteliği
+açık olmayanlar dışarıda tutulmuştur. Sonuç, yuvarlanmış değerlerden tahmindir.
+Pasifler, yuvalar, uyarlanabilir güç dönüşümü, özel etkileşimler, toplam
+Güç ve DPS hesaplanmaz. Seçimlerin oyunda elde edilebilirliği doğrulanmaz.
+Bu ekran geçici bir hesap makinesidir. Karakter geçmişine eşya yazmaz.
+
+VERİ VE YEDEK
+%LOCALAPPDATA%\LegendsIdleCompanion\kayitlar.xml
+Her kayıtta önceki sürüm kayitlar.xml.bak dosyasına alınır. Bunlar düz metin
+yerel dosyalardır. Gizli bilgi ekleme. Elle yedeklemek için uygulama kapalıyken
+dosyaları kopyala. Geri yüklemek için önce mevcut dosyayı ayrı bir yere kopyala,
+ardından yedeği kayitlar.xml adıyla veri klasörüne kopyala.
+
+KAYNAKLAR
+Uygulamadaki Kaynaklar sekmesi ve eşya kartları kopyalanabilir adresler içerir.
+Wiki setleri listeleri çevrimiçi yenilenir. İlk 15 açık oyun ekranını okur.
+Diğer sekmeler
+temel katalogdaki sabit formülleri ve nitelikleri kullanır.
+https://wiki.legendsidle.lol/tr/arvores
+https://wiki.legendsidle.lol/tr/sistemas/clas-e-ranking
+https://wiki.legendsidle.lol/tr/sistemas/mercado
+https://wiki.legendsidle.lol/tr/atualizacoes
+https://wiki.legendsidle.lol/tr/arvores/aurelion-sol
+https://wiki.legendsidle.lol/tr/arvores/lulu
+https://wiki.legendsidle.lol/tr/arvores/yone
+https://wiki.legendsidle.lol/tr/arvores/zeri
+https://wiki.legendsidle.lol/sistemas/arvores
+https://wiki.legendsidle.lol/sistemas/cacada
+https://wiki.legendsidle.lol/sistemas/atributos
+https://wiki.legendsidle.lol/formulas/atributos-por-nivel
+https://wiki.legendsidle.lol/tr/zonas
+https://wiki.legendsidle.lol/tr/itens
+https://wiki.legendsidle.lol/tr/sistemas/qualidade
+https://wiki.legendsidle.lol/tr/sistemas/craft
+
+WEB SİTESİ (DENEME)
+Uygulamada sağ üstteki Siteyi aç'a bas. Kayıtların Site\yerel klasörüne yazılır
+ve site tarayıcında açılır. İnternete hiçbir şey gönderilmez. Yeni okumadan
+sonra tekrar basınca site güncellenir. Site klasörünü uygulamanın yanından ayırma.
+Sitede uygulamadaki yedi sekme vardır. Oyunu site okuyamaz, uygulama okur.
+Setini ve gelişim kayıtlarını sitede elle de girebilirsin. Sitede girdiklerin
+o tarayıcıda kalır, uygulamaya geri dönmez.
+Site yayınlanacaksa yerel klasörü yüklenmemelidir. Oyuncu adları içerir.
+Arkadaşların için kopya Site-Yayin klasöründedir: İlk 15 oyuncu adları olmadan
+girer, kendi kayıtların girmez. Yenilemek için önce Siteyi aç'a bas, sonra:
+python .\Kaynak\SiteVeri.py --paket   (bir kez: pip install pillow)
+Veriyi yenilemek için: python .\Kaynak\SiteVeri.py
+
+GELİŞTİRİCİ İÇİN
+Kaynak klasöründe C# kodu, WPF teması, simge, wiki.tsv, icons.tsv, sets.tsv ve market.tsv bulunur.
+Normal kullanımda yeniden derleme gerekmez. Uygulamayı kapatıp bu klasörde
+PowerShell ile .\Kaynak\Derle.ps1 çalıştırıldığında exe yeniden oluşturulur.
+Test kodu dağıtılan uygulamaya dahil değildir. Geliştirici kontrolleri
+için ayrı bir geçici klasörde aşağıdaki komutları çalıştırabilirsin.
+
+$dir = New-Item -ItemType Directory -Path (Join-Path $env:TEMP ([guid]::NewGuid()))
+$test = Join-Path $dir.FullName 'Check.exe'
+.\Kaynak\Derle.ps1 -Checks -OutputFile $test
+& $test --check $dir.FullName | Out-Null
+Get-Content (Join-Path $dir.FullName 'check-ok.txt')
+
+Kayıtlara dokunmadan denemek için ayrı veri klasörüyle aç:
+& '.\Legends Idle Companion v1.7.3.exe' --veri 'C:\Deneme'

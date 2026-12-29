@@ -1,0 +1,183 @@
+# Elle yazılan pasif profili. Kaynak: resmî eşya sayfalarındaki pasif metni (29.12.2026). Sayı değil, yorumdur.
+# ad | tetik | neyle büyür | ne verir | etki (0 yok, 1 küçük/koşullu, 2 orta, 3 build belirleyici)
+# tetik: onhit isabet, attack saldırı, spell yetenek isabeti, magic büyü hasarı, phys fiziksel hasar, cast yetenek kullanımı, manacast mana harcayan yetenek, any her vuruş,
+#        heal iyileştirme/kalkan, energy enerji, ult R, cc kontrol, root sabitleme, crit kritik, hurt darbe alınca, lowhp can azalınca, kill leş, ekill elit/boss leşi, start savaş başı, far uzak isabet, auto kendiliğinden
+Tahsildar|any||exec,gold|1
+Seraph'ın Şefkati|auto,lowhp|mana|ap,surv|2
+Uğursuz Koruma|auto|ap,hp|ap|2
+Atma'nın Hesaplaşması|auto|hp|crit|2
+Navori Tezbıçağı|attack|as|haste|3
+Hortlak Palası|start||ms|1
+Zhonya'nın Kumsaati|lowhp||surv|2
+Koruyucu Melek|lowhp||surv|2
+Yıldırım Asası|any|ap|dmg,boss,aoe|2
+Yaklaşan Kış|attack,spell|mana|hp|2
+Aksiyom Akımı|kill,ekill|leth|haste|2
+Ölümsüz Kalkanyay|lowhp||surv|1
+Çivili Zırh|hurt|armor|dmg|1
+Warmog'un Zırhı|auto|hp|hp,heal|3
+Savaş Beyinin Kanzırhı|auto|hp|ad|3
+Şafağın Özü|auto|mreg|ap,hsp|2
+Gündüz ve Gece|cast,onhit|ap,hp|dmg,heal,onhit|2
+Bandle Gaydası|cc||as,ms|2
+Asırlık Sopa|auto,manacast|mana|ap,hp,heal,stack|2
+Mikael'in Lütfu|lowhp|hsp|heal|1
+Akan Su Asası|heal||ap,haste|2
+Başmelek Asası|spell|mana|ap|2
+Hiçlik Değneği|magic||amp|1
+Kan Şarkısı|cast,onhit|ad|dmg,amp|2
+Bombardıman Topu|energy,onhit||dmg|1
+Rabadon'un Şapkası|auto|ap|ap|3
+İyon Kıvılcımı|attack|as|dmg,aoe|2
+Rylai'nin Kristal Asası|spell||slow|2
+Yarık Gökyüzü|attack|ad|dmg,heal|2
+Gölgealev|magic|ap|amp|2
+Fırtınabiçen|energy,onhit||dmg,ms|1
+Elektrikli Devirkılıcı|energy,onhit|leth|dmg,boss|2
+Cıva Yatağan|auto||ms|0
+Canbiçen|cast,onhit|crit,ad|dmg,mana|2
+Gece Tırpanı|any|ap|dmg,ms|2
+Orağın Bedeli|onhit|as|dmg,as,boss|3
+Etyiyen|any||shred,heal|3
+Gerçekkılan|manacast|mana|amp,haste,heal|3
+Zeke'nin Ahengi|ult||dmg,aoe,slow|1
+Donmuş Yürek|auto||surv,aoe|2
+Çelikyürek|attack|hp|dmg,hp,stack,boss|3
+Parçalanmış Kraliçe'nin Tacı|hurt||surv,boss|2
+Anathema'nın Zincirleri|auto||surv,boss|2
+Ölü Adamın Zırhı|onhit||dmg,ms|1
+Protoplazma Teçhizatı|lowhp|armor,mr|surv,heal|2
+Draktharr'ın Gece Kılıcı|spell||amp,boss|2
+Vadiyaran|auto|hp|ap,amp,heal|3
+Rün Oyucu|energy,onhit|ap|dmg|2
+Düşgetiren|heal||surv,dmg|2
+Makber Çiçeği|ekill|ap|heal|1
+Kara Balta|phys||shred|3
+Dünyaların Ganimeti|auto|||0
+Ölümün Dansı|hurt,ekill|ad|surv,heal|2
+Hayalet Dansçı|auto||ms|1
+İblis Avcısı Oku|ult,attack|crit|as,dmg,haste|2
+Nashor'un Dişi|onhit|ap|dmg|3
+Öncünün Çantası|start,onhit|hp|surv,ms|1
+Sonsuz Çaresizlik|auto|hp|dmg,aoe,heal|3
+Ezgi Diyademi|auto|mana|hsp,heal|2
+Melanet|onhit|ap,as|dmg,shred|3
+Tutulma|any,cc|hp,ad|dmg,surv|2
+Luden'in Feryadı|spell|ap|dmg,aoe|3
+Helia'nın Yankıları|heal||heal|2
+Günateşi Kalkanı|auto|hp|dmg,aoe,burn|2
+Değişken Miğfer|hurt||surv|2
+Kan Büyücüsünün Miğferi|auto|vamp|hp,heal|2
+Atma'nın Mızrağı|auto|hp|ad|2
+Magma Kalkanı|hurt|armor|surv|3
+Seher Kılıcı|attack|hsp,ad,ap|as,heal|2
+İlahların Kılıcı|crit|crit|amp|2
+Mahvolmuş Kralın Kılıcı|onhit|as|dmg,boss,slow|3
+Antik Golem'in Ruhu|hurt|hp|hp,heal|2
+Hextech Füzekemer|auto|ap|dmg,aoe|1
+Statikk Hançer|energy,onhit||dmg,aoe,onhit|2
+Son Kış|auto,root|mana|hp,surv|2
+Yun Tal Yabanokları|attack|as|crit,as,stack|2
+Ufukgetiren|far||amp,boss|2
+Ebedi Açlık|auto,ekill|ad|haste,heal|2
+Entropi Kudreti|root|crit|slow|1
+Doğanın Kudreti|hurt|mr|surv,ms|2
+Üçlü Kuvvet|cast,onhit|ad|dmg,ms|3
+Rüzgârın Hiddeti|auto|ad|dmg,boss|2
+Runaan'ın Kasırgası|attack|as,ad|aoe,onhit|3
+Sinsi Pençe|auto|ad|dmg,amp,boss|2
+Karaçelik Pençe|onhit|armor|dmg|2
+Hepbuz|auto|ap|dmg,aoe,slow|1
+Umbra Mızrağı|start,attack|leth|dmg|1
+Athene'nin Uğursuz Kâsesi|spell||heal|2
+Ebedi Kılıç|crit|crit|amp|3
+Kaniçen|auto|ad|dmg,heal,aoe|2
+Deneysel Hexzırh|ult||haste,as,ms|2
+Hexgörü C44|attack||amp|1
+İtikatsız Hydra|onhit|ad|dmg,aoe|2
+Vahşi Hydra|onhit|ad,vamp|dmg,aoe,heal|2
+Haşmetli Hydra|onhit|hp|dmg,aoe|2
+Shurelya'nın Savaş Şarkısı|auto||ms|1
+Kibir|ekill||ad,stack|1
+Kozmik Hızlandırıcı|magic||ms|1
+Zaz'Zak'ın Taşkını|spell|ap|dmg,aoe,boss|2
+Şahbaz Jak'Sho|auto|armor,mr|surv|3
+Kinkou Jittesi|any|hp,ad,ap|dmg,boss,ms|3
+Şövalyenin Adağı|auto||surv|3
+Mejai'nin Ruhyiyeni|kill,ekill||ap,stack,ms|2
+Guinsoo'nun Hiddeti|onhit,attack|as|dmg,as,onhit|3
+Youmuu'nun Hayaletkılıcı|auto||ms|1
+Kanlı Kılıç|auto|leth|as,leth|2
+Shojin'in Mızrağı|spell||amp,haste|3
+Dominik Efendi'nin Hürmetleri|auto||amp,boss|2
+Fani Hatıratı|crit|crit|dmg|2
+Gecenin Kıyısı|hurt||surv|1
+Aklın Sonu|onhit|as|dmg|2
+Cehennem Ateşi Baltası|spell|leth|burn,dmg,boss|2
+Kandöken'in Laneti|magic||shred|3
+Habaset|ult|ap|dmg,aoe,shred,haste|2
+Donmuş Balyoz|onhit||slow|1
+Manaveren|attack,spell|mana|ad|2
+İmparatorun Fermanı|root||amp,haste,boss|2
+Malmortius'un Ağzı|lowhp|ad|surv,heal|1
+Kara Delik Eldiveni|auto,root|hp|dmg,aoe,hp,slow|2
+Buzdoğan Eldiven|cast,onhit|ad|dmg,aoe,slow|2
+Yıldızlı Gece Pelerini|hurt|mr|surv|3
+Cehennem Maskesi|magic||amp|2
+Kraken Katili|onhit|as|dmg,boss|3
+Demir Solari'nin Broşu|hurt||surv|1
+Zindelik Broşu|cast||ap,surv,ms|2
+Morellonomikon|spell|ap|dmg|2
+Muramana|onhit,spell|mana|ad,dmg|3
+Madred'in Kanlı Pençesi|onhit|as|dmg,boss|3
+Fırsat|start|leth|leth,ms|1
+Semavi Muhalefet|hurt||surv,boss|2
+İnfilak Küresi|spell||amp|2
+Lich Boğan|cast,onhit|ap|dmg,as|3
+Çetrefil|auto||amp,boss|2
+Hextech Silahkılıç|auto|ap|dmg,slow|1
+Gargoyl Taşzırhı|hurt|hp|surv|2
+Yılan Dişi|attack|ad|dmg|1
+Randuin'in Alameti|auto||slow|1
+Suskun Söz|heal|ap|heal,surv|2
+Ruh Örtüsü|auto|hp|haste|2
+Denge Örtüsü|root||amp,aoe|2
+Kimyasal Çürütücü|heal||amp|2
+Hisaryıkan|spell,attack|leth|dmg,boss,stack|2
+Omurgakıran|onhit|hp,ad|dmg,boss|2
+Hızkesen|onhit|ad|dmg,aoe|2
+Turbo Kimyasal Tankı|auto|hp|dmg,aoe,slow|2
+Serylda'nın Garezi|spell||amp,slow|2
+Kefaret|lowhp|hsp|heal|1
+Dinçleştirici Aytaşı|heal|hsp|heal,surv|2
+Donuk Işıltı|auto|hp|dmg,aoe,burn|2
+Yıkım Ayini|cast|crit,ap|crit,surv|2
+Kutluyas Rukern|hurt|hp|surv|2
+İlahsindiren|cast,onhit|ad|dmg,heal,boss|3
+Kanasusamış|attack|vamp|surv|2
+Ruh Gömleği|auto|hsp,vamp|heal|2
+Zaun Zincirkılıcı|phys||amp|1
+Sterak'ın Güvencesi|auto,lowhp|hp|ad,surv|2
+İkiz Gölge|auto||slow|1
+Ölümateşi Pençesi|magic|ap|dmg,amp,boss|2
+Son Durak|onhit|ad,ap,as|dmg,surv,shred|3
+Siyahateş Meşalesi|spell|ap|burn,dmg,ap|2
+Liandry'nin Eziyeti|spell||burn,dmg,amp,boss|3
+Gündönümü Kızağı|cc||heal,ms|1
+Kızgın Buhurdanlık|heal,onhit|as|as,dmg|2
+Banshee'nin Duvağı|hurt||surv,ap|1
+Erdem Işığı|ult|hp|hp,heal|2
+Meltem|onhit||ms|1
+Çok Amaçlı|auto|||0
+Senkronize Ruhlar|auto||ms|1
+Seyyah Çizmesi|auto||ms|1
+Atiklik Çizmeleri|auto||ms|1
+Çelik Kaplamalı Çizme|hurt||surv|1
+Ionia Çizmeleri|auto|||0
+Ebedi Yol|kill||heal,amp|1
+Zincirli Eziciler|hurt|hp|surv|2
+Açgözlü Çizmeleri|kill||heal|1
+Kızıl Ionia Çizmeleri|spell||ms|1
+Tezyürüyüş Çizmeleri|auto||ap,ad|1
+Zırhlı Atılım|hurt|hp|surv|2
+Simbiyotik Pabuçlar|auto||ms|1

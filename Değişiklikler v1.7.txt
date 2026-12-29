@@ -1,0 +1,38 @@
+﻿LEGENDS IDLE COMPANION   /   v1.7, v1.7.1, v1.7.2 ve v1.7.3   /   29.12.2026
+
+v1.7.3   /   TARAMA OYUNCUDAN OYUNCUYA GEÇİYOR
+• Bir profilden diğerine geçerken ekran değiştiği için çıkan "Nesne başvurusu"
+  hatası taramayı durduruyordu. Artık ekran oturana kadar bekleyip yeniden okuyor.
+• Tek bir profil okunamazsa tarama durmuyor, kalan oyunculara devam ediyor.
+• Uygulamanın oyunda basabildiği düğmeler değişmedi.
+
+v1.7.2   /   İLK 15 OKUMASI DÜZELTİLDİ
+• Oyun 28 Aralık'ta oyuncu profili penceresini değiştirdi. Uygulama yeni pencereyi
+  tanımadığı için ilk oyuncuda duruyordu. Artık yeni pencereyi okuyor.
+• Elle takip de aynı okuyucuyu kullandığı için o da düzeldi.
+• Her basışta 15 oyuncu baştan, sıfırdan sayılır (testi eklendi).
+• Uygulamanın oyunda basabildiği düğmeler değişmedi.
+
+v1.7.1   /   GÖZÜ YORMAYAN RENKLER
+• Danışman'daki beyaz kartlar koyu ve yumuşak oldu. Yazılar kalın ve açık renk.
+• Parlak yeşil düğmeler bütün uygulamada biraz kısıldı.
+• Kaydırma çubuğu ve pencere başlığı koyu oldu.
+
+v1.7
+
+YENİ
+• Danışman sekmesi: Benim build'im, Top 15 analizi, Yetenek ağacı, Bilgi bankası.
+• "X yerine Y daha iyi olabilir" kartları: neden, ne kaybedersin, en az hangi kalite.
+• Her build için sıralı yetenek rotası. Oyuncuların gerçek puanları bilinmediğinden
+  hepsi ÖNERİ etiketlidir.
+• Türkçe ve Brezilya Portekizcesi (sağ üstte TR / PT-BR).
+• Resmî wikinin 1.108 sayfasından alınan veri: Veri klasörü.
+
+DEĞİŞEN
+• Yazılar daha kalın, soluk renkler daha açık.
+• Uyarlanabilir güç artık eşyanın seviyesiyle büyüyor.
+
+AYNI KALAN
+• Eski sekmeler ve kayıtların. Danışman kendi dosyasına yazar: danisman.xml
+
+Ayrıntı: Rapor v1.7.md
