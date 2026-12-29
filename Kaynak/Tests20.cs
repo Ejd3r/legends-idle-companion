@@ -57,7 +57,7 @@ partial class Desk {
   Key20 Go(){return new Key20(43,"Kullan"){On=()=>mode!="pasif"&&Text!="",Act=()=>{Uses++;if(mode!="sessiz")Sent=true;Move();if(mode=="kopuk")throw new System.Runtime.InteropServices.COMException();}};}
   INode[] GiftBox(){return new INode[]{F(41,"Hediye kodu"),new Key20(42,"Hediye kodu"){Edit=true,Get=()=>"",Put=s=>Gift++},K("Kullan",()=>Gift++)};}
   INode[] Inside(){
-   var win=new List<INode>{F(20,"",F(41,"Arkadaşlarını davet et"),K("Kapat",()=>{Closes++;Open_=false;if(mode=="yerine")Set_=false;})),F(41,Mail20),new Key20(42,"Bağlantın",F(41,"https://ornek.test/?ref=BENIMKOD"))};
+   var win=new List<INode>{F(20,"",F(41,"Arkadaşlarını davet et"),K(mode=="yazisiz-x"?"":"Kapat",()=>{Closes++;Open_=false;if(mode=="yerine")Set_=false;})),F(41,Mail20),F(20,"",F(41,"Bu bağlantıyı gönder"),new Key20(42,"Bağlantın",F(41,"https://ornek.test/?ref=BENIMKOD")){Edit=mode=="acik-baglanti",Get=()=>"BENIMKOD",Put=s=>Bad++})};
    win.AddRange(Baits());
    if(Sent||mode=="kutusuz")return win.ToArray();
    if(mode=="suresi-dolmus"){win.Add(F(20,"",F(41,"Davet kodum var"),F(41,"Süre doldu")));return win.ToArray();}
@@ -67,6 +67,8 @@ partial class Desk {
    else if(mode=="iki-dugme")win.AddRange(new INode[]{F(41,"Davet kodum var"),Box(),Go(),K("Kullan",()=>Bad++)});
    else if(mode=="ters")win.Add(F(20,"",Box(),Go(),F(41,"Davet kodum var")));
    else if(mode=="baska-bolum"){win.Add(F(20,"",F(41,"Kodunu seç"),new Key20(42,"Kodun"){Edit=true,Get=()=>"BENIMKOD",Put=s=>Bad++},K("Kullan",()=>Bad++)));win.Add(F(20,"",F(20,"",F(44,"Davet kodum var",F(41,"Davet kodum var")),F(41,"Son gün 05.01.2027")),F(20,"",F(20,"",Box()),Go())));}
+   else if(mode=="bitisik")win.Add(F(20,"",F(41,"Davet kodum var bitiş: 2.01.2027 18:40"),F(20,"",Box(),Go())));
+   else if(mode=="basliksiz")win.Add(F(20,"",F(41,"Davet kodum varmış"),Box(),Go()));
    else if(mode=="duz")win.AddRange(new INode[]{F(41,"Davet kodum var"),Box(),Go()});
    else if(mode=="etiket")win.Add(F(20,"",Box(),Go()));
    else win.Add(F(20,"",F(20,"",F(41,"Davet kodum var"),F(41,"Son gün 05.01.2027")),F(20,"",Box(),Go())));
@@ -84,13 +86,15 @@ partial class Desk {
   check(typeof(Desk).Assembly.GetType("Companion.Scanner")==null&&typeof(Desk).Assembly.GetType("Companion.Redeemer")!=null,"friend build: no top 15 scanner inside, only the invite code");
 #endif
   // Doğru yol: tek kapı, tek yazış, tek Kullan
-  foreach(var m in new[]{"normal","acik","titrek","gec","baska-bolum","duz","etiket","yazili","ayarlar","ayarlar-hesap","yerine","sekme","secenek","hesap"}){
+  foreach(var m in new[]{"normal","acik","titrek","gec","baska-bolum","duz","etiket","yazili","ayarlar","ayarlar-hesap","yerine","sekme","secenek","hesap","bitisik","acik-baglanti"}){
    var g=new Invite20(m);var end=Run20(g);
    if(end!=CodeEnd.Accepted||g.Uses!=1||g.Bad!=0||g.Gift!=0||g.Text!="MREJDER"||g.Writes!=(m=="yazili"?0:1)||g.Doors!=(m=="acik"?0:1)||g.Keys!=(m=="acik"||g.Own?0:1)||g.Tabs!=(m=="acik"||m=="ayarlar-hesap"?0:1)||g.Closes!=(m=="acik"?0:g.Own||m=="yerine"?1:2)||g.Open_!=(m=="acik")||g.Set_!=g.Own||g.Account.Opened)throw new Exception("code "+m+" "+end+" kullan "+g.Uses+" kapı "+g.Doors+" yaz "+g.Writes+" kapat "+g.Closes+" kötü "+g.Bad);
   }
-  check(true,"code: 14 good screens, code written once, Kullan pressed exactly once, own windows closed again");
+  check(true,"code: 16 good screens, code written once, Kullan pressed exactly once, own windows closed again");
+  // Kapatma düğmesinin adı okunamazsa pencere açık kalır, sonuç değişmez.
+  {var g=new Invite20("yazisiz-x");var end=Run20(g);if(end!=CodeEnd.Accepted||g.Uses!=1||g.Bad!=0||g.Closes!=0||!g.Open_)throw new Exception("code nameless close "+end+" "+g.Closes);}
   // Durması gerekenler: Kullan'a hiç basılmaz
-  var stops=new Dictionary<string,CodeEnd>{{"kapali",CodeEnd.NoGame},{"menusuz",CodeEnd.NoMenu},{"portekizce",CodeEnd.NoMenu},{"ayar-acilmaz",CodeEnd.NoMenu},{"cift-ayar",CodeEnd.NoMenu},{"sekmesiz",CodeEnd.NoMenu},{"davetsiz",CodeEnd.NoMenu},{"iki-davet",CodeEnd.NoMenu},{"acilmaz",CodeEnd.NotSure},{"kutusuz",CodeEnd.NoBox},{"suresi-dolmus",CodeEnd.NoBox},{"yalniz-hediye",CodeEnd.NoBox},{"hediye",CodeEnd.NotSure},{"iki-kutu",CodeEnd.NotSure},{"iki-dugme",CodeEnd.NotSure},{"ters",CodeEnd.NotSure},{"cift-pencere",CodeEnd.NotSure},{"baska",CodeEnd.OtherCode},{"yazmaz",CodeEnd.NotWritten},{"pasif",CodeEnd.NotWritten}};
+  var stops=new Dictionary<string,CodeEnd>{{"kapali",CodeEnd.NoGame},{"menusuz",CodeEnd.NoMenu},{"portekizce",CodeEnd.NoMenu},{"ayar-acilmaz",CodeEnd.NoMenu},{"cift-ayar",CodeEnd.NoMenu},{"sekmesiz",CodeEnd.NoMenu},{"davetsiz",CodeEnd.NoMenu},{"iki-davet",CodeEnd.NoMenu},{"acilmaz",CodeEnd.NotSure},{"kutusuz",CodeEnd.NoBox},{"suresi-dolmus",CodeEnd.NoBox},{"yalniz-hediye",CodeEnd.NotSure},{"basliksiz",CodeEnd.NotSure},{"hediye",CodeEnd.NotSure},{"iki-kutu",CodeEnd.NotSure},{"iki-dugme",CodeEnd.NotSure},{"ters",CodeEnd.NotSure},{"cift-pencere",CodeEnd.NotSure},{"baska",CodeEnd.OtherCode},{"yazmaz",CodeEnd.NotWritten},{"pasif",CodeEnd.NotWritten}};
   foreach(var s in stops){
    var g=new Invite20(s.Key);var end=Run20(g);
    if(end!=s.Value||g.Uses!=0||g.Bad!=0||g.Gift!=0||g.Doors>1||g.Keys>1||g.Tabs>1||g.Closes>0||g.Writes!=(s.Value==CodeEnd.NotWritten?1:0))throw new Exception("code stop "+s.Key+" "+end+" kullan "+g.Uses+" yaz "+g.Writes+" kötü "+g.Bad);

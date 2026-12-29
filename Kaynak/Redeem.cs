@@ -34,9 +34,11 @@ sealed class Redeemer {
  public Redeemer(Func<INode> open,string code,CancellationToken token,Action<int> report,int poll=60,int patience=6000){this.open=open;this.code=code;this.token=token;this.report=report;this.poll=poll;this.patience=patience;}
 
  static IEnumerable<INode> Windows(INode doc){return doc.Kids().SelectMany(x=>x.Kids()).Where(x=>x.Name!=""&&x.Role!=NodeTools.Button&&x.Role!=NodeTools.Label&&!NodeTools.Closed(x.Name));}
+ // Oyunda başlığın yanında "bitiş: ..." yazar. İkisi tek yazı olarak da okunabilir.
+ static bool Head(string name){return name.StartsWith(Heading,StringComparison.Ordinal)&&(name.Length==Heading.Length||!char.IsLetterOrDigit(name[Heading.Length]));}
  static Spot Map(INode n,int depth){
   var s=new Spot{Node=n};int role=n.Role;string name=n.Name;
-  if(name==Heading&&role!=NodeTools.Button)s.Heads++;
+  if(role!=NodeTools.Button&&Head(name))s.Heads++;
   if(name.StartsWith(Gift,StringComparison.Ordinal))s.Gifts++;
   if(role==NodeTools.Button){if(name==Use)s.Uses++;return s;}
   var box=role==NodeTools.Text?n as IBox:null;
@@ -58,7 +60,7 @@ sealed class Redeemer {
   var at=map;for(;;){var down=at.Kids.Where(Fits).ToList();if(down.Count!=1)break;at=down[0];}
   if(at.Boxes!=1||at.Uses!=1)return sight;
   var flat=Flat(at).ToList();
-  int head=flat.FindIndex(x=>x.Node.Name==Heading),box=flat.FindIndex(x=>x.Kids.Count==0&&x.Boxes==1),use=flat.FindIndex(x=>x.Kids.Count==0&&x.Uses==1);
+  int head=flat.FindIndex(x=>Head(x.Node.Name)),box=flat.FindIndex(x=>x.Kids.Count==0&&x.Boxes==1),use=flat.FindIndex(x=>x.Kids.Count==0&&x.Uses==1);
   if(head<0||head>box||box>use)return sight;
   sight.Box=flat[box].Node as IBox;sight.Button=flat[use].Node as IBox;return sight;
  }
@@ -113,7 +115,7 @@ sealed class Redeemer {
   // İki okumada da aynı görünen kutu kabul edilir.
   string last=null;Sight seen=null;
   var ready=Wait(d=>{seen=See(d);string key=seen.Key();bool same=key==last;last=key;return same&&seen.Box!=null&&seen.Button!=null?seen:null;},patience/2);
-  if(ready==null)return seen==null||!seen.Window?CodeEnd.NotSure:!seen.Heading||!seen.AnyBox?CodeEnd.NoBox:CodeEnd.NotSure;
+  if(ready==null)return seen==null||!seen.Window?CodeEnd.NotSure:seen.AnyBox?CodeEnd.NotSure:CodeEnd.NoBox;
   string old=(ready.Box.Value??"").Trim();
   if(old!=""&&old!=code)return CodeEnd.OtherCode;
   report(3);
